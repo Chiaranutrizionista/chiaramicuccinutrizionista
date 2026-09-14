@@ -1,24 +1,128 @@
 import { createFileRoute } from "@tanstack/react-router";
+import portrait from "../assets/nutritionist-portrait.jpg";
+import ingredients from "../assets/mediterranean-ingredients.jpg";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Nutrirsi Consapevolmente | Biologa Nutrizionista" },
+      { name: "description", content: "Percorsi di nutrizione consapevole, personalizzati e fondati sull'ascolto e sulle evidenze scientifiche." },
+      { property: "og:title", content: "Nutrirsi Consapevolmente | Biologa Nutrizionista" },
+      { property: "og:description", content: "Un rapporto sereno con il cibo, costruito insieme con metodo, ascolto e consapevolezza." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-paper font-sans text-ink antialiased selection:bg-sage/40">
+      <header className="border-b border-ink/10">
+        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-10">
+          <a href="#inizio" className="font-display text-base md:text-lg">
+            <span className="text-terra">Nutrirsi</span> Consapevolmente
+          </a>
+          <nav aria-label="Navigazione principale" className="hidden items-center gap-8 text-sm text-ink/70 sm:flex">
+            <a href="#approccio" className="underline-link">Approccio</a>
+            <a href="#percorsi" className="underline-link">Percorsi</a>
+            <a href="#chi-sono" className="underline-link">Chi sono</a>
+          </nav>
+          <a href="#prenota" className="chrome-ring rounded-full bg-ink px-4 py-2 text-sm text-paper transition-transform hover:-translate-y-0.5">Contatti</a>
+        </div>
+      </header>
+
+      <main id="inizio">
+        <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
+          <div className="grid grid-cols-12 items-center gap-6">
+            <div className="order-2 col-span-12 md:order-1 md:col-span-7">
+              <p className="anim d1 mb-6 text-xs uppercase tracking-[0.25em] text-terra">Biologa nutrizionista</p>
+              <h1 className="anim d2 text-balance font-display text-4xl leading-[1.08] md:text-6xl">
+                Il cibo, letto con <em className="not-italic text-terra">attenzione</em> e senza fretta.
+              </h1>
+              <p className="anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg">
+                Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo.
+              </p>
+              <div className="anim d4 mt-9 flex flex-wrap items-center gap-6">
+                <a href="#prenota" className="btn-sheen chrome-ring inline-flex rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Prenota un colloquio</a>
+                <a href="#approccio" className="underline-link text-sm text-ink">Scopri l’approccio →</a>
+              </div>
+            </div>
+            <div className="order-1 col-span-12 md:order-2 md:col-span-5">
+              <div className="anim d2 float overflow-hidden rounded-media">
+                <img src={portrait} width={1088} height={1440} alt="Biologa nutrizionista nel suo studio" className="aspect-[3/4] w-full object-cover" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="approccio" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
+          <div className="grid grid-cols-12 items-start gap-6">
+            <div className="col-span-12 md:col-span-4">
+              <span className="font-display text-5xl text-sage/60">01</span>
+              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Un metodo, non una dieta</h2>
+            </div>
+            <div className="col-span-12 md:col-span-8">
+              <p className="max-w-[52ch] leading-relaxed text-ink/70">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
+              <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
+                {[["Ascolto", "Spazio alle tue domande e al tuo vissuto."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto."]].map(([title, copy]) => (
+                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="percorsi" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+          <div className="mb-10 flex items-end justify-between">
+            <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">I percorsi</h2></div>
+            <p className="hidden max-w-[24ch] text-right text-sm text-ink/50 sm:block">Tre possibilità, a seconda del tuo punto di partenza.</p>
+          </div>
+          <div className="grid gap-8 md:grid-cols-3 md:gap-6">
+            {[
+              ["Percorso 01", "Primo colloquio", "Un incontro per conoscere la tua storia, chiarire i tuoi obiettivi e definire insieme il punto di partenza."],
+              ["Percorso 02", "Percorso nutrizionale", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
+              ["Percorso 03", "Consulenza mirata", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
+            ].map(([eyebrow, title, copy], index) => (
+              <article key={title} className={index === 1 ? "border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "border-t border-ink/20 pt-6"}>
+                <p className="text-xs uppercase tracking-[0.2em] text-terra">{eyebrow}</p><h3 className="mt-3 font-display text-xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="chi-sono" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+          <div className="grid grid-cols-12 items-center gap-8">
+            <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
+            <div className="col-span-12 md:col-span-8">
+              <span className="font-display text-5xl text-sage/60">03</span>
+              <h2 className="mt-2 font-display text-2xl md:text-3xl">Il mio modo di accompagnarti</h2>
+              <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.</p>
+              <blockquote className="mt-8 border-l-2 border-terra pl-5 font-display text-lg leading-relaxed md:text-xl">“La nutrizione non è una lista di rinunce, ma uno strumento per conoscerti meglio.”</blockquote>
+            </div>
+          </div>
+        </section>
+
+        <section id="prenota" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
+          <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
+            <div className="grid grid-cols-12 items-center gap-8">
+              <div className="col-span-12 md:col-span-8">
+                <p className="text-xs uppercase tracking-[0.25em] text-sage">04 · Contatti</p>
+                <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
+                <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
+                <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring mt-8 inline-flex rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Scrivimi su Instagram</a>
+              </div>
+              <div className="col-span-12 text-sm leading-relaxed text-paper/65 md:col-span-4">
+                <p className="text-paper">Nutrirsi Consapevolmente</p>
+                <p className="mt-3">Consulenze nutrizionali personalizzate</p>
+                <p>In studio e online</p>
+              </div>
+            </div>
+          </div>
+          <footer className="mt-10 flex flex-col justify-between gap-3 text-xs text-ink/45 sm:flex-row"><p>Nutrirsi Consapevolmente · Biologa nutrizionista</p><a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link">Instagram</a></footer>
+        </section>
+      </main>
     </div>
   );
 }
