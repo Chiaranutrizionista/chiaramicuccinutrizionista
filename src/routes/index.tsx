@@ -52,7 +52,7 @@ function Index() {
             </div>
             <div className="order-1 col-span-12 md:order-2 md:col-span-5">
               <div className="anim d2 float overflow-hidden rounded-media">
-                <img src={portrait} width={1088} height={1440} alt="Biologa nutrizionista nel suo studio" className="aspect-[3/4] w-full object-cover" />
+                <img src={portrait} width={1080} height={1080} alt="Biologa nutrizionista con una mela" className="aspect-square w-full object-cover" />
               </div>
             </div>
           </div>
@@ -77,7 +77,7 @@ function Index() {
 
         <section id="percorsi" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
           <div className="mb-10 flex items-end justify-between">
-            <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">I percorsi</h2></div>
+            <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">Come funziona?</h2></div>
             <p className="hidden max-w-[24ch] text-right text-sm text-ink/50 sm:block">Tre possibilità, a seconda del tuo punto di partenza.</p>
           </div>
           <div className="grid gap-8 md:grid-cols-3 md:gap-6">
