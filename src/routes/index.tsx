@@ -121,6 +121,24 @@ function Index() {
                 <p className="text-paper">Nutrirsi Consapevolmente</p>
                 <p className="mt-3">Consulenze nutrizionali personalizzate</p>
                 <p>In studio e online</p>
+                <ul className="mt-4 space-y-2">
+                  <li className="flex items-start gap-2">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
+                    <span className="text-paper/55">Indirizzo studio</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
+                    <span className="text-paper/55">Indirizzo studio</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
+                    <span className="text-paper/55">Indirizzo studio</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
+                    <span className="text-paper/55">Indirizzo studio</span>
+                  </li>
+                </ul>
                 <div className="mt-6 flex items-center gap-3">
                   <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
                     <Facebook className="h-[18px] w-[18px]" />
