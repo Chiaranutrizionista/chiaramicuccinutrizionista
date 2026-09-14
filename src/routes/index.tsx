@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Facebook, Instagram, MessageCircle } from "lucide-react";
 import portrait from "../assets/nutritionist-portrait.jpg";
 import ingredients from "../assets/mediterranean-ingredients.jpg";
 
@@ -120,6 +121,17 @@ function Index() {
                 <p className="text-paper">Nutrirsi Consapevolmente</p>
                 <p className="mt-3">Consulenze nutrizionali personalizzate</p>
                 <p>In studio e online</p>
+                <div className="mt-6 flex items-center gap-3">
+                  <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                    <Facebook className="h-[18px] w-[18px]" />
+                  </a>
+                  <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" aria-label="Instagram" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                    <Instagram className="h-[18px] w-[18px]" />
+                  </a>
+                  <a href="https://wa.me/" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                    <MessageCircle className="h-[18px] w-[18px]" />
+                  </a>
+                </div>
               </div>
             </div>
           </div>
