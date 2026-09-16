@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Facebook, Instagram, MessageCircle } from "lucide-react";
+import { Camera, Facebook, Instagram, MessageCircle } from "lucide-react";
 import portrait from "../assets/nutritionist-portrait.jpg";
 import ingredients from "../assets/mediterranean-ingredients.jpg";
 
@@ -63,10 +63,16 @@ function Index() {
         </section>
 
         <section id="approccio" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
-          <div className="grid grid-cols-12 items-start gap-6">
-            <div className="col-span-12 md:col-span-4">
+          <div className="grid grid-cols-12 items-stretch gap-6">
+            <div className="col-span-12 flex flex-col md:col-span-4">
               <span className="font-display text-5xl text-sage/60">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Un metodo, non una dieta</h2>
+              <div className="mt-auto flex aspect-[4/3] w-full max-w-[220px] items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10 pt-8 md:max-w-[240px]">
+                <div className="flex flex-col items-center gap-2 text-ink/40">
+                  <Camera className="h-6 w-6" strokeWidth={1.5} />
+                  <span className="text-center text-[11px] leading-tight text-ink/40">La tua foto<br />in studio</span>
+                </div>
+              </div>
             </div>
             <div className="col-span-12 md:col-span-8">
               <p className="max-w-[52ch] leading-relaxed text-ink/70">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
