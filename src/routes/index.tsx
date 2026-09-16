@@ -43,7 +43,7 @@ function Index() {
                 Il cibo, letto con <em className="not-italic text-terra">attenzione</em> e senza fretta.
               </h1>
               <p className="anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg">
-                Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo.
+                 Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo. Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.
               </p>
               <div className="anim d4 mt-9 flex flex-wrap items-center gap-6">
                 <a href="#prenota" className="btn-sheen chrome-ring inline-flex rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Prenota un colloquio</a>
@@ -99,7 +99,7 @@ function Index() {
             <div className="col-span-12 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl">Il mio modo di accompagnarti</h2>
-              <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.</p>
+               <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">{"\n"}</p>
               <blockquote className="mt-8 border-l-2 border-terra pl-5 font-display text-lg leading-relaxed md:text-xl">“La nutrizione non è una lista di rinunce, ma uno strumento per conoscerti meglio.”</blockquote>
             </div>
           </div>
