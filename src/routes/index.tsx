@@ -163,7 +163,7 @@ function Index() {
               </div>
             </div>
           </div>
-          <footer className="mt-10 flex flex-col justify-between gap-3 text-xs text-ink/45 sm:flex-row"><p>Nutrirsi Consapevolmente · Biologa nutrizionista</p><a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link">Instagram</a></footer>
+          <footer className="mt-10 flex flex-col justify-between gap-3 text-xs text-ink/45 sm:flex-row"><p>Iscritta all'Ordine dei Biologi dell'Emilia-Romagna e delle Marche,  </p><a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link">Instagram</a></footer>
         </section>
       </main>
     </div>
