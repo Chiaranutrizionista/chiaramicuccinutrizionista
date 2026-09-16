@@ -109,7 +109,7 @@ function Index() {
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">03</span>
-              <h2 className="mt-2 font-display text-2xl md:text-3xl">Il mio modo di accompagnarti</h2>
+              <h2 className="mt-2 font-display text-2xl md:text-3xl">Formazione e specializzazioni</h2>
             </div>
           </div>
         </section>
