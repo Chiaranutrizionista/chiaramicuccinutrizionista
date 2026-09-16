@@ -122,8 +122,8 @@ function Index() {
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
                 <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                  <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Scrivimi su Instagram</a>
-                  <a href="https://wa.me/" target="_blank" rel="noreferrer" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-6 py-3 text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Contattami su WhatsApp</a>
+                  <a href="https://wa.me/" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Contattami su WhatsApp</a>
+                  <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-6 py-3 text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Scrivimi su Instagram</a>
                 </div>
               </div>
               <div className="col-span-12 text-sm leading-relaxed text-paper/65 md:col-span-4">
