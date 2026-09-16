@@ -23,7 +23,7 @@ function Index() {
       <header className="border-b border-ink/10">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-10">
           <a href="#inizio" className="font-display text-base md:text-lg">
-            <span className="text-terra">Nutrirsi</span> Consapevolmente
+             <span className="text-terra">Dott.ssa Chiara Micucci</span> Biologa Nutrizionista
           </a>
           <nav aria-label="Navigazione principale" className="hidden items-center gap-8 text-sm text-ink/70 sm:flex">
             <a href="#approccio" className="underline-link">Approccio</a>
