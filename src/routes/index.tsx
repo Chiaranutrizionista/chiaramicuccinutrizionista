@@ -81,16 +81,17 @@ function Index() {
         <section id="percorsi" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
           <div className="mb-10 flex items-end justify-between">
             <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">Come funziona?</h2></div>
-             <p className="hidden max-w-[24ch] text-right text-sm text-ink/50 sm:block">{"\n"}</p>
+             
           </div>
           <div className="grid gap-8 md:grid-cols-3 md:gap-6">
             {[
-               ["\n", "Primo colloquio", "Un incontro per conoscere la tua storia, chiarire i tuoi obiettivi e definire insieme il punto di partenza."],
-               ["\n", "Consulenza mirata", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
-               ["\n", "Percorso nutrizionale", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
-            ].map(([eyebrow, title, copy], index) => (
+              ["Primo colloquio", "Un incontro per conoscere la tua storia, chiarire i tuoi obiettivi e definire insieme il punto di partenza."],
+              ["Consulenza mirata", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
+              ["Percorso nutrizionale", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
+            ].map(([title, copy], index) => (
               <article key={title} className={index === 1 ? "border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "border-t border-ink/20 pt-6"}>
-                <p className="text-xs uppercase tracking-[0.2em] text-terra">{eyebrow}</p><h3 className="mt-3 font-display text-xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+                <h3 className="font-display text-xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+
               </article>
             ))}
           </div>
@@ -102,8 +103,6 @@ function Index() {
             <div className="col-span-12 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl">Il mio modo di accompagnarti</h2>
-               <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">{"\n"}</p>
-               <blockquote className="mt-8 border-l-2 border-terra pl-5 font-display text-lg leading-relaxed md:text-xl">{"\n"}</blockquote>
             </div>
           </div>
         </section>
