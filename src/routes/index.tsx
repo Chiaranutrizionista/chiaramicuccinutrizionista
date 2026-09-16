@@ -38,13 +38,16 @@ function Index() {
         <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
           <div className="grid grid-cols-12 items-center gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
-              <p className="anim d1 mb-6 text-xs uppercase tracking-[0.25em] text-terra">{"\n"}</p>
               <h1 className="anim d2 text-balance font-display text-4xl leading-[1.08] md:text-6xl">
-                 “La nutrizione non è una lista di rinunce, ma uno strumento per conoscerti meglio.”
+                “La nutrizione non è una lista di rinunce, ma uno strumento per conoscerti meglio.”
               </h1>
               <p className="anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg">
-                 Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo. {"\n"}Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.
+                Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo.
               </p>
+              <p className="anim d3 mt-4 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg">
+                Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.
+              </p>
+
               <div className="anim d4 mt-9 flex flex-wrap items-center gap-6">
                 <a href="#prenota" className="btn-sheen chrome-ring inline-flex rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Prenota un colloquio</a>
                 <a href="#approccio" className="underline-link text-sm text-ink">Scopri l’approccio →</a>
@@ -78,16 +81,17 @@ function Index() {
         <section id="percorsi" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
           <div className="mb-10 flex items-end justify-between">
             <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">Come funziona?</h2></div>
-             <p className="hidden max-w-[24ch] text-right text-sm text-ink/50 sm:block">{"\n"}</p>
+             
           </div>
           <div className="grid gap-8 md:grid-cols-3 md:gap-6">
             {[
-               ["\n", "Primo colloquio", "Un incontro per conoscere la tua storia, chiarire i tuoi obiettivi e definire insieme il punto di partenza."],
-               ["\n", "Consulenza mirata", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
-               ["\n", "Percorso nutrizionale", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
-            ].map(([eyebrow, title, copy], index) => (
+              ["Primo colloquio", "Un incontro per conoscere la tua storia, chiarire i tuoi obiettivi e definire insieme il punto di partenza."],
+              ["Consulenza mirata", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
+              ["Percorso nutrizionale", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
+            ].map(([title, copy], index) => (
               <article key={title} className={index === 1 ? "border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "border-t border-ink/20 pt-6"}>
-                <p className="text-xs uppercase tracking-[0.2em] text-terra">{eyebrow}</p><h3 className="mt-3 font-display text-xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+                <h3 className="font-display text-xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+
               </article>
             ))}
           </div>
@@ -99,8 +103,6 @@ function Index() {
             <div className="col-span-12 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl">Il mio modo di accompagnarti</h2>
-               <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">{"\n"}</p>
-               <blockquote className="mt-8 border-l-2 border-terra pl-5 font-display text-lg leading-relaxed md:text-xl">{"\n"}</blockquote>
             </div>
           </div>
         </section>
