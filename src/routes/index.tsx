@@ -38,7 +38,7 @@ function Index() {
         <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
           <div className="grid grid-cols-12 items-center gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
-              <p className="anim d1 mb-6 text-xs uppercase tracking-[0.25em] text-terra">Biologa nutrizionista</p>
+              <p className="anim d1 mb-6 text-xs uppercase tracking-[0.25em] text-terra">{"\n"}</p>
               <h1 className="anim d2 text-balance font-display text-4xl leading-[1.08] md:text-6xl">
                 Il cibo, letto con <em className="not-italic text-terra">attenzione</em> e senza fretta.
               </h1>
