@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Facebook, Instagram, MessageCircle } from "lucide-react";
+import { Camera, Facebook, Instagram, MessageCircle } from "lucide-react";
 import portrait from "../assets/nutritionist-portrait.jpg";
 import ingredients from "../assets/mediterranean-ingredients.jpg";
 
