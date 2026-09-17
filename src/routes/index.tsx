@@ -125,7 +125,7 @@ function Index() {
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
               <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
-                {[["Microbiota intestinale", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione in gravidanza e menopausa", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
+                {[["Microbiota intestinale", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
                   <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
                 ))}
               </div>
@@ -135,7 +135,7 @@ function Index() {
                 {[
                   { img: microbiota, label: "Microbiota intestinale" },
                   { img: rieducazione, label: "Rieducazione alimentare" },
-                  { img: gravidanza, label: "Alimentazione in gravidanza e menopausa" },
+                  { img: gravidanza, label: "Alimentazione per la donna" },
                   { img: sportiva, label: "Nutrizione sportiva" },
                 ].map(({ img, label }) => (
                   <figure key={label}>
