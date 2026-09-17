@@ -115,13 +115,19 @@ function Index() {
         </section>
 
         <section id="specializzazioni" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
-          <div className="grid grid-cols-12 items-stretch gap-6">
+          <div className="grid grid-cols-12 items-center gap-8">
             <div className="col-span-12 md:col-span-4">
-              <span className="font-display text-5xl text-sage/60">04</span>
-              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
+              <div className="flex aspect-square w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10">
+                <div className="flex flex-col items-center gap-2 text-ink/40">
+                  <Camera className="h-6 w-6" strokeWidth={1.5} />
+                  <span className="text-center text-[11px] leading-tight text-ink/40">La tua foto</span>
+                </div>
+              </div>
             </div>
             <div className="col-span-12 md:col-span-8">
-              <p className="max-w-[52ch] leading-relaxed text-ink/70">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
+              <span className="font-display text-5xl text-sage/60">04</span>
+              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
+              <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Nutrizione clinica", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione in gravidanza", "Supporto nutrizionale nei diversi momenti della maternità."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
                   <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
