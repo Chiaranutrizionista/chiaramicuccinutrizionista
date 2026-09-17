@@ -109,7 +109,24 @@ function Index() {
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">03</span>
-              <h2 className="mt-2 font-display text-2xl md:text-3xl">Formazione e specializzazioni</h2>
+              <h2 className="mt-2 font-display text-2xl md:text-3xl">La mia formazione</h2>
+            </div>
+          </div>
+        </section>
+
+        <section id="specializzazioni" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
+          <div className="grid grid-cols-12 items-stretch gap-6">
+            <div className="col-span-12 md:col-span-4">
+              <span className="font-display text-5xl text-sage/60">04</span>
+              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
+            </div>
+            <div className="col-span-12 md:col-span-8">
+              <p className="max-w-[52ch] leading-relaxed text-ink/70">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
+              <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
+                {[["Nutrizione clinica", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione in gravidanza", "Supporto nutrizionale nei diversi momenti della maternità."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
+                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
+                ))}
+              </div>
             </div>
           </div>
         </section>
@@ -118,7 +135,7 @@ function Index() {
           <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
             <div className="grid grid-cols-12 items-center gap-8">
               <div className="col-span-12 md:col-span-8">
-                <p className="text-xs uppercase tracking-[0.25em] text-sage">04 · Contatti</p>
+                <p className="text-xs uppercase tracking-[0.25em] text-sage">05 · Contatti</p>
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
                 <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
                 <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
