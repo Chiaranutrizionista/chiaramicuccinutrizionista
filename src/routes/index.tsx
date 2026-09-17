@@ -2,6 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Camera, Facebook, Instagram, MessageCircle } from "lucide-react";
 import portrait from "../assets/nutritionist-portrait.jpg";
 import ingredients from "../assets/mediterranean-ingredients.jpg";
+import microbiota from "../assets/specializzazione-microbiota.jpg";
+import rieducazione from "../assets/specializzazione-rieducazione.jpg";
+import gravidanza from "../assets/specializzazione-gravidanza.jpg";
+import sportiva from "../assets/specializzazione-sportiva.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -116,21 +120,28 @@ function Index() {
 
         <section id="specializzazioni" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
           <div className="grid grid-cols-12 items-center gap-8">
-            <div className="col-span-12 md:col-span-4">
-              <div className="flex aspect-square w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10">
-                <div className="flex flex-col items-center gap-2 text-ink/40">
-                  <Camera className="h-6 w-6" strokeWidth={1.5} />
-                  <span className="text-center text-[11px] leading-tight text-ink/40">La tua foto</span>
-                </div>
-              </div>
-            </div>
-            <div className="col-span-12 md:col-span-8">
+            <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">04</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
               <p className="mt-5 max-w-[52ch] leading-relaxed text-ink/70">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
-                {[["Nutrizione clinica", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione in gravidanza", "Supporto nutrizionale nei diversi momenti della maternità."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
+                {[["Microbiota intestinale", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione in gravidanza e menopausa", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
                   <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
+                ))}
+              </div>
+            </div>
+            <div className="col-span-12 md:order-2 md:col-span-4">
+              <div className="grid grid-cols-2 gap-3">
+                {[
+                  { img: microbiota, label: "Microbiota intestinale" },
+                  { img: rieducazione, label: "Rieducazione alimentare" },
+                  { img: gravidanza, label: "Alimentazione in gravidanza e menopausa" },
+                  { img: sportiva, label: "Nutrizione sportiva" },
+                ].map(({ img, label }) => (
+                  <figure key={label}>
+                    <img src={img} loading="lazy" width={640} height={640} alt={label} className="aspect-square w-full rounded-media object-cover border border-ink/10" />
+                    <figcaption className="mt-2 text-center text-[11px] leading-tight text-ink/55">{label}</figcaption>
+                  </figure>
                 ))}
               </div>
             </div>
