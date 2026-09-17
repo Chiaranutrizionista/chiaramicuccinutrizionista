@@ -80,7 +80,7 @@ function Index() {
               </div>
             </div>
             <div className="col-span-12 md:col-span-8">
-              <p className="max-w-[52ch] leading-relaxed text-ink/70">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
+              <p className="leading-relaxed text-ink/70">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Ascolto", "Spazio alle tue domande e al tuo vissuto."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto."]].map(([title, copy]) => (
                   <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
