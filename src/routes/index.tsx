@@ -1,5 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Camera, Facebook, Instagram, MessageCircle } from "lucide-react";
+import { Camera, Facebook, Instagram, MessageCircle, Star } from "lucide-react";
+
+const recensioni: [string, string][] = [
+  ["Spiegazioni dettagliate e molto attenta alla salute del paziente", "M. S."],
+  ["Cordiale, attenta, molto disponibile, mi sono trovata molto bene", "L. P."],
+  ["La dottoressa ti mette subito a tuo agio, ascolta e spiega tutto senza mai farti sentire giudicata", "A. M."],
+  ["La dottoressa ha grande capacità di empatia e ascolto. Mi sono trovata a mio agio", "M. A."],
+  ["Sono molto soddisfatta come prima visita, sono sicura che risolverò il mio problema", "M. C."],
+  ["Dottoressa attenta e professionale, grande spazio dato al paziente e all'ascolto!", "S. C."],
+  ["Visita completa, professionale e molto utile per il benessere alimentare", "A. P."],
+  ["Molto attenta e preparata. Ho raggiunto buonissimi risultati", "L. P."],
+  ["Bene, soddisfatta, molto professionale, da consigliare", "G. C."],
+  ["Dottoressa eccellente sotto ogni profilo ma soprattutto molto incoraggiante. Dettagliata nella spiegazione", "V. F."],
+];
 import portrait from "../assets/nutritionist-portrait.jpg";
 import ingredients from "../assets/mediterranean-ingredients.jpg";
 import microbiotaAsset from "../assets/specializzazione-microbiota.jpg.asset.json";
