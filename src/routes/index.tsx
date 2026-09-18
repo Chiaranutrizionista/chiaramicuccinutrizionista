@@ -194,12 +194,6 @@ function Index() {
                   <a href="https://wa.me/" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
                     <MessageCircle className="h-[18px] w-[18px]" />
                   </a>
-                  <a href="https://www.miodottore.it/profilo/chiara-micucci?utm_campaign=664419&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link" target="_blank" rel="noreferrer" aria-label="MioDottore" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
-                    <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                      <path d="M12 20.3S3.6 14.9 3.6 8.9C3.6 6.1 5.7 4.2 8.2 4.2c1.7 0 3 .9 3.8 2.2.8-1.3 2.1-2.2 3.8-2.2 2.5 0 4.6 1.9 4.6 4.7 0 6-8.4 11.4-8.4 11.4Z" fill="#0CA89A" />
-                      <path d="M3.8 12.8h2.7l1.4-2.8 1.9 4.6 1.4-1.8h2.8" stroke="#F7F3EC" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </a>
                 </div>
               </div>
             </div>
