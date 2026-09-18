@@ -67,6 +67,22 @@ function Index() {
           </div>
         </section>
 
+        <section aria-label="Recensioni dei pazienti" className="marquee-mask overflow-hidden border-y border-ink/10 bg-sage/10 py-6">
+          <div className="marquee-track flex w-max gap-4">
+            {[...recensioni, ...recensioni].map(([testo, nome], i) => (
+              <figure key={i} className="w-[300px] shrink-0 rounded-media border border-ink/10 bg-paper px-5 py-4 md:w-[340px]">
+                <div className="flex gap-0.5 text-terra" aria-hidden="true">
+                  {Array.from({ length: 5 }).map((_, s) => (
+                    <Star key={s} className="h-3.5 w-3.5 fill-current" />
+                  ))}
+                </div>
+                <blockquote className="mt-2 text-sm leading-relaxed text-ink/80">“{testo}”</blockquote>
+                <figcaption className="mt-2 text-xs text-ink/50">{nome} · MioDottore</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
         <section id="approccio" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
           <div className="grid grid-cols-12 items-stretch gap-6">
             <div className="col-span-12 flex flex-col md:col-span-4">
