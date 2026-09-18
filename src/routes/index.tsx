@@ -57,8 +57,8 @@ function Index() {
           <div className="grid grid-cols-12 items-center gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
               <h1 className="anim d2 text-balance font-display text-2xl leading-[1.2] md:text-3xl">
-                “La nutrizione non è una lista di rinunce, ma uno{" "}
-                <span className="text-terra">strumento per conoscerti meglio</span>.”
+                Non esistono cibi buoni o cattivi, ma{" "}
+                <span className="text-terra">scelte consapevoli.</span>
               </h1>
               <p className="anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg">
                 Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo.
