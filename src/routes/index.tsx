@@ -1,5 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Camera, Facebook, Instagram, MessageCircle } from "lucide-react";
+import { Camera, Facebook, Instagram, MessageCircle, Star } from "lucide-react";
+
+const recensioni: [string, string][] = [
+  ["Spiegazioni dettagliate e molto attenta alla salute del paziente", "M. S."],
+  ["Cordiale, attenta, molto disponibile, mi sono trovata molto bene", "L. P."],
+  ["La dottoressa ti mette subito a tuo agio, ascolta e spiega tutto senza mai farti sentire giudicata", "A. M."],
+  ["La dottoressa ha grande capacità di empatia e ascolto. Mi sono trovata a mio agio", "M. A."],
+  ["Sono molto soddisfatta come prima visita, sono sicura che risolverò il mio problema", "M. C."],
+  ["Dottoressa attenta e professionale, grande spazio dato al paziente e all'ascolto!", "S. C."],
+  ["Visita completa, professionale e molto utile per il benessere alimentare", "A. P."],
+  ["Molto attenta e preparata. Ho raggiunto buonissimi risultati", "L. P."],
+  ["Bene, soddisfatta, molto professionale, da consigliare", "G. C."],
+  ["Dottoressa eccellente sotto ogni profilo ma soprattutto molto incoraggiante. Dettagliata nella spiegazione", "V. F."],
+];
 import portrait from "../assets/nutritionist-portrait.jpg";
 import ingredients from "../assets/mediterranean-ingredients.jpg";
 import microbiotaAsset from "../assets/specializzazione-microbiota.jpg.asset.json";
@@ -64,6 +77,22 @@ function Index() {
                 <img src={portrait} width={1080} height={1080} alt="Biologa nutrizionista con una mela" className="aspect-square w-full object-cover" />
               </div>
             </div>
+          </div>
+        </section>
+
+        <section aria-label="Recensioni dei pazienti" className="marquee-mask overflow-hidden border-y border-ink/10 bg-sage/10 py-6">
+          <div className="marquee-track flex w-max gap-4">
+            {[...recensioni, ...recensioni].map(([testo, nome], i) => (
+              <figure key={i} className="w-[300px] shrink-0 rounded-media border border-ink/10 bg-paper px-5 py-4 md:w-[340px]">
+                <div className="flex gap-0.5 text-terra" aria-hidden="true">
+                  {Array.from({ length: 5 }).map((_, s) => (
+                    <Star key={s} className="h-3.5 w-3.5 fill-current" />
+                  ))}
+                </div>
+                <blockquote className="mt-2 text-sm leading-relaxed text-ink/80">“{testo}”</blockquote>
+                <figcaption className="mt-2 text-xs text-ink/50">{nome} · MioDottore</figcaption>
+              </figure>
+            ))}
           </div>
         </section>
 

@@ -198,8 +198,12 @@
 .d4 { animation-delay: 550ms; }
 .float { animation: float 6s ease-in-out infinite; }
 
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee-track { animation: marquee 48s linear infinite; }
+.marquee-mask:hover .marquee-track { animation-play-state: paused; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .anim, .float, .btn-sheen::after { animation: none !important; }
+  .anim, .float, .btn-sheen::after, .marquee-track { animation: none !important; }
   .underline-link { transition: none; }
 }
