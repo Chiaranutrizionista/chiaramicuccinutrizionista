@@ -90,7 +90,7 @@ function Index() {
                   ))}
                 </div>
                 <blockquote className="mt-2 text-sm leading-relaxed text-ink/80">“{testo}”</blockquote>
-                <figcaption className="mt-2 text-xs text-ink/50">{nome} · MioDottore</figcaption>
+                <figcaption className="mt-2 text-xs text-ink/50">MioDottore</figcaption>
               </figure>
             ))}
           </div>
