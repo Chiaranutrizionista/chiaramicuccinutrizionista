@@ -20,6 +20,7 @@ const microbiota = microbiotaAsset.url;
 import rieducazione from "../assets/specializzazione-rieducazione.jpg";
 import gravidanza from "../assets/specializzazione-gravidanza.jpg";
 import sportiva from "../assets/specializzazione-sportiva.jpg";
+import logoAsset from "../assets/nutrirsi-consapevolmente-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -56,6 +57,13 @@ function Index() {
         <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
           <div className="grid grid-cols-12 items-center gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
+              <img
+                src={logoAsset.url}
+                width={207}
+                height={150}
+                alt="Nutrirsi Consapevolmente"
+                className="anim d1 mx-auto mb-5 h-auto w-20 object-contain md:mb-7 md:w-24"
+              />
               <h1 className="anim d2 text-balance font-display text-2xl leading-[1.2] md:text-3xl">
                 Non esistono cibi buoni o cattivi, ma{" "}
                 <span className="text-terra">scelte consapevoli.</span>
