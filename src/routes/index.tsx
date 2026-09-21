@@ -225,8 +225,6 @@ function Index() {
                 </div>
               </div>
               <div className="col-span-12 text-sm leading-relaxed text-paper/65 md:col-span-4">
-                <p className="text-paper">Nutrirsi Consapevolmente</p>
-                <p className="mt-3">Consulenze nutrizionali personalizzate</p>
                 <p>In studio e online</p>
                 <ul className="mt-4 space-y-2">
                   <li className="flex items-start gap-2">
