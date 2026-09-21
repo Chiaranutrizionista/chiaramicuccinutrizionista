@@ -186,11 +186,36 @@ function Index() {
           </div>
         </section>
 
+        <section id="strumenti" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+          <div className="mb-10">
+            <span className="font-display text-5xl text-sage/60">05</span>
+            <h2 className="mt-2 font-display text-2xl md:text-3xl">Gli strumenti</h2>
+          </div>
+          <div className="grid gap-8 md:grid-cols-3 md:gap-6">
+            {[
+              ["Plicometro", "Permette di misurare le pliche cutanee in punti specifici del corpo e di seguire nel tempo i cambiamenti del tessuto adiposo sottocutaneo, attraverso rilevazioni accurate e ripetibili."],
+              ["Bioimpedenziometria", "Un’analisi semplice e non invasiva della composizione corporea, utile per approfondire la distribuzione dei liquidi e della massa magra e interpretare il percorso nutrizionale in modo più completo."],
+              ["Metro e bilancia", "La rilevazione del peso e delle circonferenze corporee consente di osservare l’andamento del percorso nel tempo, andando oltre il singolo numero e considerando insieme i diversi cambiamenti."],
+            ].map(([title, copy], index) => (
+              <article key={title} className={index === 1 ? "flex flex-col border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "flex flex-col border-t border-ink/20 pt-6"}>
+                <h3 className="font-display text-xl">{title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+                <div className="mt-6 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60">
+                  <div className="flex flex-col items-center gap-2 text-ink/40">
+                    <Camera className="h-6 w-6" strokeWidth={1.5} />
+                    <span className="text-center text-[11px] leading-tight">Spazio per la foto<br />dello strumento</span>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <section id="prenota" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
           <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
             <div className="grid grid-cols-12 items-center gap-8">
               <div className="col-span-12 md:col-span-8">
-                <p className="text-xs uppercase tracking-[0.25em] text-sage">05 · Contatti</p>
+                <p className="text-xs uppercase tracking-[0.25em] text-sage">06 · Contatti</p>
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
                 <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
                 <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
