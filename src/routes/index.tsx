@@ -67,10 +67,12 @@ function Index() {
           <a href="#inizio" className="font-display text-base md:text-lg">
              <span className="text-terra">Dott.ssa Chiara Micucci</span> Biologa Nutrizionista
           </a>
-          <nav aria-label="Navigazione principale" className="hidden items-center gap-8 text-sm text-ink/70 sm:flex">
-            <a href="#approccio" className="underline-link">Approccio</a>
-            <a href="#percorsi" className="underline-link">Percorsi</a>
-            <a href="#chi-sono" className="underline-link">Chi sono</a>
+          <nav aria-label="Navigazione principale" className="hidden items-center gap-6 text-sm text-ink/70 lg:flex">
+            <a href="#inizio" className="underline-link">Presentazione</a>
+            <a href="#approccio" className="underline-link">Metodo</a>
+            <a href="#chi-sono" className="underline-link">Formazione</a>
+            <a href="#specializzazioni" className="underline-link">Specializzazioni</a>
+            <a href="#strumenti" className="underline-link">Strumenti</a>
           </nav>
           <a href="#prenota" className="chrome-ring rounded-full bg-ink px-4 py-2 text-sm text-paper transition-transform hover:-translate-y-0.5">Contatti</a>
         </div>
