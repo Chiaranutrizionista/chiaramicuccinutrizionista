@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { Camera, Facebook, Instagram, MessageCircle, Star } from "lucide-react";
 
@@ -37,6 +38,28 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  useEffect(() => {
+    const els = Array.from(document.querySelectorAll<HTMLElement>(".reveal"));
+    if (els.length === 0) return;
+    if (!("IntersectionObserver" in window)) {
+      els.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        }
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
+
   return (
     <div className="min-h-screen bg-paper font-sans text-ink antialiased selection:bg-sage/40">
       <header className="border-b border-ink/10">
@@ -88,7 +111,7 @@ function Index() {
           </div>
         </section>
 
-        <section aria-label="Recensioni dei pazienti" className="marquee-mask overflow-hidden border-y border-ink/10 bg-sage/10 py-6">
+        <section aria-label="Recensioni dei pazienti" className="reveal marquee-mask overflow-hidden border-y border-ink/10 bg-sage/10 py-6">
           <div className="marquee-track flex w-max gap-4">
             {[...recensioni, ...recensioni].map(([testo, nome], i) => (
               <figure key={i} className="w-[300px] shrink-0 rounded-media border border-ink/10 bg-paper px-5 py-4 md:w-[340px]">
@@ -104,7 +127,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="approccio" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
+        <section id="approccio" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
           <div className="grid grid-cols-12 items-stretch gap-6">
             <div className="col-span-12 flex flex-col md:col-span-4">
               <span className="font-display text-5xl text-sage/60">01</span>
@@ -127,7 +150,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="percorsi" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+        <section id="percorsi" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
           <div className="mb-10 flex items-end justify-between">
             <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">Come funziona?</h2></div>
              
@@ -146,7 +169,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="chi-sono" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+        <section id="chi-sono" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
           <div className="grid grid-cols-12 items-center gap-8">
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 md:col-span-8">
@@ -156,7 +179,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="specializzazioni" className="mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
+        <section id="specializzazioni" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
           <div className="grid grid-cols-12 items-center gap-8">
             <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">04</span>
@@ -186,7 +209,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="strumenti" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+        <section id="strumenti" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
           <div className="mb-10">
             <span className="font-display text-5xl text-sage/60">05</span>
             <h2 className="mt-2 font-display text-2xl md:text-3xl">Gli strumenti</h2>
@@ -211,7 +234,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="prenota" className="mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
+        <section id="prenota" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
           <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
             <div className="grid grid-cols-12 items-center gap-8">
               <div className="col-span-12 md:col-span-8">
