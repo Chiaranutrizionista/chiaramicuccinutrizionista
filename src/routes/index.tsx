@@ -68,8 +68,8 @@ function Index() {
              <span className="text-terra">Dott.ssa Chiara Micucci</span> Biologa Nutrizionista
           </a>
           <nav aria-label="Navigazione principale" className="hidden items-center gap-6 text-sm text-ink/70 lg:flex">
-            <a href="#inizio" className="underline-link">Presentazione</a>
-            <a href="#approccio" className="underline-link">Metodo</a>
+            <a href="#approccio" className="underline-link">Presentazione</a>
+            <a href="#percorsi" className="underline-link">Metodo</a>
             <a href="#chi-sono" className="underline-link">Formazione</a>
             <a href="#specializzazioni" className="underline-link">Specializzazioni</a>
             <a href="#strumenti" className="underline-link">Strumenti</a>
