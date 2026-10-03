@@ -80,7 +80,7 @@ function Index() {
 
       <main id="inizio">
         <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
-          <div className="grid grid-cols-12 items-center gap-6">
+          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-6 md:gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
               <img
                 src={logoAsset.url}
@@ -130,7 +130,7 @@ function Index() {
         </section>
 
         <section id="approccio" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
-          <div className="grid grid-cols-12 items-stretch gap-6">
+          <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-6 md:gap-6">
             <div className="col-span-12 flex flex-col md:col-span-4">
               <span className="font-display text-5xl text-sage/60">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Un metodo, non una dieta</h2>
@@ -172,7 +172,7 @@ function Index() {
         </section>
 
         <section id="chi-sono" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
-          <div className="grid grid-cols-12 items-center gap-8">
+          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">03</span>
@@ -182,7 +182,7 @@ function Index() {
         </section>
 
         <section id="specializzazioni" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
-          <div className="grid grid-cols-12 items-center gap-8">
+          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">04</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
@@ -238,7 +238,7 @@ function Index() {
 
         <section id="prenota" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
           <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
-            <div className="grid grid-cols-12 items-center gap-8">
+            <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
               <div className="col-span-12 min-w-0 md:col-span-7">
                 <p className="text-xs uppercase tracking-[0.25em] text-sage">06 · Contatti</p>
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
