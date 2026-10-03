@@ -244,7 +244,7 @@ function Index() {
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
                 <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
                 <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
-                  <a href="https://wa.me/" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-4 py-3 text-center text-sm text-paper transition-transform hover:-translate-y-0.5">Contattami su WhatsApp</a>
+                  <a href="https://wa.me/393791158056" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-4 py-3 text-center text-sm text-paper transition-transform hover:-translate-y-0.5">Contattami su WhatsApp</a>
                   <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Scrivimi su Instagram</a>
                   <a href="mailto:" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Inviami un'e-mail</a>
                 </div>
@@ -276,7 +276,7 @@ function Index() {
                   <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" aria-label="Instagram" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
                     <Instagram className="h-[18px] w-[18px]" />
                   </a>
-                  <a href="https://wa.me/" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                  <a href="https://wa.me/393791158056" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
                     <MessageCircle className="h-[18px] w-[18px]" />
                   </a>
                   <a href="https://www.miodottore.it/profilo/chiara-micucci?utm_campaign=664419&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link" target="_blank" rel="noreferrer" aria-label="MioDottore" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
