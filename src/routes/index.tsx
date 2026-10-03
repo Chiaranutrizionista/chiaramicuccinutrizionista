@@ -270,7 +270,7 @@ function Index() {
                   </li>
                 </ul>
                 <div className="mt-6 flex items-center gap-3">
-                  <a href="https://www.facebook.com/557913194079428?ref=PROFILE_EDIT_xav_ig_profile_page_web" target="_blank" rel="noreferrer" aria-label="Facebook" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                  <a href="https://www.facebook.com/profile.php?id=61574145247813" target="_blank" rel="noreferrer" aria-label="Facebook" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
                     <Facebook className="h-[18px] w-[18px]" />
                   </a>
                   <a href="https://ig.me/m/nutrirsiconsapevolmente" target="_blank" rel="noreferrer" aria-label="Instagram" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
