@@ -239,7 +239,7 @@ function Index() {
         <section id="prenota" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
           <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
             <div className="grid grid-cols-12 items-center gap-8">
-              <div className="col-span-12 md:col-span-8">
+              <div className="col-span-12 md:col-span-7">
                 <p className="text-xs uppercase tracking-[0.25em] text-sage">06 · Contatti</p>
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
                 <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
