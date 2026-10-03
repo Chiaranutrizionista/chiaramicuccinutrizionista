@@ -246,7 +246,7 @@ function Index() {
                 <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
                   <a href="https://wa.me/393791158056" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-4 py-3 text-center text-sm text-paper transition-transform hover:-translate-y-0.5">Contattami su WhatsApp</a>
                   <a href="https://ig.me/m/nutrirsiconsapevolmente" target="_blank" rel="noreferrer" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Scrivimi su Instagram</a>
-                  <a href="mailto:" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Inviami un'e-mail</a>
+                  <a href="mailto:nutrizionista.chiaramicucci@gmail.com?subject=Richiesta%20di%20informazioni" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Inviami un'e-mail</a>
                 </div>
               </div>
               <div className="col-span-12 text-sm leading-relaxed text-paper/65 md:col-span-4">
