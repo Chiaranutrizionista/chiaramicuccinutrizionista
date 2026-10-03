@@ -274,11 +274,11 @@ function Index() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55"> </span>
+                    <span className="text-paper/55">San Severino Marche (MC) - Sanitaria Shop in Viale della Resistenza, 45</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55"> </span>
+                    <span className="text-paper/55">Online</span>
                   </li>
                 </ul>
                 <div className="mt-6 flex items-center gap-3">
