@@ -258,6 +258,10 @@ function Index() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
+                    <span className="text-paper/55">Camerino (MC) - </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
                     <span className="text-paper/55">Matelica (MC) - Farmacia Comunale in Corso Vittorio Emanuele, 77</span>
                   </li>
                   <li className="flex items-start gap-2">
@@ -267,6 +271,14 @@ function Index() {
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
                     <span className="text-paper/55">Passo Ripe San Ginesio (MC) - Palestra Fitness Revolution in Via Picena, 44</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
+                    <span className="text-paper/55"> </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
+                    <span className="text-paper/55"> </span>
                   </li>
                 </ul>
                 <div className="mt-6 flex items-center gap-3">
