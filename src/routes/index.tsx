@@ -80,7 +80,7 @@ function Index() {
 
       <main id="inizio">
         <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
-          <div className="grid grid-cols-12 items-center gap-6">
+          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-6 md:gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
               <img
                 src={logoAsset.url}
@@ -130,7 +130,7 @@ function Index() {
         </section>
 
         <section id="approccio" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
-          <div className="grid grid-cols-12 items-stretch gap-6">
+          <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-6 md:gap-6">
             <div className="col-span-12 flex flex-col md:col-span-4">
               <span className="font-display text-5xl text-sage/60">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Un metodo, non una dieta</h2>
@@ -141,7 +141,7 @@ function Index() {
                 </div>
               </div>
             </div>
-            <div className="col-span-12 md:col-span-8">
+            <div className="col-span-12 md:col-span-7">
               <p className="leading-relaxed text-ink/70">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Ascolto", "Spazio alle tue domande e al tuo vissuto."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto."]].map(([title, copy]) => (
@@ -172,7 +172,7 @@ function Index() {
         </section>
 
         <section id="chi-sono" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
-          <div className="grid grid-cols-12 items-center gap-8">
+          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">03</span>
@@ -182,7 +182,7 @@ function Index() {
         </section>
 
         <section id="specializzazioni" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
-          <div className="grid grid-cols-12 items-center gap-8">
+          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">04</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
@@ -238,8 +238,8 @@ function Index() {
 
         <section id="prenota" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
           <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
-            <div className="grid grid-cols-12 items-center gap-8">
-              <div className="col-span-12 md:col-span-8">
+            <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
+              <div className="col-span-12 min-w-0 md:col-span-7">
                 <p className="text-xs uppercase tracking-[0.25em] text-sage">06 · Contatti</p>
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
                 <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
@@ -248,8 +248,25 @@ function Index() {
                   <a href="https://ig.me/m/nutrirsiconsapevolmente" target="_blank" rel="noreferrer" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Scrivimi su Instagram</a>
                   <a href="mailto:nutrizionista.chiaramicucci@gmail.com?subject=Richiesta%20di%20informazioni" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Inviami un'e-mail</a>
                 </div>
+                <div className="mt-5 flex items-center gap-3">
+                  <a href="https://www.facebook.com/profile.php?id=61574145247813" target="_blank" rel="noreferrer" aria-label="Facebook" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                    <Facebook className="h-[18px] w-[18px]" />
+                  </a>
+                  <a href="https://ig.me/m/nutrirsiconsapevolmente" target="_blank" rel="noreferrer" aria-label="Instagram" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                    <Instagram className="h-[18px] w-[18px]" />
+                  </a>
+                  <a href="https://wa.me/393791158056" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                    <MessageCircle className="h-[18px] w-[18px]" />
+                  </a>
+                  <a href="https://www.miodottore.it/profilo/chiara-micucci?utm_campaign=664419&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link" target="_blank" rel="noreferrer" aria-label="MioDottore" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
+                    <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 20.3S3.6 14.9 3.6 8.9C3.6 6.1 5.7 4.2 8.2 4.2c1.7 0 3 .9 3.8 2.2.8-1.3 2.1-2.2 3.8-2.2 2.5 0 4.6 1.9 4.6 4.7 0 6-8.4 11.4-8.4 11.4Z" fill="#0CA89A" />
+                      <path d="M3.8 12.8h2.7l1.4-2.8 1.9 4.6 1.4-1.8h2.8" stroke="#F7F3EC" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </a>
+                </div>
               </div>
-              <div className="col-span-12 text-sm leading-relaxed text-paper/65 md:col-span-4">
+              <div className="col-span-12 min-w-0 text-sm leading-relaxed text-paper/65 md:col-span-5">
                 <p>In studio e online</p>
                 <ul className="mt-4 space-y-2">
                   <li className="flex items-start gap-2">
@@ -281,23 +298,6 @@ function Index() {
                     <span className="text-paper/55">Online</span>
                   </li>
                 </ul>
-                <div className="mt-6 flex items-center gap-3">
-                  <a href="https://www.facebook.com/profile.php?id=61574145247813" target="_blank" rel="noreferrer" aria-label="Facebook" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
-                    <Facebook className="h-[18px] w-[18px]" />
-                  </a>
-                  <a href="https://ig.me/m/nutrirsiconsapevolmente" target="_blank" rel="noreferrer" aria-label="Instagram" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
-                    <Instagram className="h-[18px] w-[18px]" />
-                  </a>
-                  <a href="https://wa.me/393791158056" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
-                    <MessageCircle className="h-[18px] w-[18px]" />
-                  </a>
-                  <a href="https://www.miodottore.it/profilo/chiara-micucci?utm_campaign=664419&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link" target="_blank" rel="noreferrer" aria-label="MioDottore" className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5">
-                    <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                      <path d="M12 20.3S3.6 14.9 3.6 8.9C3.6 6.1 5.7 4.2 8.2 4.2c1.7 0 3 .9 3.8 2.2.8-1.3 2.1-2.2 3.8-2.2 2.5 0 4.6 1.9 4.6 4.7 0 6-8.4 11.4-8.4 11.4Z" fill="#0CA89A" />
-                      <path d="M3.8 12.8h2.7l1.4-2.8 1.9 4.6 1.4-1.8h2.8" stroke="#F7F3EC" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </a>
-                </div>
               </div>
             </div>
           </div>
