@@ -63,9 +63,19 @@ function Index() {
   return (
     <div className="min-h-screen bg-paper font-sans text-ink antialiased selection:bg-sage/40">
       <header className="border-b border-ink/10">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-10">
-          <a href="#inizio" className="font-display text-base md:text-lg">
-             <span className="text-terra">Dott.ssa Chiara Micucci</span> Biologa Nutrizionista
+        <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-4 px-5 md:px-10">
+          <a href="#inizio" className="flex min-w-0 items-center gap-3">
+            <img
+              src={logoAsset.url}
+              width={207}
+              height={150}
+              alt="Nutrirsi Consapevolmente"
+              className="h-11 w-auto shrink-0 object-contain md:h-12"
+            />
+            <span className="font-display text-sm leading-tight md:text-base">
+              <span className="block text-terra">Dott.ssa Chiara Micucci</span>
+              <span className="block">Biologa Nutrizionista</span>
+            </span>
           </a>
           <nav aria-label="Navigazione principale" className="hidden items-center gap-6 text-sm text-ink/70 lg:flex">
             <a href="#approccio" className="underline-link">Presentazione</a>
@@ -82,13 +92,6 @@ function Index() {
         <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-6 md:gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
-              <img
-                src={logoAsset.url}
-                width={207}
-                height={150}
-                alt="Nutrirsi Consapevolmente"
-                className="anim d1 mx-auto mb-5 h-auto w-20 object-contain md:mb-7 md:w-24"
-              />
               <h1 className="anim d2 text-balance font-display text-2xl leading-[1.2] md:text-3xl">
                 Non esistono cibi buoni o cattivi, ma{" "}
                 <span className="text-terra">scelte consapevoli.</span>
