@@ -133,22 +133,22 @@ function Index() {
         </section>
 
         <section id="approccio" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
-          <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-6 md:gap-6">
-            <div className="col-span-12 flex flex-col md:col-span-4">
+          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
+            <div className="col-span-12 min-w-0 md:col-span-5">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Un metodo, non una dieta</h2>
-              <div className="mt-auto flex aspect-[4/3] w-full max-w-[220px] items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10 pt-8 md:max-w-[240px]">
-                <div className="flex flex-col items-center gap-2 text-ink/40">
-                  <Camera className="h-6 w-6" strokeWidth={1.5} />
-                  <span className="text-center text-[11px] leading-tight text-ink/40">La tua foto<br />in studio</span>
+              <div className="mt-8 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10">
+                <div className="flex flex-col items-center gap-2.5 text-ink/40">
+                  <Camera className="h-7 w-7" strokeWidth={1.5} />
+                  <span className="text-center text-xs leading-tight text-ink/40">La tua foto<br />in studio</span>
                 </div>
               </div>
             </div>
-            <div className="col-span-12 md:col-span-7">
-              <p className="leading-relaxed text-ink/70">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
+            <div className="col-span-12 min-w-0 md:col-span-7">
+              <p className="text-base leading-relaxed text-ink/70 md:text-lg">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Ascolto", "Spazio alle tue domande e al tuo vissuto."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto."]].map(([title, copy]) => (
-                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
+                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
                 ))}
               </div>
             </div>
@@ -167,7 +167,7 @@ function Index() {
               ["Percorso nutrizionale", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
             ].map(([title, copy], index) => (
               <article key={title} className={index === 1 ? "border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "border-t border-ink/20 pt-6"}>
-                <h3 className="font-display text-xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+                <h3 className="font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
 
               </article>
             ))}
@@ -189,10 +189,10 @@ function Index() {
             <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">04</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Le mie specializzazioni</h2>
-              <p className="mt-5 max-w-[80ch] leading-relaxed text-ink/70">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
+              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Microbiota intestinale", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
-                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg">{title}</h3><p className="mt-1 text-sm text-ink/60">{copy}</p></div>
+                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
                 ))}
               </div>
             </div>
@@ -226,12 +226,12 @@ function Index() {
               ["Metro e bilancia", "La rilevazione del peso e delle circonferenze corporee consente di osservare l’andamento del percorso nel tempo, andando oltre il singolo numero e considerando insieme i diversi cambiamenti."],
             ].map(([title, copy], index) => (
               <article key={title} className={index === 1 ? "flex flex-col border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "flex flex-col border-t border-ink/20 pt-6"}>
-                <h3 className="font-display text-xl">{title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink/65">{copy}</p>
+                <h3 className="font-display text-xl md:text-2xl">{title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
                 <div className="mt-6 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60">
-                  <div className="flex flex-col items-center gap-2 text-ink/40">
-                    <Camera className="h-6 w-6" strokeWidth={1.5} />
-                    <span className="text-center text-[11px] leading-tight">Spazio per la foto<br />dello strumento</span>
+                  <div className="flex flex-col items-center gap-2.5 text-ink/40">
+                    <Camera className="h-7 w-7" strokeWidth={1.5} />
+                    <span className="text-center text-xs leading-tight">Spazio per la foto<br />dello strumento</span>
                   </div>
                 </div>
               </article>
@@ -245,7 +245,7 @@ function Index() {
               <div className="col-span-12 min-w-0 md:col-span-7">
                 <p className="text-xs uppercase tracking-[0.25em] text-sage">06 · Contatti</p>
                 <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl lg:text-5xl">Iniziamo da un primo colloquio.</h2>
-                <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
+                <p className="mt-5 max-w-[46ch] text-base leading-relaxed text-paper/70 md:text-lg">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
                 <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
                   <a href="https://wa.me/393791158056" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-4 py-3 text-center text-sm text-paper transition-transform hover:-translate-y-0.5">Contattami su WhatsApp</a>
                   <a href="https://ig.me/m/nutrirsiconsapevolmente" target="_blank" rel="noreferrer" className="chrome-ring inline-flex items-center justify-center rounded-full border border-paper/40 px-4 py-3 text-center text-sm text-paper transition-colors hover:border-paper hover:bg-paper/5">Scrivimi su Instagram</a>
@@ -269,7 +269,7 @@ function Index() {
                   </a>
                 </div>
               </div>
-              <div className="col-span-12 min-w-0 text-sm leading-relaxed text-paper/65 md:col-span-5">
+              <div className="col-span-12 min-w-0 text-sm leading-relaxed text-paper/65 md:col-span-5 md:text-base">
                 <p>In studio e online</p>
                 <ul className="mt-4 space-y-2">
                   <li className="flex items-start gap-2">
