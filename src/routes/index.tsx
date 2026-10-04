@@ -135,8 +135,8 @@ function Index() {
         <section id="approccio" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
           <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-6 md:gap-6">
             <div className="col-span-12 flex flex-col md:col-span-4">
-              <span className="font-display text-5xl text-sage/60">01</span>
-              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Un metodo, non una dieta</h2>
+              <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
+              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Un metodo, non una dieta</h2>
               <div className="mt-auto flex aspect-[4/3] w-full max-w-[220px] items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10 pt-8 md:max-w-[240px]">
                 <div className="flex flex-col items-center gap-2 text-ink/40">
                   <Camera className="h-6 w-6" strokeWidth={1.5} />
@@ -157,7 +157,7 @@ function Index() {
 
         <section id="percorsi" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28">
           <div className="mb-10 flex items-end justify-between">
-            <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">Come funziona?</h2></div>
+            <div><span className="font-display text-5xl text-sage/60 lg:text-6xl">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">Come funziona?</h2></div>
              
           </div>
           <div className="grid gap-8 md:grid-cols-3 md:gap-6">
@@ -178,8 +178,8 @@ function Index() {
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 md:col-span-8">
-              <span className="font-display text-5xl text-sage/60">03</span>
-              <h2 className="mt-2 font-display text-2xl md:text-3xl">La mia formazione</h2>
+              <span className="font-display text-5xl text-sage/60 lg:text-6xl">03</span>
+              <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">La mia formazione</h2>
             </div>
           </div>
         </section>
@@ -187,8 +187,8 @@ function Index() {
         <section id="specializzazioni" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:order-1 md:col-span-8">
-              <span className="font-display text-5xl text-sage/60">04</span>
-              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl">Le mie specializzazioni</h2>
+              <span className="font-display text-5xl text-sage/60 lg:text-6xl">04</span>
+              <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Le mie specializzazioni</h2>
               <p className="mt-5 max-w-[80ch] leading-relaxed text-ink/70">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Microbiota intestinale", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
@@ -216,8 +216,8 @@ function Index() {
 
         <section id="strumenti" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28">
           <div className="mb-10">
-            <span className="font-display text-5xl text-sage/60">05</span>
-            <h2 className="mt-2 font-display text-2xl md:text-3xl">Gli strumenti</h2>
+            <span className="font-display text-5xl text-sage/60 lg:text-6xl">05</span>
+            <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">Gli strumenti</h2>
           </div>
           <div className="grid gap-8 md:grid-cols-3 md:gap-6">
             {[
@@ -244,7 +244,7 @@ function Index() {
             <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
               <div className="col-span-12 min-w-0 md:col-span-7">
                 <p className="text-xs uppercase tracking-[0.25em] text-sage">06 · Contatti</p>
-                <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl">Iniziamo da un primo colloquio.</h2>
+                <h2 className="mt-4 text-balance font-display text-3xl leading-[1.15] md:text-4xl lg:text-5xl">Iniziamo da un primo colloquio.</h2>
                 <p className="mt-5 max-w-[46ch] leading-relaxed text-paper/70">Raccontami brevemente cosa ti porta qui: valuteremo insieme il percorso più adatto alle tue esigenze.</p>
                 <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
                   <a href="https://wa.me/393791158056" target="_blank" rel="noreferrer" className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-4 py-3 text-center text-sm text-paper transition-transform hover:-translate-y-0.5">Contattami su WhatsApp</a>
