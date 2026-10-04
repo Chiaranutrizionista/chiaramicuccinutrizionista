@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { Camera, Facebook, Instagram, MessageCircle, Star } from "lucide-react";
+import { Camera, Facebook, Instagram, Landmark, Mail, MessageCircle, Phone, Star } from "lucide-react";
 
 const recensioni: [string, string][] = [
   ["Spiegazioni dettagliate e molto attenta alla salute del paziente", "M. S."],
@@ -304,7 +304,38 @@ function Index() {
               </div>
             </div>
           </div>
-          <footer className="mt-10 flex flex-col justify-between gap-3 text-sm text-ink sm:flex-row"><p>Iscritta all'Ordine dei Biologi dell'Emilia-Romagna e delle Marche,  </p><a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link">P. IVA 00000000</a></footer>
+          <footer className="mt-10 flex flex-col justify-between gap-6 text-sm text-ink sm:flex-row sm:gap-10">
+            <ul className="space-y-2.5">
+              <li>
+                <a href="tel:+393791158056" className="inline-flex items-center gap-2.5 transition-colors hover:text-terra">
+                  <Phone className="h-4 w-4 shrink-0 text-terra" strokeWidth={1.6} aria-hidden="true" />
+                  <span>+39 379 115 8056</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:nutrizionista.chiaramicucci@gmail.com" className="inline-flex items-center gap-2.5 transition-colors hover:text-terra">
+                  <Mail className="h-4 w-4 shrink-0 text-terra" strokeWidth={1.6} aria-hidden="true" />
+                  <span>nutrizionista.chiaramicucci@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:pippopum@pec.it" className="inline-flex items-center gap-2.5 transition-colors hover:text-terra">
+                  <Landmark className="h-4 w-4 shrink-0 text-terra" strokeWidth={1.6} aria-hidden="true" />
+                  <span>pippopum@pec.it</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2.5 transition-colors hover:text-terra">
+                  <Instagram className="h-4 w-4 shrink-0 text-terra" strokeWidth={1.6} aria-hidden="true" />
+                  <span>@nutrirsiconsapevolmente</span>
+                </a>
+              </li>
+            </ul>
+            <div className="space-y-2.5">
+              <p>Iscritta all'Ordine dei Biologi dell'Emilia-Romagna e delle Marche,</p>
+              <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link block">P. IVA 00000000</a>
+            </div>
+          </footer>
         </section>
       </main>
     </div>
