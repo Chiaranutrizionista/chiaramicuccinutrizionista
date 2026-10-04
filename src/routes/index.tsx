@@ -63,7 +63,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-paper font-sans text-ink antialiased selection:bg-sage/40">
       <header className="border-b border-ink/10">
-        <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-4 px-5 md:px-10">
+        <div className="mx-auto flex h-20 w-full max-w-[1440px] items-center justify-between gap-4 px-5 md:px-10 lg:px-16">
           <a href="#inizio" className="flex min-w-0 items-center gap-3">
             <img
               src={logoAsset.url}
@@ -89,17 +89,17 @@ function Index() {
       </header>
 
       <main id="inizio">
-        <section className="mx-auto max-w-6xl px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20">
+        <section className="mx-auto w-full max-w-[1440px] px-5 pb-8 pt-10 md:px-10 md:pb-4 md:pt-20 lg:px-16 lg:pt-24">
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-6 md:gap-6">
             <div className="order-2 col-span-12 md:order-1 md:col-span-7">
-              <h1 className="anim d2 text-balance font-display text-2xl leading-[1.2] md:text-3xl">
+              <h1 className="anim d2 text-balance font-display text-2xl leading-[1.2] md:text-3xl lg:text-4xl xl:text-[2.75rem]">
                 Non esistono cibi buoni o cattivi, ma{" "}
                 <span className="text-terra">scelte consapevoli.</span>
               </h1>
-              <p className="anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg">
+              <p className="anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
                 Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo.
               </p>
-              <p className="anim d3 mt-4 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg">
+              <p className="anim d3 mt-4 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
                 Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.
               </p>
 
@@ -132,7 +132,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="approccio" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
+        <section id="approccio" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
           <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-6 md:gap-6">
             <div className="col-span-12 flex flex-col md:col-span-4">
               <span className="font-display text-5xl text-sage/60">01</span>
@@ -155,7 +155,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="percorsi" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+        <section id="percorsi" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28">
           <div className="mb-10 flex items-end justify-between">
             <div><span className="font-display text-5xl text-sage/60">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl">Come funziona?</h2></div>
              
@@ -174,7 +174,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="chi-sono" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+        <section id="chi-sono" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28">
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 md:col-span-8">
@@ -184,7 +184,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="specializzazioni" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 py-16 md:px-10 md:py-24">
+        <section id="specializzazioni" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60">04</span>
@@ -214,7 +214,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="strumenti" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24">
+        <section id="strumenti" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28">
           <div className="mb-10">
             <span className="font-display text-5xl text-sage/60">05</span>
             <h2 className="mt-2 font-display text-2xl md:text-3xl">Gli strumenti</h2>
@@ -239,7 +239,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="prenota" className="reveal mx-auto max-w-6xl scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28">
+        <section id="prenota" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-20 md:px-10 md:pb-28 lg:px-16">
           <div className="chrome-ring rounded-media bg-ink px-7 py-12 text-paper md:px-14 md:py-16">
             <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
               <div className="col-span-12 min-w-0 md:col-span-7">
