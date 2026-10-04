@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { Camera, Facebook, Instagram, MessageCircle, Star } from "lucide-react";
+import { Camera, Facebook, Instagram, Landmark, Mail, MessageCircle, Phone, Star } from "lucide-react";
 
 const recensioni: [string, string][] = [
   ["Spiegazioni dettagliate e molto attenta alla salute del paziente", "M. S."],
