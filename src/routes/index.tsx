@@ -133,20 +133,20 @@ function Index() {
         </section>
 
         <section id="approccio" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
-          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
-            <div className="col-span-12 min-w-0 md:col-span-5">
+          <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-8 md:gap-8">
+            <div className="col-span-12 flex min-w-0 flex-col md:col-span-5">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Un metodo, non una dieta</h2>
-              <div className="mt-8 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10">
+              <div className="mt-8 flex min-h-[260px] w-full flex-1 grow items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10 md:min-h-[300px] lg:min-h-[340px]">
                 <div className="flex flex-col items-center gap-2.5 text-ink/40">
                   <Camera className="h-7 w-7" strokeWidth={1.5} />
                   <span className="text-center text-xs leading-tight text-ink/40">La tua foto<br />in studio</span>
                 </div>
               </div>
             </div>
-            <div className="col-span-12 min-w-0 md:col-span-7">
+            <div className="col-span-12 flex min-w-0 flex-col justify-center md:col-span-7">
               <p className="text-base leading-relaxed text-ink/70 md:text-lg">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.</p>
-              <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
+              <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Ascolto", "Spazio alle tue domande e al tuo vissuto."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto."]].map(([title, copy]) => (
                   <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
                 ))}
