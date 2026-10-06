@@ -110,8 +110,8 @@ function Index() {
               </div>
             </div>
             <div className="order-1 col-span-12 md:order-2 md:col-span-5">
-              <div className="anim d2 float overflow-hidden rounded-media">
-                <img src={portrait} width={1080} height={1350} alt="Dott.ssa Chiara Micucci, biologa nutrizionista, con una mela" className="aspect-[4/5] w-full object-cover" />
+              <div className="anim d2 float overflow-hidden rounded-media bg-paper">
+                <img src={portrait} width={1080} height={1350} alt="Dott.ssa Chiara Micucci, biologa nutrizionista, con una mela" className="aspect-[4/5] w-full object-cover mix-blend-multiply" />
               </div>
             </div>
           </div>
