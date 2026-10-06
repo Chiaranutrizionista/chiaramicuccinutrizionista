@@ -84,8 +84,9 @@ function Index() {
             <a href="#chi-sono" className="underline-link">Formazione</a>
             <a href="#specializzazioni" className="underline-link">Specializzazioni</a>
             <a href="#strumenti" className="underline-link">Strumenti</a>
+            <a href="#prenota" className="underline-link">Contatti</a>
           </nav>
-          <a href="#prenota" className="chrome-ring rounded-full bg-ink px-4 py-2 text-sm text-paper transition-transform hover:-translate-y-0.5">Contatti</a>
+          <a href="#prenota" className="font-display text-base leading-tight text-ink/70 underline-link lg:hidden">Contatti</a>
         </div>
       </header>
 
