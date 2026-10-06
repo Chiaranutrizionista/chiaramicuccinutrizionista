@@ -14,7 +14,8 @@ const recensioni: [string, string][] = [
   ["Bene, soddisfatta, molto professionale, da consigliare", "G. C."],
   ["Dottoressa eccellente sotto ogni profilo ma soprattutto molto incoraggiante. Dettagliata nella spiegazione", "V. F."],
 ];
-import portrait from "../assets/nutritionist-portrait.jpg";
+import portraitAsset from "../assets/presentazione-instagram.png.asset.json";
+const portrait = portraitAsset.url;
 import ingredients from "../assets/mediterranean-ingredients.jpg";
 import microbiotaAsset from "../assets/specializzazione-microbiota.jpg.asset.json";
 const microbiota = microbiotaAsset.url;
@@ -110,7 +111,7 @@ function Index() {
             </div>
             <div className="order-1 col-span-12 md:order-2 md:col-span-5">
               <div className="anim d2 float overflow-hidden rounded-media">
-                <img src={portrait} width={1080} height={1080} alt="Biologa nutrizionista con una mela" className="aspect-square w-full object-cover" />
+                <img src={portrait} width={1080} height={1350} alt="Dott.ssa Chiara Micucci, biologa nutrizionista, con una mela" className="aspect-[4/5] w-full object-cover" />
               </div>
             </div>
           </div>
