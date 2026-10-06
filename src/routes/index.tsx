@@ -78,7 +78,7 @@ function Index() {
               <span className="block">Biologa Nutrizionista</span>
             </span>
           </a>
-          <nav aria-label="Navigazione principale" className="hidden items-center gap-6 text-sm text-ink/70 lg:flex">
+          <nav aria-label="Navigazione principale" className="hidden items-center gap-6 font-display text-base leading-tight text-ink/70 lg:flex xl:text-lg">
             <a href="#approccio" className="underline-link">Presentazione</a>
             <a href="#percorsi" className="underline-link">Metodo</a>
             <a href="#chi-sono" className="underline-link">Formazione</a>
