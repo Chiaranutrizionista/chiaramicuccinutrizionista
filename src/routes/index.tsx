@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { Camera, Facebook, Instagram, Landmark, Mail, MessageCircle, Phone, Star } from "lucide-react";
 
 const recensioni: [string, string][] = [
@@ -336,6 +336,7 @@ function Index() {
             <div className="space-y-2.5">
               <p>Iscritta all'Ordine dei Biologi dell'Emilia-Romagna e delle Marche,</p>
               <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link block">P. IVA 00000000</a>
+              <Link to="/cookie-policy" className="underline-link block w-fit">Cookie Policy</Link>
             </div>
           </footer>
         </section>
