@@ -77,6 +77,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     meta: [
       { charSet: "utf-8" },
+      {
+        httpEquiv: "Content-Security-Policy",
+        content: "font-src 'self'",
+      },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Nutrirsi Consapevolmente" },
       { name: "description", content: "Percorsi personalizzati di nutrizione consapevole." },
