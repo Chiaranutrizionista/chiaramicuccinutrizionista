@@ -12,3 +12,7 @@
 ## Layout rules
 
 - 12-column page grids must use a zero horizontal gap below the `md` breakpoint (`gap-x-0 gap-y-* md:gap-*`): with `gap-8` the eleven column gutters alone measure ~352px, wider than a phone viewport, so the `1fr` tracks collapse to 0 and every section overflows to the right.
+
+## Asset rules
+
+- Load the site fonts from local `@fontsource` packages only, so the page never contacts Google Fonts or another font CDN.
