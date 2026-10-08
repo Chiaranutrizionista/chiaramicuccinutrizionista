@@ -182,7 +182,7 @@ function Index() {
             <div className="col-span-12 min-w-0 md:col-span-8">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">La mia formazione</h2>
-              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Sono una Biologa Nutrizionista con una laurea triennale in Biologia della Nutrizione all’Università di Camerino (L-13) nel 2021 e una laurea magistrale in Scienze della Nutrizione all’Università di Pisa (LM-61) nel 2024.</p>
+              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Sono una Biologa Nutrizionista con una laurea triennale in Biologia della Nutrizione conseguita presso l'Università di Camerino (L-13) nel 2021 e una laurea magistrale in Scienze della Nutrizione ottenuta presso l’Università di Pisa (LM-61) nel 2024.</p>
               <p className="mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Ho conseguito l’abilitazione come Biologa Nutrizionista tramite l’Esame di Stato all’Università del Sannio nel 2024. La mia formazione si è consolidata attraverso tirocini privati presso studi di Biologhe Nutrizioniste.</p>
               <p className="mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Continuo costantemente ad aggiornarmi tramite seminari, corsi ed eventi, sia in presenza che online.</p>
             </div>
