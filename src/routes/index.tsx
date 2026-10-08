@@ -179,9 +179,12 @@ function Index() {
         <section id="chi-sono" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28">
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
-            <div className="col-span-12 md:col-span-8">
+            <div className="col-span-12 min-w-0 md:col-span-8">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">La mia formazione</h2>
+              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Sono una Biologa Nutrizionista con una laurea triennale in Biologia della Nutrizione all’Università di Camerino (L-13) nel 2021 e una laurea magistrale in Scienze della Nutrizione all’Università di Pisa (LM-61) nel 2024.</p>
+              <p className="mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Ho conseguito l’abilitazione come Biologa Nutrizionista tramite l’Esame di Stato all’Università del Sannio nel 2024. La mia formazione si è consolidata attraverso tirocini privati presso studi di Biologhe Nutrizioniste.</p>
+              <p className="mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Continuo costantemente ad aggiornarmi tramite seminari, corsi ed eventi, sia in presenza che online.</p>
             </div>
           </div>
         </section>
