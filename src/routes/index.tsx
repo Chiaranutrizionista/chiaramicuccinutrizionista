@@ -196,9 +196,9 @@ function Index() {
             <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">04</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Le mie specializzazioni</h2>
-              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Aree di approfondimento in cui costruisco percorsi dedicati, integrando evidenza scientifica e ascolto delle tue esigenze specifiche.</p>
+              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Affronto diverse tipologie di patologie, tra cui la tiroidite di Hashimoto, il diabete di tipo 2, la celiachia, l'ipercolesterolemia, la gastrite e il PCOS.{"\n"}Ho anche alcune aree di approfondimento con percorsi specifici, integrando evidenza scientifica e ascolto delle tue condizioni personali.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
-                {[["Microbiota intestinale", "Percorsi per esigenze specifiche e condizioni di salute."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
+                {[["Alimentazione vegetariana", "Educazione ad un'alimentazione più vegetale e meno basata sulla carne."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
                   <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
                 ))}
               </div>
