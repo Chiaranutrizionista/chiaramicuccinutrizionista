@@ -23,6 +23,8 @@ import rieducazione from "../assets/specializzazione-rieducazione.jpg";
 import gravidanza from "../assets/specializzazione-gravidanza.jpg";
 import sportiva from "../assets/specializzazione-sportiva.jpg";
 import logoAsset from "../assets/nutrirsi-consapevolmente-logo.png.asset.json";
+import bioimpedenziometriaAsset from "../assets/strumento-bioimpedenziometria.jpeg.asset.json";
+const bioimpedenziometria = bioimpedenziometriaAsset.url;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -234,10 +236,14 @@ function Index() {
                 <h3 className="font-display text-xl md:text-2xl">{title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
                 <div className="mt-6 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60">
-                  <div className="flex flex-col items-center gap-2.5 text-ink/40">
-                    <Camera className="h-7 w-7" strokeWidth={1.5} />
-                    <span className="text-center text-xs leading-tight">Spazio per la foto<br />dello strumento</span>
-                  </div>
+                  {index === 1 ? (
+                    <img src={bioimpedenziometria} loading="lazy" width={1195} height={896} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover" />
+                  ) : (
+                    <div className="flex flex-col items-center gap-2.5 text-ink/40">
+                      <Camera className="h-7 w-7" strokeWidth={1.5} />
+                      <span className="text-center text-xs leading-tight">Spazio per la foto<br />dello strumento</span>
+                    </div>
+                  )}
                 </div>
               </article>
             ))}
