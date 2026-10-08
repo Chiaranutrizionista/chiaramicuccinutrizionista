@@ -147,9 +147,9 @@ function Index() {
               </div>
             </div>
             <div className="col-span-12 flex min-w-0 flex-col justify-center md:col-span-7">
-              <p className="text-base leading-relaxed text-ink/70 md:text-lg">Partiamo dal tuo contesto: abitudini, storia e obiettivi. Da lì costruiamo un percorso personalizzato, realistico e sostenibile, basato su evidenze e spiegato con parole semplici.&nbsp;Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br /><br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
+              <p className="text-base leading-relaxed text-ink/70 md:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
               <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
-                {[["Ascolto", "Spazio alle tue domande e al tuo vissuto."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto."]].map(([title, copy]) => (
+                {[["Ascolto", "Spazio alle tue domande, al tuo vissuto e alle tue abitudini."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto, con contatti e controlli periodici."]].map(([title, copy]) => (
                   <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
                 ))}
               </div>
