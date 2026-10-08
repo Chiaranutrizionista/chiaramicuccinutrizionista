@@ -333,11 +333,11 @@ function Index() {
                 </a>
               </li>
             </ul>
-            <div className="space-y-2.5">
+            <div className="space-y-2.5 text-right">
               <p>Iscritta all'Ordine dei Biologi dell'Emilia-Romagna e delle Marche,&nbsp;{"\n"}– identificativo n. 5298</p>
-              <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link block">P. IVA&nbsp;02154610436</a>
-              <Link to="/cookie-policy" className="underline-link block w-fit">Cookie Policy</Link>
-              <Link to="/privacy-policy" className="underline-link block w-fit">Privacy Policy</Link>
+              <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link ml-auto block w-fit">P. IVA&nbsp;02154610436</a>
+              <Link to="/cookie-policy" className="underline-link ml-auto block w-fit">Cookie Policy</Link>
+              <Link to="/privacy-policy" className="underline-link ml-auto block w-fit">Privacy Policy</Link>
             </div>
           </footer>
         </section>
