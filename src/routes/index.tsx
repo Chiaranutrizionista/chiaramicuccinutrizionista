@@ -17,8 +17,8 @@ const recensioni: [string, string][] = [
 import portraitAsset from "../assets/presentazione-instagram.png.asset.json";
 const portrait = portraitAsset.url;
 import ingredients from "../assets/mediterranean-ingredients.jpg";
-import microbiotaAsset from "../assets/specializzazione-microbiota.jpg.asset.json";
-const microbiota = microbiotaAsset.url;
+import vegetarianaAsset from "../assets/specializzazione-vegetariana.jpg.asset.json";
+const vegetariana = vegetarianaAsset.url;
 import rieducazione from "../assets/specializzazione-rieducazione.jpg";
 import gravidanza from "../assets/specializzazione-gravidanza.jpg";
 import sportiva from "../assets/specializzazione-sportiva.jpg";
@@ -206,7 +206,7 @@ function Index() {
             <div className="col-span-12 md:order-2 md:col-span-4">
               <div className="grid grid-cols-2 gap-3">
                 {[
-                  { img: microbiota, label: "Alimentazione vegetariana" },
+                  { img: vegetariana, label: "Alimentazione vegetariana" },
                   { img: rieducazione, label: "Rieducazione alimentare" },
                   { img: gravidanza, label: "Alimentazione per la donna" },
                   { img: sportiva, label: "Nutrizione sportiva" },
