@@ -280,10 +280,6 @@ function Index() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55"> </span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
                     <span className="text-paper/55">Matelica (MC) - Farmacia Comunale in Corso Vittorio Emanuele, 77</span>
                   </li>
                   <li className="flex items-start gap-2">
