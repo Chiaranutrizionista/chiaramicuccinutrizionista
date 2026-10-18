@@ -11,3 +11,4 @@
 - [x] Set all selected captions in the "Presentazione" display font (Libre Baskerville), keeping the same sizes and wording
 - [x] Make the four "Ascolto / Evidenza / Flessibilità / Continuità" cards creative and interactive (sage background, hover lift, terracotta accent line, title colour change)
 - [x] Remove the decorative watermark symbols from those four cards
+- [x] Make the three "Gli strumenti" cards interactive: 01/02/03 numbers, measuring-ruler tick rule with a terracotta dot that travels on hover, hover lift, photo zoom, placeholder cue
