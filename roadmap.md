@@ -5,3 +5,4 @@
 - [x] Create a "Nutrizione sportiva" card image in the style of the uploaded flat-lay reference (images-2.jpg) and use it in the specializzazioni grid
 - [x] Insert the uploaded "Dal Fast Food al Piatto Sano" photo into the "Rieducazione alimentare" card with both plates fully visible (square canvas, extended table surface)
 - [x] Create a realistic "vegetarian shopping cart" flat-lay image (chickpeas, beans, wholemeal bread, tomatoes, lettuce, asparagus, avocado, eggs, feta) and use it in the "Alimentazione vegetariana" card
+- [x] Replace the right panel of the "La mia formazione" collage with the uploaded graduation photo, matched in width to the left panel and tone-harmonised
