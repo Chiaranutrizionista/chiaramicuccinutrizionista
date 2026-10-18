@@ -208,7 +208,7 @@ function Index() {
                 {[
                   { img: vegetariana, label: "Alimentazione vegetariana" },
                   { img: rieducazione, label: "Rieducazione alimentare" },
-                  { img: gravidanza, label: "Alimentazione per la donna" },
+                  { img: donna, label: "Alimentazione per la donna" },
                   { img: sportiva, label: "Nutrizione sportiva" },
                 ].map(({ img, label }) => (
                   <figure key={label}>
