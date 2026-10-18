@@ -254,6 +254,7 @@ function Index() {
                   ) : (
                     <div className="flex flex-col items-center gap-2.5 text-ink/40 transition-all duration-500 group-hover:-translate-y-1 group-hover:text-terra/70">
                       <Camera className="h-7 w-7 transition-transform duration-500 group-hover:scale-110" strokeWidth={1.5} />
+                      <span className="text-center text-xs leading-tight">Spazio per la foto<br />dello strumento</span>
 
                     </div>
                   )}
