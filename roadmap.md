@@ -3,3 +3,4 @@
 - [x] Create "Privacy Policy" page from uploaded text, linked from footer under Cookie Policy
 - [x] Replace "Cookie Policy" page text with the uploaded Cookie_Policy_pasted.txt content
 - [x] Create a "Nutrizione sportiva" card image in the style of the uploaded flat-lay reference (images-2.jpg) and use it in the specializzazioni grid
+- [x] Insert the uploaded "Dal Fast Food al Piatto Sano" photo into the "Rieducazione alimentare" card with both plates fully visible (square canvas, extended table surface)
