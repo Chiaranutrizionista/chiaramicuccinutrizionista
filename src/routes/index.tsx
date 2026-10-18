@@ -101,16 +101,16 @@ function Index() {
                 Non esistono cibi buoni o cattivi, ma{" "}
                 <span className="text-terra">scelte consapevoli.</span>
               </h1>
-              <p className="anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
+              <p className="font-display anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
                 Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo.
               </p>
-              <p className="anim d3 mt-4 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
+              <p className="font-display anim d3 mt-4 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
                 Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.
               </p>
 
               <div className="anim d4 mt-9 flex flex-wrap items-center gap-6">
-                <a href="#prenota" className="btn-sheen chrome-ring inline-flex rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Prenota un colloquio</a>
-                <a href="#approccio" className="underline-link text-sm text-ink">Scopri l’approccio →</a>
+                <a href="#prenota" className="font-display btn-sheen chrome-ring inline-flex rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Prenota un colloquio</a>
+                <a href="#approccio" className="font-display underline-link text-sm text-ink">Scopri l’approccio →</a>
               </div>
             </div>
             <div className="order-1 col-span-12 md:order-2 md:col-span-5">
@@ -130,8 +130,8 @@ function Index() {
                     <Star key={s} className="h-3.5 w-3.5 fill-current" />
                   ))}
                 </div>
-                <blockquote className="mt-2 text-sm leading-relaxed text-ink/80">“{testo}”</blockquote>
-                <figcaption className="mt-2 text-xs text-ink/50">MioDottore</figcaption>
+                <blockquote className="font-display mt-2 text-sm leading-relaxed text-ink/80">“{testo}”</blockquote>
+                <figcaption className="font-display mt-2 text-xs text-ink/50">MioDottore</figcaption>
               </figure>
             ))}
           </div>
@@ -150,10 +150,10 @@ function Index() {
               </div>
             </div>
             <div className="col-span-12 flex min-w-0 flex-col justify-center md:col-span-7">
-              <p className="text-base leading-relaxed text-ink/70 md:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
+              <p className="font-display text-base leading-relaxed text-ink/70 md:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
               <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Ascolto", "Spazio alle tue domande, al tuo vissuto e alle tue abitudini."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto, con contatti e controlli periodici."]].map(([title, copy]) => (
-                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
+                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="font-display mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
                 ))}
               </div>
             </div>
@@ -175,7 +175,7 @@ function Index() {
               <article key={title} className={`group relative flex h-full flex-col border-t border-ink/15 px-5 pb-6 pt-5 transition-transform duration-500 hover:-translate-y-1 ${["bg-sage/5", "bg-sage/10", "bg-sage/15", "bg-sage/20"][index]}`}>
                 <span aria-hidden="true" className={`absolute -top-[2px] left-0 h-[3px] bg-terra transition-[width] duration-500 group-hover:w-full ${["w-1/4", "w-1/2", "w-3/4", "w-full"][index]}`} />
                 <span className="font-display text-xs tracking-[0.24em] text-terra">Passo {index + 1}</span>
-                <h3 className="mt-2 font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/70 text-pretty md:text-base">{copy}</p>
+                <h3 className="mt-2 font-display text-xl md:text-2xl">{title}</h3><p className="font-display mt-3 text-sm leading-relaxed text-ink/70 text-pretty md:text-base">{copy}</p>
               </article>
             ))}
           </div>
@@ -187,9 +187,9 @@ function Index() {
             <div className="col-span-12 min-w-0 md:col-span-8">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">La mia formazione</h2>
-              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Sono una Biologa Nutrizionista con una laurea triennale in Biologia della Nutrizione conseguita presso l'Università di Camerino (L-13) nel 2021 e una laurea magistrale in Scienze della Nutrizione ottenuta presso l’Università di Pisa (LM-61) nel 2024.</p>
-              <p className="mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Ho conseguito l’abilitazione come Biologa Nutrizionista tramite l’Esame di Stato all’Università del Sannio nel 2024. La mia formazione si è consolidata attraverso tirocini privati presso studi di Biologhe Nutrizioniste.</p>
-              <p className="mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Continuo costantemente ad aggiornarmi tramite seminari, corsi ed eventi, sia in presenza che online.</p>
+              <p className="font-display mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Sono una Biologa Nutrizionista con una laurea triennale in Biologia della Nutrizione conseguita presso l'Università di Camerino (L-13) nel 2021 e una laurea magistrale in Scienze della Nutrizione ottenuta presso l’Università di Pisa (LM-61) nel 2024.</p>
+              <p className="font-display mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Ho conseguito l’abilitazione come Biologa Nutrizionista tramite l’Esame di Stato all’Università del Sannio nel 2024. La mia formazione si è consolidata attraverso tirocini privati presso studi di Biologhe Nutrizioniste.</p>
+              <p className="font-display mt-4 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Continuo costantemente ad aggiornarmi tramite seminari, corsi ed eventi, sia in presenza che online.</p>
             </div>
           </div>
         </section>
@@ -199,10 +199,10 @@ function Index() {
             <div className="col-span-12 md:order-1 md:col-span-8">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">04</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Le mie specializzazioni</h2>
-              <p className="mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Affronto diverse tipologie di patologie, tra cui la tiroidite di Hashimoto, il diabete di tipo 2, la celiachia, l'ipercolesterolemia, la gastrite e il PCOS.{"\n"}Ho anche alcune aree di approfondimento con percorsi specifici, integrando evidenza scientifica e ascolto delle tue condizioni personali.</p>
+              <p className="font-display mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Affronto diverse tipologie di patologie, tra cui la tiroidite di Hashimoto, il diabete di tipo 2, la celiachia, l'ipercolesterolemia, la gastrite e il PCOS.{"\n"}Ho anche alcune aree di approfondimento con percorsi specifici, integrando evidenza scientifica e ascolto delle tue condizioni personali.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
                 {[["Alimentazione vegetariana", "Educazione ad un'alimentazione più vegetale e meno basata sulla carne."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
-                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
+                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="font-display mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
                 ))}
               </div>
             </div>
@@ -237,7 +237,7 @@ function Index() {
             ].map(([title, copy], index) => (
               <article key={title} className={index === 1 ? "flex flex-col border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "flex flex-col border-t border-ink/20 pt-6"}>
                 <h3 className="font-display text-xl md:text-2xl">{title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
+                <p className="font-display mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
                 <div className="mt-6 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60">
                   {index === 1 ? (
                     <img src={bioimpedenziometria} loading="lazy" width={1195} height={896} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover" />
