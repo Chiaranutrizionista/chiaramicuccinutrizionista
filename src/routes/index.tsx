@@ -168,7 +168,7 @@ function Index() {
           <div className="grid gap-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
             {[
               ["Primo colloquio", "Un primo incontro per conoscerci, fissare i tuoi obiettivi, valutare il tuo stato di salute e stile di vita e definire insieme il punto di partenza."],
-              ["Monitoraggio", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
+              ["Monitoraggio", "Dopo aver preso visione del piano alimentare, ci teniamo aggiornati sugli sviluppi, chiarimenti ed eventuali dubbi da m"],
               ["Controllo", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
               ["Mantenimento", "Le nuove abitudini si consolidano e il percorso si alleggerisce, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
             ].map(([title, copy], index) => (
