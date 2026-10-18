@@ -168,8 +168,8 @@ function Index() {
           <div className="grid gap-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
             {[
               ["Primo colloquio", "Un primo incontro per conoscerci, fissare i tuoi obiettivi, valutare il tuo stato di salute e stile di vita e definire insieme il punto di partenza."],
-              ["Monitoraggio", "Dopo aver preso visione del piano alimentare, ci teniamo aggiornati sugli sviluppi, chiarimenti ed eventuali dubbi da m"],
-              ["Controllo", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
+              ["Monitoraggio", "Dopo aver preso visione del piano alimentare, ci teniamo aggiornati sugli sviluppi, chiarimenti ed eventuali dubbi o domande sorte durante il percorso."],
+              ["Controllo", "Dopo un mese e mezzo dal primo colloquio, ci rivediamo per valutare i cambiamenti dei valori antropometrici e modificare il piano alimentare."],
               ["Mantenimento", "Le nuove abitudini si consolidano e il percorso si alleggerisce, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
             ].map(([title, copy], index) => (
               <article key={title} className={`group relative flex h-full flex-col border-t border-ink/15 px-5 pb-6 pt-5 transition-transform duration-500 hover:-translate-y-1 ${["bg-sage/5", "bg-sage/10", "bg-sage/15", "bg-sage/20"][index]}`}>
