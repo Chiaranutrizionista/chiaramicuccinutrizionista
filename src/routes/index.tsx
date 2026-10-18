@@ -16,7 +16,7 @@ const recensioni: [string, string][] = [
 ];
 import portraitAsset from "../assets/presentazione-instagram.png.asset.json";
 const portrait = portraitAsset.url;
-import ingredients from "../assets/mediterranean-ingredients.jpg";
+import collage from "../assets/laurea-collage.jpg";
 import vegetarianaAsset from "../assets/specializzazione-vegetariana.jpg.asset.json";
 const vegetariana = vegetarianaAsset.url;
 import rieducazione from "../assets/specializzazione-rieducazione.jpg";
@@ -180,7 +180,7 @@ function Index() {
 
         <section id="chi-sono" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28">
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
-            <div className="col-span-12 md:col-span-4"><img src={ingredients} loading="lazy" width={1088} height={1088} alt="Ingredienti freschi della cucina mediterranea" className="aspect-square w-full rounded-media object-cover" /></div>
+            <div className="col-span-12 md:col-span-4"><img src={collage} loading="lazy" width={1600} height={1600} alt="Laurea magistrale in Scienze della Nutrizione all'Università di Pisa" className="aspect-square w-full rounded-media object-cover" /></div>
             <div className="col-span-12 min-w-0 md:col-span-8">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">La mia formazione</h2>
