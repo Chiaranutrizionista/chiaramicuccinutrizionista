@@ -12,3 +12,4 @@
 - [x] Make the four "Ascolto / Evidenza / Flessibilità / Continuità" cards creative and interactive (sage background, hover lift, terracotta accent line, title colour change)
 - [x] Remove the decorative watermark symbols from those four cards
 - [x] Make the three "Gli strumenti" cards interactive: 01/02/03 numbers, measuring-ruler tick rule with a terracotta dot that travels on hover, hover lift, photo zoom, placeholder cue
+- [x] Strip the "Gli strumenti" cards back to hover lift only: removed the 01/02/03 numbers and the measuring-ruler tick rule
