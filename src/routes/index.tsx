@@ -171,9 +171,11 @@ function Index() {
               ["Monitoraggio", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
               ["Controllo", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
               ["Mantenimento", "Le nuove abitudini si consolidano e il percorso si alleggerisce, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
-            ].map(([title, copy]) => (
-              <article key={title} className="border-t border-ink/20 pt-6">
-                <h3 className="font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65 text-pretty md:text-base">{copy}</p>
+            ].map(([title, copy], index) => (
+              <article key={title} className={`group relative border-t border-ink/15 pt-6 transition-transform duration-500 hover:-translate-y-1 ${index % 2 ? "bg-sage/10 px-5 pb-6 lg:-mt-8" : ""}`}>
+                <span aria-hidden="true" className={`absolute -top-[2px] left-0 h-[3px] bg-terra transition-[width] duration-500 group-hover:w-full ${["w-1/4", "w-1/2", "w-3/4", "w-full"][index]}`} />
+                <span className="font-display text-xs tracking-[0.28em] text-sage md:text-sm">0{index + 1}</span>
+                <h3 className="mt-1 font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65 text-pretty md:text-base">{copy}</p>
               </article>
             ))}
           </div>
