@@ -103,10 +103,10 @@ function Index() {
                 Non esistono cibi buoni o cattivi, ma{" "}
                 <span className="text-terra">scelte consapevoli.</span>
               </h1>
-              <p className="font-display anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
+              <p className="font-display anim d3 mt-7 max-w-[52ch] text-base leading-relaxed text-ink/70 lg:text-lg">
                 Un percorso che unisce rigore scientifico e ascolto, per costruire un rapporto sereno con il cibo e abitudini che durano nel tempo.
               </p>
-              <p className="font-display anim d3 mt-4 max-w-[52ch] text-base leading-relaxed text-ink/70 md:text-lg lg:text-xl">
+              <p className="font-display anim d3 mt-4 max-w-[52ch] text-base leading-relaxed text-ink/70 lg:text-lg">
                 Credo che prendersi cura del corpo inizi dall’ascolto. Per questo ogni indicazione nasce dal confronto e si traduce in scelte concrete, comprensibili e compatibili con la vita di ogni giorno.
               </p>
 
