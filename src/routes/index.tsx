@@ -112,7 +112,7 @@ function Index() {
 
               <div className="anim d4 mt-9 flex flex-wrap items-center gap-6">
                 <a href="#prenota" className="font-display btn-sheen chrome-ring inline-flex rounded-full bg-terra px-6 py-3 text-sm text-paper transition-transform hover:-translate-y-0.5">Prenota un colloquio</a>
-                <a href="#approccio" className="font-display underline-link text-sm text-ink">Scopri il percorso→</a>
+                <a href="#percorsi" className="font-display underline-link text-sm text-ink">Scopri il percorso→</a>
               </div>
             </div>
             <div className="order-1 col-span-12 md:order-2 md:col-span-5">
