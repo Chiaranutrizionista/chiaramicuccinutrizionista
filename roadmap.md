@@ -8,3 +8,4 @@
 - [x] Replace the right panel of the "La mia formazione" collage with the uploaded graduation photo, matched in width to the left panel and tone-harmonised
 - [x] Add a fourth "Come funziona?" card (Primo colloquio / Monitoraggio / Controllo / Mantenimento) with the supplied first caption and a drafted Mantenimento caption, formatting unified across the four cards
 - [x] Make the four "Come funziona?" cards dynamic: "Passo N" labels, progressive sage tint, terracotta progress rule that grows across the sequence, hover lift
+- [x] Set all selected captions in the "Presentazione" display font (Libre Baskerville), keeping the same sizes and wording
