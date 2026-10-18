@@ -27,6 +27,8 @@ import logoAsset from "../assets/nutrirsi-consapevolmente-logo.png.asset.json";
 import bioimpedenziometriaAsset from "../assets/strumento-bioimpedenziometria.jpeg.asset.json";
 const bioimpedenziometria = bioimpedenziometriaAsset.url;
 
+const mapsUrl = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -304,23 +306,23 @@ function Index() {
                 <ul className="mt-4 space-y-2">
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55">Camerino (MC) - Studio Osteopata in Viale Giacomo Leopardi, 42 </span>
+                    <a href={mapsUrl("Studio Osteopata, Viale Giacomo Leopardi 42, Camerino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Camerino (MC) - Studio Osteopata in Viale Giacomo Leopardi, 42 </a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55">Matelica (MC) - Farmacia Comunale in Corso Vittorio Emanuele, 77</span>
+                    <a href={mapsUrl("Farmacia Comunale, Corso Vittorio Emanuele 77, Matelica, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Matelica (MC) - Farmacia Comunale in Corso Vittorio Emanuele, 77</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55">Tolentino (MC) - Farmacia '815 in Largo '815, 4</span>
+                    <a href={mapsUrl("Farmacia 815, Largo 815 4, Tolentino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Tolentino (MC) - Farmacia '815 in Largo '815, 4</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55">Passo Ripe San Ginesio (MC) - Palestra Fitness Revolution in Via Picena, 44</span>
+                    <a href={mapsUrl("Fitness Revolution, Via Picena 44, Ripe San Ginesio, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Passo Ripe San Ginesio (MC) - Palestra Fitness Revolution in Via Picena, 44</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <span className="text-paper/55">San Severino Marche (MC) - Sanitaria Shop in Viale della Resistenza, 45</span>
+                    <a href={mapsUrl("Sanitaria Shop, Viale della Resistenza 45, San Severino Marche, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">San Severino Marche (MC) - Sanitaria Shop in Viale della Resistenza, 45</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />

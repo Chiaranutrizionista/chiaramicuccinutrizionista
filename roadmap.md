@@ -18,3 +18,4 @@
 - [x] Slightly reduce the type size of the two hero intro paragraphs (20px -> 18px on desktop, 16px kept on phones)
 - [x] Widen the studio-photo box in section 01 (5/12 -> 6/12), align the "Credo..." paragraph with the "Un metodo, non una dieta" title on desktop, compact the four sage cards
 - [x] Add the same 2px hover lift to the "Scrivimi su Instagram" and "Inviami un'e-mail" buttons, keeping their colours and type unchanged
+- [x] Link each of the five studio addresses to its Google Maps search (Online left unlinked), keeping the same type and colours
