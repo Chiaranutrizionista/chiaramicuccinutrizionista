@@ -169,8 +169,8 @@ function Index() {
             {[
               ["Primo colloquio", "Un primo incontro per conoscerci, fissare i tuoi obiettivi, valutare il tuo stato di salute e stile di vita e definire insieme il punto di partenza."],
               ["Monitoraggio", "Dopo aver preso visione del piano alimentare, ci teniamo aggiornati sugli sviluppi, chiarimenti ed eventuali dubbi o domande sorte durante il percorso."],
-              ["Controllo", "Dopo un mese e mezzo dal primo colloquio, ci rivediamo per valutare i cambiamenti dei valori antropometrici e modificare il piano alimentare."],
-              ["Mantenimento", "Le nuove abitudini si consolidano e il percorso si alleggerisce, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
+              ["Controlli", "Dopo un mese e mezzo dal primo colloquio e con successiva cadenza mensile, ci rivediamo per valutare i cambiamenti dei valori antropometrici e modificare il piano alimentare."],
+              ["Mantenimento", "Una volta raggiunti gli obiettivi prefissati, procediamo con una fase di mantenimento volta a consolidare il percorso fatto finora e a sedimentare uno stile di vita sano ed equilibrato, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
             ].map(([title, copy], index) => (
               <article key={title} className={`group relative flex h-full flex-col border-t border-ink/15 px-5 pb-6 pt-5 transition-transform duration-500 hover:-translate-y-1 ${["bg-sage/5", "bg-sage/10", "bg-sage/15", "bg-sage/20"][index]}`}>
                 <span aria-hidden="true" className={`absolute -top-[2px] left-0 h-[3px] bg-terra transition-[width] duration-500 group-hover:w-full ${["w-1/4", "w-1/2", "w-3/4", "w-full"][index]}`} />
