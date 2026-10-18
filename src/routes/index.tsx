@@ -239,16 +239,23 @@ function Index() {
               ["Bioimpedenziometria", "Un’analisi semplice e non invasiva della composizione corporea, utile per approfondire la distribuzione dei liquidi e della massa magra e interpretare il percorso nutrizionale in modo più completo."],
               ["Metro e bilancia", "La rilevazione del peso e delle circonferenze corporee consente di osservare l’andamento del percorso nel tempo, andando oltre il singolo numero e considerando insieme i diversi cambiamenti."],
             ].map(([title, copy], index) => (
-              <article key={title} className={index === 1 ? "flex flex-col border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "flex flex-col border-t border-ink/20 pt-6"}>
-                <h3 className="font-display text-xl md:text-2xl">{title}</h3>
+              <article key={title} className={`group relative flex flex-col px-5 pb-6 pt-6 transition-all duration-500 hover:-translate-y-1.5 ${index === 1 ? "border-t-2 border-terra bg-sage/10 md:-mt-6" : "border-t border-ink/20 bg-sage/5"}`}>
+                <div className="flex items-baseline gap-3">
+                  <span className="font-display text-2xl leading-none text-sage transition-colors duration-500 group-hover:text-terra md:text-3xl">0{index + 1}</span>
+                  <h3 className="font-display text-xl transition-colors duration-300 group-hover:text-terra md:text-2xl">{title}</h3>
+                </div>
+                <span aria-hidden className="relative mt-3 block h-[10px] w-full opacity-60 transition-opacity duration-500 group-hover:opacity-100" style={{ backgroundImage: "repeating-linear-gradient(to right, var(--color-ink) 0 1px, transparent 1px 11px)", backgroundSize: "100% 6px", backgroundRepeat: "no-repeat" }}>
+                  <span className="absolute left-0 top-1/2 h-2 w-2 -translate-y-1/2 rounded-full bg-terra transition-[left] duration-700 ease-out group-hover:left-[calc(100%_-_0.5rem)]" />
+                </span>
                 <p className="font-display mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
-                <div className="mt-6 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60">
+                <div className="mt-6 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50">
                   {index === 1 ? (
-                    <img src={bioimpedenziometria} loading="lazy" width={1195} height={896} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover" />
+                    <img src={bioimpedenziometria} loading="lazy" width={1195} height={896} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : (
-                    <div className="flex flex-col items-center gap-2.5 text-ink/40">
-                      <Camera className="h-7 w-7" strokeWidth={1.5} />
+                    <div className="flex flex-col items-center gap-2.5 text-ink/40 transition-all duration-500 group-hover:-translate-y-1 group-hover:text-terra/70">
+                      <Camera className="h-7 w-7 transition-transform duration-500 group-hover:scale-110" strokeWidth={1.5} />
                       <span className="text-center text-xs leading-tight">Spazio per la foto<br />dello strumento</span>
+
                     </div>
                   )}
                 </div>
