@@ -20,7 +20,7 @@ import collage from "../assets/laurea-collage.jpg";
 import vegetarianaAsset from "../assets/specializzazione-vegetariana.jpg.asset.json";
 const vegetariana = vegetarianaAsset.url;
 import rieducazione from "../assets/specializzazione-rieducazione.jpg";
-import gravidanza from "../assets/specializzazione-gravidanza.jpg";
+import donna from "../assets/specializzazione-donna.jpg";
 import sportiva from "../assets/specializzazione-sportiva.jpg";
 import logoAsset from "../assets/nutrirsi-consapevolmente-logo.png.asset.json";
 import bioimpedenziometriaAsset from "../assets/strumento-bioimpedenziometria.jpeg.asset.json";
