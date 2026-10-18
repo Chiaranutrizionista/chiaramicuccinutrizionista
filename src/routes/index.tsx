@@ -171,7 +171,7 @@ function Index() {
               ["Monitoraggio", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
               ["Controllo", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
               ["Mantenimento", "Le nuove abitudini si consolidano e il percorso si alleggerisce, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
-            ].map(([title, copy], index) => (
+            ].map(([title, copy]) => (
               <article key={title} className="border-t border-ink/20 pt-6">
                 <h3 className="font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65 text-pretty md:text-base">{copy}</p>
               </article>
