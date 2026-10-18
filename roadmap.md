@@ -19,3 +19,4 @@
 - [x] Widen the studio-photo box in section 01 (5/12 -> 6/12), align the "Credo..." paragraph with the "Un metodo, non una dieta" title on desktop, compact the four sage cards
 - [x] Add the same 2px hover lift to the "Scrivimi su Instagram" and "Inviami un'e-mail" buttons, keeping their colours and type unchanged
 - [x] Link each of the five studio addresses to its Google Maps search (Online left unlinked), keeping the same type and colours
+- [x] Collegamenti Google Maps: cerca solo l'indirizzo scritto, non il nome dello studio
