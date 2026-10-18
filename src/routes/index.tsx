@@ -306,7 +306,7 @@ function Index() {
                 <ul className="mt-4 space-y-2">
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <a href={mapsUrl("Studio Osteopata, Viale Giacomo Leopardi 42, Camerino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Camerino (MC) - Studio Osteopata in Viale Giacomo Leopardi, 42 </a>
+                    <a href={mapsUrl("Viale Giacomo Leopardi 42, Camerino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Camerino (MC) - Studio Osteopata in Viale Giacomo Leopardi, 42 </a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
