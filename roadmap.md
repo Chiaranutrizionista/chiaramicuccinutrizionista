@@ -4,3 +4,4 @@
 - [x] Replace "Cookie Policy" page text with the uploaded Cookie_Policy_pasted.txt content
 - [x] Create a "Nutrizione sportiva" card image in the style of the uploaded flat-lay reference (images-2.jpg) and use it in the specializzazioni grid
 - [x] Insert the uploaded "Dal Fast Food al Piatto Sano" photo into the "Rieducazione alimentare" card with both plates fully visible (square canvas, extended table surface)
+- [x] Create a realistic "vegetarian shopping cart" flat-lay image (chickpeas, beans, wholemeal bread, tomatoes, lettuce, asparagus, avocado, eggs, feta) and use it in the "Alimentazione vegetariana" card
