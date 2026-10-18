@@ -15,3 +15,4 @@
 - [x] Strip the "Gli strumenti" cards back to hover lift only: removed the 01/02/03 numbers and the measuring-ruler tick rule
 - [x] Make the four "Le mie specializzazioni" text cards interactive: sage card, hover lift, terracotta title and growing underline, and a two-way highlight linking each card to its matching photo
 - [x] Point the "Scopri il percorso→" button at the "02 Come funziona?" section (#percorsi)
+- [x] Slightly reduce the type size of the two hero intro paragraphs (20px -> 18px on desktop, 16px kept on phones)
