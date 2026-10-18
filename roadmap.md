@@ -6,3 +6,4 @@
 - [x] Insert the uploaded "Dal Fast Food al Piatto Sano" photo into the "Rieducazione alimentare" card with both plates fully visible (square canvas, extended table surface)
 - [x] Create a realistic "vegetarian shopping cart" flat-lay image (chickpeas, beans, wholemeal bread, tomatoes, lettuce, asparagus, avocado, eggs, feta) and use it in the "Alimentazione vegetariana" card
 - [x] Replace the right panel of the "La mia formazione" collage with the uploaded graduation photo, matched in width to the left panel and tone-harmonised
+- [x] Add a fourth "Come funziona?" card (Primo colloquio / Monitoraggio / Controllo / Mantenimento) with the supplied first caption and a drafted Mantenimento caption, formatting unified across the four cards
