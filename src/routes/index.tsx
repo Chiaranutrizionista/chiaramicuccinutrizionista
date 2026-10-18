@@ -155,7 +155,6 @@ function Index() {
                 {[["Ascolto", "Spazio alle tue domande, al tuo vissuto e alle tue abitudini."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto, con contatti e controlli periodici."]].map(([title, copy], index) => (
                   <div key={title} className="group relative overflow-hidden rounded-media border border-ink/10 bg-sage/5 p-5 transition-all duration-500 hover:-translate-y-1 hover:border-terra/40 hover:bg-sage/15 hover:shadow-lg">
                     <span className="absolute left-0 top-0 h-0 w-[3px] bg-terra transition-[height] duration-500 group-hover:h-full" />
-                    <span aria-hidden className="pointer-events-none absolute -right-2 -top-4 font-display text-7xl text-sage/20 transition-all duration-500 group-hover:-translate-x-2 group-hover:text-terra/20">{["“", "∴", "≈", "∞"][index]}</span>
                     <h3 className="relative font-display text-lg transition-colors duration-300 group-hover:text-terra md:text-xl">{title}</h3>
                     <p className="relative font-display mt-2 text-sm text-ink/60 transition-colors duration-300 group-hover:text-ink/80 md:text-base">{copy}</p>
                   </div>
