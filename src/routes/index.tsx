@@ -175,7 +175,7 @@ function Index() {
               <article key={title} className={`group relative flex h-full flex-col border-t border-ink/15 px-5 pb-6 pt-5 transition-transform duration-500 hover:-translate-y-1 ${["bg-sage/5", "bg-sage/10", "bg-sage/15", "bg-sage/20"][index]}`}>
                 <span aria-hidden="true" className={`absolute -top-[2px] left-0 h-[3px] bg-terra transition-[width] duration-500 group-hover:w-full ${["w-1/4", "w-1/2", "w-3/4", "w-full"][index]}`} />
                 <span className="font-display text-xs tracking-[0.24em] text-terra">Passo {index + 1}</span>
-                <h3 className="mt-2 font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65 text-pretty md:text-base">{copy}</p>
+                <h3 className="mt-2 font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/70 text-pretty md:text-base">{copy}</p>
               </article>
             ))}
           </div>
