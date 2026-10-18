@@ -165,15 +165,15 @@ function Index() {
             <div><span className="font-display text-5xl text-sage/60 lg:text-6xl">02</span><h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">Come funziona?</h2></div>
              
           </div>
-          <div className="grid gap-8 md:grid-cols-3 md:gap-6">
+          <div className="grid gap-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
             {[
-              ["Primo colloquio", "Un incontro per conoscere la tua storia, chiarire i tuoi obiettivi e definire insieme il punto di partenza."],
-              ["Consulenza mirata", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
-              ["Percorso nutrizionale", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
+              ["Primo colloquio", "Un primo incontro per conoscerci, fissare i tuoi obiettivi, valutare il tuo stato di salute e stile di vita e definire insieme il punto di partenza."],
+              ["Monitoraggio", "Un confronto dedicato a esigenze specifiche, con indicazioni chiare, pratiche e documentate."],
+              ["Controllo", "Un piano su misura con incontri periodici per adattare il percorso e consolidare nuove abitudini."],
+              ["Mantenimento", "Le nuove abitudini si consolidano e il percorso si alleggerisce, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
             ].map(([title, copy], index) => (
-              <article key={title} className={index === 1 ? "border-t-2 border-terra bg-sage/10 px-6 py-6 md:-mt-6" : "border-t border-ink/20 pt-6"}>
+              <article key={title} className={index === 1 ? "border-t-2 border-terra bg-sage/10 px-6 py-6 lg:-mt-6" : "border-t border-ink/20 pt-6"}>
                 <h3 className="font-display text-xl md:text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
-
               </article>
             ))}
           </div>
