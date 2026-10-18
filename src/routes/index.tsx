@@ -306,23 +306,23 @@ function Index() {
                 <ul className="mt-4 space-y-2">
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <a href={mapsUrl("Studio Osteopata, Viale Giacomo Leopardi 42, Camerino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Camerino (MC) - Studio Osteopata in Viale Giacomo Leopardi, 42 </a>
+                    <a href={mapsUrl("Viale Giacomo Leopardi 42, Camerino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Camerino (MC) - Studio Osteopata in Viale Giacomo Leopardi, 42 </a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <a href={mapsUrl("Farmacia Comunale, Corso Vittorio Emanuele 77, Matelica, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Matelica (MC) - Farmacia Comunale in Corso Vittorio Emanuele, 77</a>
+                    <a href={mapsUrl("Corso Vittorio Emanuele 77, Matelica, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Matelica (MC) - Farmacia Comunale in Corso Vittorio Emanuele, 77</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <a href={mapsUrl("Farmacia 815, Largo 815 4, Tolentino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Tolentino (MC) - Farmacia '815 in Largo '815, 4</a>
+                    <a href={mapsUrl("Largo 815 4, Tolentino, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Tolentino (MC) - Farmacia '815 in Largo '815, 4</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <a href={mapsUrl("Fitness Revolution, Via Picena 44, Ripe San Ginesio, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Passo Ripe San Ginesio (MC) - Palestra Fitness Revolution in Via Picena, 44</a>
+                    <a href={mapsUrl("Via Picena 44, Ripe San Ginesio, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">Passo Ripe San Ginesio (MC) - Palestra Fitness Revolution in Via Picena, 44</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
-                    <a href={mapsUrl("Sanitaria Shop, Viale della Resistenza 45, San Severino Marche, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">San Severino Marche (MC) - Sanitaria Shop in Viale della Resistenza, 45</a>
+                    <a href={mapsUrl("Viale della Resistenza 45, San Severino Marche, MC")} target="_blank" rel="noreferrer" title="Apri in Google Maps" className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline">San Severino Marche (MC) - Sanitaria Shop in Viale della Resistenza, 45</a>
                   </li>
                   <li className="flex items-start gap-2">
                     <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" />
