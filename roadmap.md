@@ -9,3 +9,5 @@
 - [x] Add a fourth "Come funziona?" card (Primo colloquio / Monitoraggio / Controllo / Mantenimento) with the supplied first caption and a drafted Mantenimento caption, formatting unified across the four cards
 - [x] Make the four "Come funziona?" cards dynamic: "Passo N" labels, progressive sage tint, terracotta progress rule that grows across the sequence, hover lift
 - [x] Set all selected captions in the "Presentazione" display font (Libre Baskerville), keeping the same sizes and wording
+- [x] Make the four "Ascolto / Evidenza / Flessibilità / Continuità" cards creative and interactive (sage background, hover lift, terracotta accent line, title colour change)
+- [x] Remove the decorative watermark symbols from those four cards
