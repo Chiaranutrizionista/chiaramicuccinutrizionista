@@ -141,7 +141,7 @@ function Index() {
 
         <section id="approccio" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
           <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-8 md:gap-8">
-            <div className="col-span-12 flex min-w-0 flex-col md:col-span-5">
+            <div className="col-span-12 flex min-w-0 flex-col md:col-span-6">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Un metodo, non una dieta</h2>
               <div className="mt-8 flex min-h-[260px] w-full flex-1 grow items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10 md:min-h-[300px] lg:min-h-[340px]">
@@ -151,14 +151,15 @@ function Index() {
                 </div>
               </div>
             </div>
-            <div className="col-span-12 flex min-w-0 flex-col justify-center md:col-span-7">
-              <p className="font-display text-base leading-relaxed text-ink/70 md:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
-              <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
+            <div className="col-span-12 flex min-w-0 flex-col md:col-span-6">
+              <span aria-hidden="true" className="hidden font-display text-5xl text-transparent md:block lg:text-6xl">01</span>
+              <p className="font-display mt-6 text-base leading-relaxed text-ink/70 md:mt-2 md:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
+              <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
                 {[["Ascolto", "Spazio alle tue domande, al tuo vissuto e alle tue abitudini."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto, con contatti e controlli periodici."]].map(([title, copy], index) => (
-                  <div key={title} className="group relative overflow-hidden rounded-media border border-ink/10 bg-sage/5 p-5 transition-all duration-500 hover:-translate-y-1 hover:border-terra/40 hover:bg-sage/15 hover:shadow-lg">
+                  <div key={title} className="group relative overflow-hidden rounded-media border border-ink/10 bg-sage/5 p-4 lg:p-5 transition-all duration-500 hover:-translate-y-1 hover:border-terra/40 hover:bg-sage/15 hover:shadow-lg">
                     <span className="absolute left-0 top-0 h-0 w-[3px] bg-terra transition-[height] duration-500 group-hover:h-full" />
-                    <h3 className="relative font-display text-lg transition-colors duration-300 group-hover:text-terra md:text-xl">{title}</h3>
-                    <p className="relative font-display mt-2 text-sm text-ink/60 transition-colors duration-300 group-hover:text-ink/80 md:text-base">{copy}</p>
+                    <h3 className="relative font-display text-lg transition-colors duration-300 group-hover:text-terra">{title}</h3>
+                    <p className="relative font-display mt-2 text-sm text-ink/60 transition-colors duration-300 group-hover:text-ink/80 md:text-sm">{copy}</p>
                   </div>
                 ))}
               </div>
