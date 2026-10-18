@@ -167,7 +167,7 @@ function Index() {
           </div>
           <div className="grid gap-8 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
             {[
-              ["Primo colloquio", "Un primo incontro per conoscerci, fissare i tuoi obiettivi, valutare il tuo stato di salute e stile di vita e definire insieme il punto di partenza."],
+              ["Primo colloquio", "Un primo incontro per conoscerci, fissare i tuoi obiettivi, valutare il tuo stato di salute e stile di vita e definire insieme il punto di partenza, attraverso l'anamnesi e l'utilizzo di strumenti specifici."],
               ["Monitoraggio", "Dopo aver preso visione del piano alimentare, ci teniamo aggiornati sugli sviluppi, chiarimenti ed eventuali dubbi o domande sorte durante il percorso."],
               ["Controlli", "Dopo un mese e mezzo dal primo colloquio e con successiva cadenza mensile, ci rivediamo per valutare i cambiamenti dei valori antropometrici e modificare il piano alimentare."],
               ["Mantenimento", "Una volta raggiunti gli obiettivi prefissati, procediamo con una fase di mantenimento volta a consolidare il percorso fatto finora e a sedimentare uno stile di vita sano ed equilibrato, restando a tua disposizione per controlli e piccoli aggiustamenti quando servono."],
