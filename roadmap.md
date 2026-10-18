@@ -13,3 +13,4 @@
 - [x] Remove the decorative watermark symbols from those four cards
 - [x] Make the three "Gli strumenti" cards interactive: 01/02/03 numbers, measuring-ruler tick rule with a terracotta dot that travels on hover, hover lift, photo zoom, placeholder cue
 - [x] Strip the "Gli strumenti" cards back to hover lift only: removed the 01/02/03 numbers and the measuring-ruler tick rule
+- [x] Make the four "Le mie specializzazioni" text cards interactive: sage card, hover lift, terracotta title and growing underline, and a two-way highlight linking each card to its matching photo

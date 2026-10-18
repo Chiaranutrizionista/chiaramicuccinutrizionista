@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Camera, Facebook, Instagram, Landmark, Mail, MessageCircle, Phone, Star } from "lucide-react";
 
@@ -42,7 +42,9 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  const [focus, setFocus] = useState<string | null>(null);
   useEffect(() => {
+
     const els = Array.from(document.querySelectorAll<HTMLElement>(".reveal"));
     if (els.length === 0) return;
     if (!("IntersectionObserver" in window)) {
@@ -205,10 +207,16 @@ function Index() {
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Le mie specializzazioni</h2>
               <p className="font-display mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Affronto diverse tipologie di patologie, tra cui la tiroidite di Hashimoto, il diabete di tipo 2, la celiachia, l'ipercolesterolemia, la gastrite e il PCOS.{"\n"}Ho anche alcune aree di approfondimento con percorsi specifici, integrando evidenza scientifica e ascolto delle tue condizioni personali.</p>
               <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
-                {[["Alimentazione vegetariana", "Educazione ad un'alimentazione più vegetale e meno basata sulla carne."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]].map(([title, copy]) => (
-                  <div key={title} className="border-t border-ink/15 pt-4"><h3 className="font-display text-lg md:text-xl">{title}</h3><p className="font-display mt-2 text-sm text-ink/60 md:text-base">{copy}</p></div>
+                {([["Alimentazione vegetariana", "Educazione ad un'alimentazione più vegetale e meno basata sulla carne."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."], ["Alimentazione per la donna", "Supporto nutrizionale nei diversi momenti della maternità e della menopausa."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."]] as [string, string][]).map(([title, copy]) => (
+                  <div key={title} onMouseEnter={() => setFocus(title)} onMouseLeave={() => setFocus(null)} className={`group rounded-media border px-5 py-5 transition-all duration-500 hover:-translate-y-1 hover:border-terra/40 hover:bg-sage/15 hover:shadow-lg ${focus === title ? "-translate-y-1 border-terra/40 bg-sage/15 shadow-lg" : "border-ink/10 bg-sage/5"}`}>
+                    <h3 className={`font-display text-lg transition-colors duration-300 group-hover:text-terra md:text-xl ${focus === title ? "text-terra" : ""}`}>{title}</h3>
+                    <span aria-hidden className={`mt-2 block h-[2px] origin-left bg-terra transition-transform duration-500 ease-out group-hover:scale-x-100 ${focus === title ? "scale-x-100" : "scale-x-0"}`} />
+                    <p className={`font-display mt-3 text-sm leading-relaxed transition-colors duration-300 group-hover:text-ink/80 md:text-base ${focus === title ? "text-ink/80" : "text-ink/60"}`}>{copy}</p>
+
+                  </div>
                 ))}
               </div>
+
             </div>
             <div className="col-span-12 md:order-2 md:col-span-4">
               <div className="grid grid-cols-2 gap-3">
@@ -218,12 +226,13 @@ function Index() {
                   { img: donna, label: "Alimentazione per la donna" },
                   { img: sportiva, label: "Nutrizione sportiva" },
                 ].map(({ img, label }) => (
-                  <figure key={label}>
-                    <img src={img} loading="lazy" width={640} height={640} alt={label} className="aspect-square w-full rounded-media object-cover border border-ink/10" />
-                    <figcaption className="mt-2 text-center text-[11px] leading-tight text-ink/55">{label}</figcaption>
+                  <figure key={label} onMouseEnter={() => setFocus(label)} onMouseLeave={() => setFocus(null)} className={`transition-all duration-500 ${focus === label ? "-translate-y-1" : ""} ${focus && focus !== label ? "opacity-50" : ""}`}>
+                    <img src={img} loading="lazy" width={640} height={640} alt={label} className={`aspect-square w-full rounded-media border object-cover transition-all duration-500 ${focus === label ? "border-terra/60 shadow-lg" : "border-ink/10"}`} />
+                    <figcaption className={`mt-2 text-center text-[11px] leading-tight transition-colors duration-500 ${focus === label ? "text-terra" : "text-ink/55"}`}>{label}</figcaption>
                   </figure>
                 ))}
               </div>
+
             </div>
           </div>
         </section>
