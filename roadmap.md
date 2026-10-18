@@ -16,3 +16,4 @@
 - [x] Make the four "Le mie specializzazioni" text cards interactive: sage card, hover lift, terracotta title and growing underline, and a two-way highlight linking each card to its matching photo
 - [x] Point the "Scopri il percorso→" button at the "02 Come funziona?" section (#percorsi)
 - [x] Slightly reduce the type size of the two hero intro paragraphs (20px -> 18px on desktop, 16px kept on phones)
+- [x] Widen the studio-photo box in section 01 (5/12 -> 6/12), align the "Credo..." paragraph with the "Un metodo, non una dieta" title on desktop, compact the four sage cards
