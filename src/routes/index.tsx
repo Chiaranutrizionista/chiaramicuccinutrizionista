@@ -26,6 +26,8 @@ import sportiva from "../assets/specializzazione-sportiva.jpg";
 import logoAsset from "../assets/nutrirsi-consapevolmente-logo.png.asset.json";
 import bioimpedenziometriaAsset from "../assets/strumento-bioimpedenziometria.jpg.asset.json";
 const bioimpedenziometria = bioimpedenziometriaAsset.url;
+import plicometroAsset from "../assets/strumento-plicometro.jpg.asset.json";
+const plicometro = plicometroAsset.url;
 
 const mapsUrl = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 
@@ -256,7 +258,9 @@ function Index() {
 
                 <p className="font-display mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
                 <div className="mt-6 flex aspect-[18/19] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50">
-                  {index === 1 ? (
+                  {index === 0 ? (
+                    <img src={plicometro} loading="lazy" width={896} height={946} alt="Rilevazione plicometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
+                  ) : index === 1 ? (
                     <img src={bioimpedenziometria} loading="lazy" width={1440} height={1520} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : (
                     <div className="flex flex-col items-center gap-2.5 text-ink/40 transition-all duration-500 group-hover:-translate-y-1 group-hover:text-terra/70">
