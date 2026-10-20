@@ -20,3 +20,4 @@
 - [x] Add the same 2px hover lift to the "Scrivimi su Instagram" and "Inviami un'e-mail" buttons, keeping their colours and type unchanged
 - [x] Link each of the five studio addresses to its Google Maps search (Online left unlinked), keeping the same type and colours
 - [x] Collegamenti Google Maps: cerca solo l'indirizzo scritto, non il nome dello studio
+- [x] Sostituire la foto della Bioimpedenziometria con IMG-20261020-WA0086.jpg senza modificarla (cornice 4:3 -> 3:4 perché l'intera foto stia senza taglio; rimosso il vecchio asset)
