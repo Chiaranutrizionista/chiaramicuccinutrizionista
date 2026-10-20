@@ -255,9 +255,9 @@ function Index() {
                 <h3 className="font-display text-xl transition-colors duration-300 group-hover:text-terra md:text-2xl">{title}</h3>
 
                 <p className="font-display mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
-                <div className="mt-6 flex aspect-[3/4] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50">
+                <div className="mt-6 flex aspect-[18/19] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50">
                   {index === 1 ? (
-                    <img src={bioimpedenziometria} loading="lazy" width={1440} height={1920} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
+                    <img src={bioimpedenziometria} loading="lazy" width={1440} height={1520} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : (
                     <div className="flex flex-col items-center gap-2.5 text-ink/40 transition-all duration-500 group-hover:-translate-y-1 group-hover:text-terra/70">
                       <Camera className="h-7 w-7 transition-transform duration-500 group-hover:scale-110" strokeWidth={1.5} />
