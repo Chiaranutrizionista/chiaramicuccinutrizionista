@@ -22,3 +22,4 @@
 - [x] Collegamenti Google Maps: cerca solo l'indirizzo scritto, non il nome dello studio
 - [x] Sostituire la foto della Bioimpedenziometria con IMG-20261020-WA0086.jpg senza modificarla (cornice 4:3 -> 3:4 perché l'intera foto stia senza taglio; rimosso il vecchio asset)
 - [x] Tagliare la foto della Bioimpedenziometria all'altezza della porta (tolta la parete bianca in alto, testa intera; cornice 3/4 -> 18/19 per seguire la nuova forma)
+- [x] Inserire la foto del Plicometro nel primo riquadro degli strumenti (ritaglio di 249px in basso per seguire la cornice 18/19, nessun ritocco; testa intera, volto paziente sfocato)
