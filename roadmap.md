@@ -21,3 +21,4 @@
 - [x] Link each of the five studio addresses to its Google Maps search (Online left unlinked), keeping the same type and colours
 - [x] Collegamenti Google Maps: cerca solo l'indirizzo scritto, non il nome dello studio
 - [x] Sostituire la foto della Bioimpedenziometria con IMG-20261020-WA0086.jpg senza modificarla (cornice 4:3 -> 3:4 perché l'intera foto stia senza taglio; rimosso il vecchio asset)
+- [x] Tagliare la foto della Bioimpedenziometria all'altezza della porta (tolta la parete bianca in alto, testa intera; cornice 3/4 -> 18/19 per seguire la nuova forma)
