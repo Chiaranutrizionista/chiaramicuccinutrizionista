@@ -28,6 +28,8 @@ import bioimpedenziometriaAsset from "../assets/strumento-bioimpedenziometria.jp
 const bioimpedenziometria = bioimpedenziometriaAsset.url;
 import plicometroAsset from "../assets/strumento-plicometro.jpg.asset.json";
 const plicometro = plicometroAsset.url;
+import metroBilanciaAsset from "../assets/strumento-metro-bilancia.jpg.asset.json";
+const metroBilancia = metroBilanciaAsset.url;
 
 const mapsUrl = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 
