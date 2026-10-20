@@ -25,3 +25,4 @@
 - [x] Inserire la foto del Plicometro nel primo riquadro degli strumenti (ritaglio di 249px in basso per seguire la cornice 18/19, nessun ritocco; testa intera, volto paziente sfocato)
 - [x] Collage diagonale per «Metro e bilancia»: Metro.jpeg a sinistra (privilegiata, ~60%), bilancia a destra, cucitura diagonale crema; asset strumento-metro-bilancia.jpg, segnaposto Camera rimosso dalla terza card
 - [x] Collage «Metro e bilancia» v2: diagonale più ripida, bilancia più visibile, senza riga crema di taglio
+- [x] Collage metro-bilancia v3: diagonale spostata a destra e in basso (seam 1080->440), ragazza con metro e parte bassa della bilancia piu visibili
