@@ -26,3 +26,4 @@
 - [x] Collage diagonale per «Metro e bilancia»: Metro.jpeg a sinistra (privilegiata, ~60%), bilancia a destra, cucitura diagonale crema; asset strumento-metro-bilancia.jpg, segnaposto Camera rimosso dalla terza card
 - [x] Collage «Metro e bilancia» v2: diagonale più ripida, bilancia più visibile, senza riga crema di taglio
 - [x] Collage metro-bilancia v3: diagonale spostata a destra e in basso (seam 1080->440), ragazza con metro e parte bassa della bilancia piu visibili
+- [x] Inserire la foto dello studio nel riquadro di #approccio: foto intera, centrata, su fascia color salvia (passe-partout)
