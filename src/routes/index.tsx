@@ -152,8 +152,8 @@ function Index() {
             <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Un metodo, non una dieta</h2>
-              <div className="mt-8 w-full overflow-hidden rounded-media border border-ink/15">
-                <img src={studio} width={1448} height={1086} alt="La biologa nutrizionista nel suo studio, seduta alla scrivania" className="block h-auto w-full" />
+              <div className="mt-8 flex min-h-[260px] w-full flex-1 grow items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/45 md:min-h-[300px] lg:min-h-[340px]">
+                <img src={studio} width={1448} height={1086} alt="La biologa nutrizionista nel suo studio, seduta alla scrivania" className="h-full w-full object-contain" />
               </div>
             </div>
             <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
