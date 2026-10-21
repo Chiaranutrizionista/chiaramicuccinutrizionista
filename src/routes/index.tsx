@@ -247,7 +247,7 @@ function Index() {
             <span className="font-display text-5xl text-sage/60 lg:text-6xl">05</span>
             <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">Gli strumenti</h2>
           </div>
-          <div className="grid gap-8 md:grid-cols-3 md:gap-6">
+          <div className="grid items-start gap-8 md:grid-cols-[1.61fr_1.61fr_1fr] md:gap-6">
             {[
               ["Plicometro", "Permette di misurare le pliche cutanee in punti specifici del corpo e di seguire nel tempo i cambiamenti del tessuto adiposo sottocutaneo, attraverso rilevazioni accurate e ripetibili."],
               ["Bioimpedenziometria", "Un’analisi semplice e non invasiva della composizione corporea, utile per approfondire la distribuzione dei liquidi e della massa magra e interpretare il percorso nutrizionale in modo più completo."],
@@ -257,13 +257,13 @@ function Index() {
                 <h3 className="font-display text-xl transition-colors duration-300 group-hover:text-terra md:text-2xl">{title}</h3>
 
                 <p className="font-display mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
-                <div className={`mt-6 flex aspect-[18/19] w-full items-center justify-center overflow-hidden ${index === 2 ? "" : "rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50"}`}>
+                <div className={`mt-6 flex w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50 ${index === 2 ? "aspect-[307/561]" : "aspect-[18/19]"}`}>
                   {index === 0 ? (
                     <img src={plicometro} loading="lazy" width={896} height={946} alt="Rilevazione plicometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : index === 1 ? (
                     <img src={bioimpedenziometria} loading="lazy" width={1440} height={1520} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : (
-                    <img src={metroBilancia} loading="lazy" width={614} height={1122} alt="Misurazione con metro e pesata su bilancia in studio" className="h-full w-auto rounded-media shadow-md ring-1 ring-ink/10" />
+                    <img src={metroBilancia} loading="lazy" width={614} height={1122} alt="Misurazione con metro e pesata su bilancia in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   )}
                 </div>
               </article>
