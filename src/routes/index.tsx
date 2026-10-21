@@ -157,8 +157,11 @@ function Index() {
               </div>
             </div>
             <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
-              <span aria-hidden="true" className="hidden font-display text-5xl text-transparent lg:block lg:text-6xl">01</span>
-              <p className="font-display mt-6 text-base leading-relaxed text-ink/70 lg:mt-[4px] lg:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
+              <div aria-hidden="true" className="hidden lg:block">
+                <span className="font-display text-6xl text-transparent">01</span>
+                <h2 className="mt-2 font-display text-4xl text-transparent">Un metodo, non una dieta</h2>
+              </div>
+              <p className="font-display mt-6 text-base leading-relaxed text-ink/70 lg:mt-8 lg:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
               <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
                 {[["Ascolto", "Spazio alle tue domande, al tuo vissuto e alle tue abitudini."], ["Evidenza", "Scelte fondate sulla scienza, mai sulle mode."], ["Flessibilità", "Un piano che vive con te, non contro di te."], ["Continuità", "Un accompagnamento oltre il primo consulto, con contatti e controlli periodici."]].map(([title, copy], index) => (
                   <div key={title} className="group relative overflow-hidden rounded-media border border-ink/10 bg-sage/5 p-4 lg:p-5 transition-all duration-500 hover:-translate-y-1 hover:border-terra/40 hover:bg-sage/15 hover:shadow-lg">
