@@ -149,14 +149,14 @@ function Index() {
 
         <section id="approccio" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
           <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-8 md:gap-8">
-            <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
+            <div className="col-span-12 flex min-w-0 flex-col lg:col-span-7">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Un metodo, non una dieta</h2>
               <div className="mt-8 w-full overflow-hidden rounded-media border border-ink/15">
                 <img src={studio} width={1448} height={1086} alt="La biologa nutrizionista nel suo studio, seduta alla scrivania" className="block h-auto w-full" />
               </div>
             </div>
-            <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
+            <div className="col-span-12 flex min-w-0 flex-col justify-between lg:col-span-5">
               <span aria-hidden="true" className="hidden font-display text-5xl text-transparent lg:block lg:text-6xl">01</span>
               <p className="font-display mt-6 text-base leading-relaxed text-ink/70 lg:mt-[4px] lg:text-lg">Credo in un percorso costruito su misura, basato sull’ascolto e su obiettivi realistici e sostenibili nel tempo. Non propongo diete restrittive, ma percorsi personalizzati che aiutano a costruire un rapporto sereno con il cibo, migliorando salute, energia e benessere.<br />Il mio approccio si concentra su un'alimentazione basata sulla dieta mediterranea, ponendo maggior attenzione sulle proprietà degli alimenti di origine vegetale.</p>
               <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
