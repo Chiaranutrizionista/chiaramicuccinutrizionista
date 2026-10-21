@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Camera, Facebook, Instagram, Landmark, Mail, MessageCircle, Phone, Star } from "lucide-react";
+import { Facebook, Instagram, Landmark, Mail, MessageCircle, Phone, Star } from "lucide-react";
 
 const recensioni: [string, string][] = [
   ["Spiegazioni dettagliate e molto attenta alla salute del paziente", "M. S."],
@@ -30,6 +30,8 @@ import plicometroAsset from "../assets/strumento-plicometro.jpg.asset.json";
 const plicometro = plicometroAsset.url;
 import metroBilanciaAsset from "../assets/strumento-metro-bilancia.jpg.asset.json";
 const metroBilancia = metroBilanciaAsset.url;
+import studioAsset from "../assets/studio-nutrizionista.png.asset.json";
+const studio = studioAsset.url;
 
 const mapsUrl = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 
@@ -150,11 +152,8 @@ function Index() {
             <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Un metodo, non una dieta</h2>
-              <div className="mt-8 flex min-h-[260px] w-full flex-1 grow items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-sage/10 md:min-h-[300px] lg:min-h-[340px]">
-                <div className="flex flex-col items-center gap-2.5 text-ink/40">
-                  <Camera className="h-7 w-7" strokeWidth={1.5} />
-                  <span className="text-center text-xs leading-tight text-ink/40">La tua foto<br />in studio</span>
-                </div>
+              <div className="mt-8 w-full overflow-hidden rounded-media border border-ink/15">
+                <img src={studio} width={1448} height={1086} alt="La biologa nutrizionista nel suo studio, seduta alla scrivania" className="block h-auto w-full" />
               </div>
             </div>
             <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
