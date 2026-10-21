@@ -27,3 +27,4 @@
 - [x] Collage «Metro e bilancia» v2: diagonale più ripida, bilancia più visibile, senza riga crema di taglio
 - [x] Collage metro-bilancia v3: diagonale spostata a destra e in basso (seam 1080->440), ragazza con metro e parte bassa della bilancia piu visibili
 - [x] Inserire la foto dello studio nel riquadro di #approccio: foto intera, centrata, su fascia color salvia (passe-partout)
+- [x] Rimuovere le bande salvia dal riquadro di #approccio: cornice con lo stesso rapporto della foto (1448/1086), immagine integra senza tagli, sezione invariata
