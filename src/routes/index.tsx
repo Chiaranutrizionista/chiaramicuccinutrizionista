@@ -28,7 +28,7 @@ import bioimpedenziometriaAsset from "../assets/strumento-bioimpedenziometria.jp
 const bioimpedenziometria = bioimpedenziometriaAsset.url;
 import plicometroAsset from "../assets/strumento-plicometro.jpg.asset.json";
 const plicometro = plicometroAsset.url;
-import metroBilanciaAsset from "../assets/strumento-metro-bilancia.jpg.asset.json";
+import metroBilanciaAsset from "../assets/strumento-metro-bilancia.png.asset.json";
 const metroBilancia = metroBilanciaAsset.url;
 import studioAsset from "../assets/studio-nutrizionista.png.asset.json";
 const studio = studioAsset.url;
@@ -257,13 +257,13 @@ function Index() {
                 <h3 className="font-display text-xl transition-colors duration-300 group-hover:text-terra md:text-2xl">{title}</h3>
 
                 <p className="font-display mt-3 text-sm leading-relaxed text-ink/65 md:text-base">{copy}</p>
-                <div className={`flex w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50 ${index === 2 ? "mt-auto aspect-[3/2]" : "mt-6 aspect-[18/19]"}`}>
+                <div className="mt-6 flex aspect-[18/19] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50">
                   {index === 0 ? (
                     <img src={plicometro} loading="lazy" width={896} height={946} alt="Rilevazione plicometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : index === 1 ? (
                     <img src={bioimpedenziometria} loading="lazy" width={1440} height={1520} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : (
-                    <img src={metroBilancia} loading="lazy" width={1920} height={1280} alt="Misurazione con metro e pesata su bilancia in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
+                    <img src={metroBilancia} loading="lazy" width={614} height={1122} alt="Misurazione con metro e pesata su bilancia in studio" className="h-full w-auto rounded-media shadow-md" />
                   )}
                 </div>
               </article>
