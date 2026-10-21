@@ -28,3 +28,4 @@
 - [x] Collage metro-bilancia v3: diagonale spostata a destra e in basso (seam 1080->440), ragazza con metro e parte bassa della bilancia piu visibili
 - [x] Inserire la foto dello studio nel riquadro di #approccio: foto intera, centrata, su fascia color salvia (passe-partout)
 - [x] Rimuovere le bande salvia dal riquadro di #approccio: cornice con lo stesso rapporto della foto (1448/1086), immagine integra senza tagli, sezione invariata
+- [x] Allineare il bordo inferiore delle quattro card di #approccio a quello della foto: colonna destra spinta in basso (justify-end), paragrafo libero di scendere, card e spaziatura compattate (delta 1px a 1206/1280/1440px)
