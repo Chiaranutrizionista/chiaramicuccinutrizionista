@@ -263,7 +263,7 @@ function Index() {
                   ) : index === 1 ? (
                     <img src={bioimpedenziometria} loading="lazy" width={1440} height={1520} alt="Rilevazione bioimpedenziometrica in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   ) : (
-                    <img src={metroBilancia} loading="lazy" width={614} height={1122} alt="Misurazione con metro e pesata su bilancia in studio" className="h-full w-auto rounded-media shadow-md" />
+                    <img src={metroBilancia} loading="lazy" width={1220} height={1289} alt="Misurazione della circonferenza del braccio e pesata su bilancia in studio" className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]" />
                   )}
                 </div>
               </article>
