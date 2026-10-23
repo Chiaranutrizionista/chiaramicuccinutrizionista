@@ -223,7 +223,7 @@ function Index() {
               </div>
 
             </div>
-            <div className="col-span-12 md:order-2 md:col-span-4">
+            <div className="col-span-12 md:order-2 md:col-span-4 lg:flex lg:flex-col lg:justify-end lg:self-stretch">
               <div className="grid grid-cols-2 gap-3">
                 {[
                   { img: vegetariana, label: "Alimentazione vegetariana" },
