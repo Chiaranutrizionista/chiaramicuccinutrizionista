@@ -34,3 +34,4 @@
 - [x] Partita IVA nel piè di pagina resa testo semplice (non più link a Instagram), allineamento a destra invariato
 - [x] Lingua della pagina dichiarata in italiano (lang="it")
 - [x] Scambiate le card «Nutrizione sportiva» e «Rieducazione alimentare» e le rispettive foto: ora sportiva in alto, rieducazione in basso
+- [x] Desktop #specializzazioni: didascalie in basso allineate esattamente al bordo sotto le due card corrispondenti (e foto in alto agganciate alle card in alto); titolo/testo spostati sopra la griglia, colonne 8/12 e 4/12 invariate, foto non ritagliate
