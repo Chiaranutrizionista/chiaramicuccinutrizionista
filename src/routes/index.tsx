@@ -206,12 +206,14 @@ function Index() {
         </section>
 
         <section id="specializzazioni" className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28">
-          <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
-            <div className="col-span-12 md:order-1 md:col-span-8">
+          <div className="max-w-[80ch]">
               <span className="font-display text-5xl text-sage/60 lg:text-6xl">04</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">Le mie specializzazioni</h2>
               <p className="font-display mt-5 max-w-[80ch] text-base leading-relaxed text-ink/70 md:text-lg">Affronto diverse tematiche legate all'alimentazione, tra cui gestione della fame nervosa, problematiche correlate all'intestino, ricomposizione corporea,{"\u00a0"}e varie tipologie di patologie{"\u00a0"}legate ad esempio alla tiroide, al diabete, ma anche celiachia, ipercolesterolemia, gastrite e PCOS.{"\u00a0"}Tratto alcune aree di approfondimento con percorsi specifici, integrando evidenza scientifica e ascolto delle tue condizioni personali.</p>
-              <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
+          </div>
+          <div className="mt-8 grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8 lg:items-stretch">
+            <div className="col-span-12 md:order-1 md:col-span-8">
+              <div className="grid h-full grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:content-between">
                 {([["Alimentazione vegetariana", "Educazione ad un'alimentazione più vegetale e meno basata sulla carne."], ["Nutrizione sportiva", "Strategie alimentari in linea con i tuoi obiettivi di allenamento."], ["Alimentazione per la donna", "Supporto nutrizionale nelle diverse fasi della vita di una donna, dalla gestione della sindrome premestruale, alle fasi del ciclo mestruale e altre patologie come endometriosi e PCOS, fino alla maternità, allattamento e menopausa."], ["Rieducazione alimentare", "Ritrovare un rapporto sereno e consapevole con il cibo."]] as [string, string][]).map(([title, copy]) => (
                   <div key={title} onMouseEnter={() => setFocus(title)} onMouseLeave={() => setFocus(null)} className={`group rounded-media border px-5 py-5 transition-all duration-500 hover:-translate-y-1 hover:border-terra/40 hover:bg-sage/15 hover:shadow-lg ${focus === title ? "-translate-y-1 border-terra/40 bg-sage/15 shadow-lg" : "border-ink/10 bg-sage/5"}`}>
                     <h3 className={`font-display text-lg transition-colors duration-300 group-hover:text-terra md:text-xl ${focus === title ? "text-terra" : ""}`}>{title}</h3>
@@ -223,8 +225,8 @@ function Index() {
               </div>
 
             </div>
-            <div className="col-span-12 md:order-2 md:col-span-4 lg:flex lg:flex-col lg:justify-end lg:self-stretch">
-              <div className="grid grid-cols-2 gap-3">
+            <div className="col-span-12 md:order-2 md:col-span-4">
+              <div className="grid h-full grid-cols-2 gap-3 lg:content-between">
                 {[
                   { img: vegetariana, label: "Alimentazione vegetariana" },
                   { img: sportiva, label: "Nutrizione sportiva" },
