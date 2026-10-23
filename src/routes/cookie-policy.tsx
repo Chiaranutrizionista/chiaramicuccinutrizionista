@@ -93,7 +93,7 @@ function CookiePolicy() {
           </Section>
         </div>
 
-        <p className="mt-16 border-t border-ink/15 pt-6 text-sm text-ink/60">Ultimo aggiornamento: 7 ottobre 2026</p>
+        <p className="mt-16 border-t border-ink/15 pt-6 text-sm text-ink/60">Ultimo aggiornamento: 25 ottobre 2026</p>
       </main>
     </div>
   );
