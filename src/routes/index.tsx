@@ -361,7 +361,7 @@ function Index() {
             </ul>
             <div className="space-y-2.5 text-right">
               <p>Iscritta all'Ordine dei Biologi dell'Emilia-Romagna e delle Marche,&nbsp;{"\n"}– identificativo n. 5298</p>
-              <a href="https://www.instagram.com/nutrirsiconsapevolmente/" target="_blank" rel="noreferrer" className="underline-link ml-auto block w-fit">P. IVA&nbsp;02154610436</a>
+              <span className="ml-auto block w-fit">P. IVA&nbsp;02154610436</span>
               <Link to="/cookie-policy" className="underline-link ml-auto block w-fit">Cookie Policy</Link>
               <Link to="/privacy-policy" className="underline-link ml-auto block w-fit">Privacy Policy</Link>
             </div>

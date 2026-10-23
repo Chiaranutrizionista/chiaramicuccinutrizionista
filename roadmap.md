@@ -31,3 +31,5 @@
 - [x] Allineare il bordo inferiore delle quattro card di #approccio a quello della foto: colonna destra spinta in basso (justify-end), paragrafo libero di scendere, card e spaziatura compattate (delta 1px a 1206/1280/1440px)
 - [x] Sostituire la foto di «Metro e bilancia» con la collage verticale 614x1122 (Progetto_senza_titolo_1.png): riquadro identico agli altri due, foto intera senza taglio (stessa altezza delle altre foto, più stretta); verificato 1206/1440/390px, build OK
 - [x] Sostituire la foto di «Metro e bilancia» con Misurazioni_cliniche_del_paziente.png (1220x1289, rapporto ~18:19): riquadro a tutta superficie come gli altri due, nessuna banda laterale; rimossi i due asset precedenti (jpg e png)
+- [x] Partita IVA nel piè di pagina resa testo semplice (non più link a Instagram), allineamento a destra invariato
+- [x] Lingua della pagina dichiarata in italiano (lang="it")
