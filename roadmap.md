@@ -33,3 +33,4 @@
 - [x] Sostituire la foto di «Metro e bilancia» con Misurazioni_cliniche_del_paziente.png (1220x1289, rapporto ~18:19): riquadro a tutta superficie come gli altri due, nessuna banda laterale; rimossi i due asset precedenti (jpg e png)
 - [x] Partita IVA nel piè di pagina resa testo semplice (non più link a Instagram), allineamento a destra invariato
 - [x] Lingua della pagina dichiarata in italiano (lang="it")
+- [x] Scambiate le card «Nutrizione sportiva» e «Rieducazione alimentare» e le rispettive foto: ora sportiva in alto, rieducazione in basso
