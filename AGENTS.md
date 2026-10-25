@@ -16,3 +16,7 @@
 ## Asset rules
 
 - Load the site fonts from local `@fontsource` packages only, so the page never contacts Google Fonts or another font CDN.
+
+## Formatting rules
+
+- Keep the whole project Prettier-clean (`bunx prettier --write .`) before any export or Git sync, so the repository a client pulls is already formatted; Lovable's own metadata under `.lovable` stays out of Prettier.
