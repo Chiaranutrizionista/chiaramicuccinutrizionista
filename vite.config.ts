@@ -12,4 +12,12 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Pin the Cloudflare Workers target for builds outside Lovable (GitHub / Cloudflare CI),
+  // using the same output layout Lovable uses: dist/client (static assets) and
+  // dist/server (Worker + generated wrangler.json). Inside Lovable these values are pinned anyway.
+  nitro: {
+    preset: "cloudflare-module",
+    output: { dir: "dist", serverDir: "dist/server", publicDir: "dist/client" },
+    cloudflare: { nodeCompat: true, deployConfig: true },
+  },
 });
