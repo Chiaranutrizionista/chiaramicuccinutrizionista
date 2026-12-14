@@ -20,24 +20,19 @@ const recensioni: [string, string][] = [
     "V. F.",
   ],
 ];
-import portraitAsset from "../assets/presentazione-instagram.png.asset.json";
-const portrait = portraitAsset.url;
-import collage from "../assets/laurea-collage.jpg";
-import vegetarianaAsset from "../assets/specializzazione-vegetariana.jpg.asset.json";
-const vegetariana = vegetarianaAsset.url;
-import rieducazioneAsset from "../assets/specializzazione-rieducazione.jpg.asset.json";
-const rieducazione = rieducazioneAsset.url;
-import donna from "../assets/specializzazione-donna.jpg";
-import sportiva from "../assets/specializzazione-sportiva.jpg";
-import logoAsset from "../assets/nutrirsi-consapevolmente-logo.png.asset.json";
-import bioimpedenziometriaAsset from "../assets/strumento-bioimpedenziometria.jpg.asset.json";
-const bioimpedenziometria = bioimpedenziometriaAsset.url;
-import plicometroAsset from "../assets/strumento-plicometro.jpg.asset.json";
-const plicometro = plicometroAsset.url;
-import metroBilanciaAsset from "../assets/strumento-metro-bilancia.png.asset.json";
-const metroBilancia = metroBilanciaAsset.url;
-import studioAsset from "../assets/studio-nutrizionista.png.asset.json";
-const studio = studioAsset.url;
+import {
+  portrait,
+  collage,
+  vegetariana,
+  rieducazione,
+  donna,
+  sportiva,
+  logo,
+  bioimpedenziometria,
+  plicometro,
+  metroBilancia,
+  studio,
+} from "../assets/optimized-images";
 
 const mapsUrl = (q: string) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
@@ -94,9 +89,10 @@ function Index() {
         <div className="mx-auto flex h-20 w-full max-w-[1440px] items-center justify-between gap-4 px-5 md:px-10 lg:px-16">
           <a href="#inizio" className="flex min-w-0 items-center gap-3">
             <img
-              src={logoAsset.url}
-              width={207}
-              height={150}
+              {...logo}
+              sizes="70px"
+              loading="eager"
+              fetchPriority="high"
               alt="Nutrirsi Consapevolmente"
               className="h-11 w-auto shrink-0 object-contain md:h-12"
             />
@@ -173,9 +169,10 @@ function Index() {
             <div className="order-1 col-span-12 md:order-2 md:col-span-5">
               <div className="anim d2 float overflow-hidden rounded-media bg-paper">
                 <img
-                  src={portrait}
-                  width={1080}
-                  height={1350}
+                  {...portrait}
+                  sizes="(min-width: 1440px) 533px, (min-width: 1024px) calc((100vw - 152px) * 5 / 12), (min-width: 768px) calc((100vw - 104px) * 5 / 12), calc(100vw - 40px)"
+                  loading="eager"
+                  fetchPriority="high"
                   alt="Dott.ssa Chiara Micucci, biologa nutrizionista, con una mela"
                   className="aspect-[4/5] w-full object-cover mix-blend-multiply"
                 />
@@ -222,9 +219,10 @@ function Index() {
               </h2>
               <div className="mt-8 aspect-[1448/1086] w-full overflow-hidden rounded-media border border-ink/15">
                 <img
-                  src={studio}
-                  width={1448}
-                  height={1086}
+                  {...studio}
+                  sizes="(min-width: 1440px) 638px, (min-width: 1024px) calc((100vw - 160px) / 2), (min-width: 768px) calc(100vw - 82px), calc(100vw - 42px)"
+                  loading="lazy"
+                  decoding="async"
                   alt="La biologa nutrizionista nel suo studio, seduta alla scrivania"
                   className="h-full w-full object-cover"
                 />
@@ -324,10 +322,10 @@ function Index() {
           <div className="grid grid-cols-12 items-center gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 md:col-span-4">
               <img
-                src={collage}
+                {...collage}
+                sizes="(min-width: 1440px) 416px, (min-width: 1024px) calc((100vw - 192px) / 3), (min-width: 768px) calc((100vw - 144px) / 3), calc(100vw - 40px)"
                 loading="lazy"
-                width={1600}
-                height={1600}
+                decoding="async"
                 alt="Laurea magistrale in Scienze della Nutrizione all'Università di Pisa"
                 className="aspect-square w-full rounded-media object-cover"
               />
@@ -435,10 +433,10 @@ function Index() {
                     className={`transition-all duration-500 ${focus === label ? "-translate-y-1" : ""} ${focus && focus !== label ? "opacity-50" : ""}`}
                   >
                     <img
-                      src={img}
+                      {...img}
+                      sizes="(min-width: 1440px) 202px, (min-width: 1024px) calc((100vw - 228px) / 6), (min-width: 768px) calc((100vw - 180px) / 6), calc((100vw - 52px) / 2)"
                       loading="lazy"
-                      width={640}
-                      height={640}
+                      decoding="async"
                       alt={label}
                       className={`aspect-square w-full rounded-media border object-cover transition-all duration-500 ${focus === label ? "border-terra/60 shadow-lg" : "border-ink/10"}`}
                     />
@@ -491,28 +489,28 @@ function Index() {
                 <div className="mt-6 flex aspect-[18/19] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50">
                   {index === 0 ? (
                     <img
-                      src={plicometro}
+                      {...plicometro}
+                      sizes="(min-width: 1440px) 380px, (min-width: 1024px) calc((100vw - 302px) / 3), (min-width: 768px) calc((100vw - 254px) / 3), calc(100vw - 82px)"
                       loading="lazy"
-                      width={896}
-                      height={946}
+                      decoding="async"
                       alt="Rilevazione plicometrica in studio"
                       className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]"
                     />
                   ) : index === 1 ? (
                     <img
-                      src={bioimpedenziometria}
+                      {...bioimpedenziometria}
+                      sizes="(min-width: 1440px) 380px, (min-width: 1024px) calc((100vw - 302px) / 3), (min-width: 768px) calc((100vw - 254px) / 3), calc(100vw - 82px)"
                       loading="lazy"
-                      width={1440}
-                      height={1520}
+                      decoding="async"
                       alt="Rilevazione bioimpedenziometrica in studio"
                       className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]"
                     />
                   ) : (
                     <img
-                      src={metroBilancia}
+                      {...metroBilancia}
+                      sizes="(min-width: 1440px) 380px, (min-width: 1024px) calc((100vw - 302px) / 3), (min-width: 768px) calc((100vw - 254px) / 3), calc(100vw - 82px)"
                       loading="lazy"
-                      width={1220}
-                      height={1289}
+                      decoding="async"
                       alt="Misurazione della circonferenza del braccio e pesata su bilancia in studio"
                       className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.06]"
                     />

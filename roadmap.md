@@ -1,41 +1,7 @@
 # Roadmap
 
-- [x] Audit all image references and package original CDN images into Cloudflare static output without changing the site.
-- [x] Verify a new Cloudflare build, Wrangler dry-run, exact original bytes, and all 11 images in the local Worker and Lovable preview at 1280/834/390px.
-- [x] Verified the external Cloudflare site: all 11 images load at 1280/834/390px.
-
-- [x] Create "Privacy Policy" page from uploaded text, linked from footer under Cookie Policy
-- [x] Replace "Cookie Policy" page text with the uploaded Cookie_Policy_pasted.txt content
-- [x] Create a "Nutrizione sportiva" card image in the style of the uploaded flat-lay reference (images-2.jpg) and use it in the specializzazioni grid
-- [x] Insert the uploaded "Dal Fast Food al Piatto Sano" photo into the "Rieducazione alimentare" card with both plates fully visible (square canvas, extended table surface)
-- [x] Create a realistic "vegetarian shopping cart" flat-lay image (chickpeas, beans, wholemeal bread, tomatoes, lettuce, asparagus, avocado, eggs, feta) and use it in the "Alimentazione vegetariana" card
-- [x] Replace the right panel of the "La mia formazione" collage with the uploaded graduation photo, matched in width to the left panel and tone-harmonised
-- [x] Add a fourth "Come funziona?" card (Primo colloquio / Monitoraggio / Controllo / Mantenimento) with the supplied first caption and a drafted Mantenimento caption, formatting unified across the four cards
-- [x] Make the four "Come funziona?" cards dynamic: "Passo N" labels, progressive sage tint, terracotta progress rule that grows across the sequence, hover lift
-- [x] Set all selected captions in the "Presentazione" display font (Libre Baskerville), keeping the same sizes and wording
-- [x] Make the four "Ascolto / Evidenza / Flessibilità / Continuità" cards creative and interactive (sage background, hover lift, terracotta accent line, title colour change)
-- [x] Remove the decorative watermark symbols from those four cards
-- [x] Make the three "Gli strumenti" cards interactive: 01/02/03 numbers, measuring-ruler tick rule with a terracotta dot that travels on hover, hover lift, photo zoom, placeholder cue
-- [x] Strip the "Gli strumenti" cards back to hover lift only: removed the 01/02/03 numbers and the measuring-ruler tick rule
-- [x] Make the four "Le mie specializzazioni" text cards interactive: sage card, hover lift, terracotta title and growing underline, and a two-way highlight linking each card to its matching photo
-- [x] Point the "Scopri il percorso→" button at the "02 Come funziona?" section (#percorsi)
-- [x] Slightly reduce the type size of the two hero intro paragraphs (20px -> 18px on desktop, 16px kept on phones)
-- [x] Widen the studio-photo box in section 01 (5/12 -> 6/12), align the "Credo..." paragraph with the "Un metodo, non una dieta" title on desktop, compact the four sage cards
-- [x] Add the same 2px hover lift to the "Scrivimi su Instagram" and "Inviami un'e-mail" buttons, keeping their colours and type unchanged
-- [x] Link each of the five studio addresses to its Google Maps search (Online left unlinked), keeping the same type and colours
-- [x] Collegamenti Google Maps: cerca solo l'indirizzo scritto, non il nome dello studio
-- [x] Sostituire la foto della Bioimpedenziometria con IMG-20261020-WA0086.jpg senza modificarla (cornice 4:3 -> 3:4 perché l'intera foto stia senza taglio; rimosso il vecchio asset)
-- [x] Tagliare la foto della Bioimpedenziometria all'altezza della porta (tolta la parete bianca in alto, testa intera; cornice 3/4 -> 18/19 per seguire la nuova forma)
-- [x] Inserire la foto del Plicometro nel primo riquadro degli strumenti (ritaglio di 249px in basso per seguire la cornice 18/19, nessun ritocco; testa intera, volto paziente sfocato)
-- [x] Collage diagonale per «Metro e bilancia»: Metro.jpeg a sinistra (privilegiata, ~60%), bilancia a destra, cucitura diagonale crema; asset strumento-metro-bilancia.jpg, segnaposto Camera rimosso dalla terza card
-- [x] Collage «Metro e bilancia» v2: diagonale più ripida, bilancia più visibile, senza riga crema di taglio
-- [x] Collage metro-bilancia v3: diagonale spostata a destra e in basso (seam 1080->440), ragazza con metro e parte bassa della bilancia piu visibili
-- [x] Inserire la foto dello studio nel riquadro di #approccio: foto intera, centrata, su fascia color salvia (passe-partout)
-- [x] Rimuovere le bande salvia dal riquadro di #approccio: cornice con lo stesso rapporto della foto (1448/1086), immagine integra senza tagli, sezione invariata
-- [x] Allineare il bordo inferiore delle quattro card di #approccio a quello della foto: colonna destra spinta in basso (justify-end), paragrafo libero di scendere, card e spaziatura compattate (delta 1px a 1206/1280/1440px)
-- [x] Sostituire la foto di «Metro e bilancia» con la collage verticale 614x1122 (Progetto_senza_titolo_1.png): riquadro identico agli altri due, foto intera senza taglio (stessa altezza delle altre foto, più stretta); verificato 1206/1440/390px, build OK
-- [x] Sostituire la foto di «Metro e bilancia» con Misurazioni_cliniche_del_paziente.png (1220x1289, rapporto ~18:19): riquadro a tutta superficie come gli altri due, nessuna banda laterale; rimossi i due asset precedenti (jpg e png)
-- [x] Partita IVA nel piè di pagina resa testo semplice (non più link a Instagram), allineamento a destra invariato
-- [x] Lingua della pagina dichiarata in italiano (lang="it")
-- [x] Scambiate le card «Nutrizione sportiva» e «Rieducazione alimentare» e le rispettive foto: ora sportiva in alto, rieducazione in basso
-- [x] Desktop #specializzazioni: didascalie in basso allineate esattamente al bordo sotto le due card corrispondenti (e foto in alto agganciate alle card in alto); titolo/testo spostati sopra la griglia, colonne 8/12 e 4/12 invariate, foto non ritagliate
+- [x] Analyze all 11 original images and preserve photographs, layout, and deployment configuration.
+- [x] Add high-quality WebP variants, responsive sources, dimensions, eager logo/hero and lazy below-fold images.
+- [x] Verified image quality, priority, lazy loading, and unchanged proportions at 1280/834/390px.
+- [x] Ran the Cloudflare build and verified all 44 packaged image assets in the local Worker.
+- [ ] Verify optimized images on the public Cloudflare site after the owner deploys the updated code.
