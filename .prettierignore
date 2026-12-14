@@ -1,4 +1,5 @@
 node_modules
+.oj-cache
 dist
 .output
 .vinxi

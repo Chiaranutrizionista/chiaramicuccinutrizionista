@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Audit all image references and package original CDN images into Cloudflare static output without changing the site.
+- [x] Verify a new Cloudflare build, Wrangler dry-run, exact original bytes, and all 11 images in the local Worker and Lovable preview at 1280/834/390px.
+- [ ] Verify the external published site after deployment; waiting for the Cloudflare URL and the updated deployment.
+
 - [x] Create "Privacy Policy" page from uploaded text, linked from footer under Cookie Policy
 - [x] Replace "Cookie Policy" page text with the uploaded Cookie_Policy_pasted.txt content
 - [x] Create a "Nutrizione sportiva" card image in the style of the uploaded flat-lay reference (images-2.jpg) and use it in the specializzazioni grid

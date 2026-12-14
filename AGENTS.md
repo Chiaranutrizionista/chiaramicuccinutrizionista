@@ -26,3 +26,4 @@
 ## Deploy rules
 
 - Cloudflare Workers deploys use the Nitro `cloudflare-module` output pinned in `vite.config.ts` (`dist/client` + `dist/server/wrangler.json`) and `wrangler deploy --config dist/server/wrangler.json`; do not add `@cloudflare/vite-plugin`, because it duplicates Nitro's Worker build inside `@lovable.dev/vite-tanstack-config` and would break the Lovable editor build.
+- Every deployable build runs `scripts/materialize-assets.mjs` after Vite: it resolves CDN pointers into original files at their exact URL paths in `dist/client`, because external Workers do not have Lovable's asset proxy. Keep pointers in source; fail the build if any original cannot be retrieved or validated.

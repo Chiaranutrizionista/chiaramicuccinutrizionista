@@ -5,15 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build",
-    "build:dev": "vite build --mode development",
+    "build": "vite build && node scripts/materialize-assets.mjs",
+    "build:dev": "vite build --mode development && node scripts/materialize-assets.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "build:cloudflare": "vite build",
-    "deploy": "vite build && wrangler deploy --config dist/server/wrangler.json --name nutrirsi-consapevolmente",
-    "deploy:dry-run": "vite build && wrangler deploy --config dist/server/wrangler.json --name nutrirsi-consapevolmente --dry-run",
-    "cf:preview": "vite build && wrangler dev --config dist/server/wrangler.json"
+    "build:cloudflare": "npm run build",
+    "deploy": "npm run build:cloudflare && wrangler deploy --config dist/server/wrangler.json --name nutrirsi-consapevolmente",
+    "deploy:dry-run": "npm run build:cloudflare && wrangler deploy --config dist/server/wrangler.json --name nutrirsi-consapevolmente --dry-run",
+    "cf:preview": "npm run build:cloudflare && wrangler dev --config dist/server/wrangler.json"
   },
   "overrides": {
     "rolldown": "1.2.1"
