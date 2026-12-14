@@ -25,7 +25,7 @@ export const Route = createFileRoute("/cookie-policy")({
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="space-y-3">
-      <h2 className="font-display text-xl text-ink md:text-2xl">{title}</h2>
+      <h3 className="font-display text-xl text-ink md:text-2xl">{title}</h3>
       <div className="space-y-3 text-base leading-relaxed text-ink/80">{children}</div>
     </section>
   );
@@ -44,7 +44,31 @@ function CookiePolicy() {
           Nutrizionista, utilizza i cookie e tecnologie simili.
         </p>
 
+        <section className="mt-10 space-y-3 border-l-2 border-sage pl-5">
+          <h2 className="font-display text-xl text-ink md:text-2xl">
+            Informativa completa sui cookie
+          </h2>
+          <p className="text-base leading-relaxed text-ink/80">
+            Per consultare l&rsquo;informativa completa sui cookie, puoi visitare la versione
+            pubblicata su iubenda.
+          </p>
+          <p>
+            <a
+              href="https://www.iubenda.com/privacy-policy/97476940/cookie-policy"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block font-medium text-terra underline underline-offset-4 transition-colors hover:text-ink"
+            >
+              Leggi la Cookie Policy completa su iubenda
+            </a>
+          </p>
+        </section>
+
         <div className="mt-12 space-y-10">
+          <h2 className="border-t border-ink/15 pt-10 font-display text-2xl text-ink md:text-3xl">
+            Sintesi dell&rsquo;informativa cookie
+          </h2>
+
           <Section title="Cosa sono i cookie">
             <p>
               I cookie sono piccoli file di testo che un sito può salvare sul dispositivo
