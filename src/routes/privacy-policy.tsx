@@ -184,8 +184,15 @@ function PrivacyPolicy() {
               sito e delle comunicazioni.
             </p>
             <p>
-              Il sito utilizza un'infrastruttura di hosting necessaria alla sua pubblicazione e al
-              suo funzionamento.
+              Il sito è pubblicato tramite Cloudflare (Cloudflare, Inc.), che fornisce il servizio
+              di hosting e l'infrastruttura tecnica necessaria alla sua distribuzione, sicurezza e
+              funzionamento. Nell'ambito di tale servizio possono essere trattati dati tecnici
+              relativi alle richieste inviate al sito, quali indirizzo IP, informazioni sul browser
+              e sul dispositivo (user-agent), data e ora della richiesta e pagina richiesta.
+            </p>
+            <p>
+              Il trattamento di tali dati da parte di Cloudflare avviene secondo le condizioni e
+              l'informativa privacy del fornitore, consultabili sul sito di Cloudflare.
             </p>
             <p>
               Qualora l'utente scelga volontariamente di utilizzare collegamenti presenti sul sito
@@ -217,6 +224,13 @@ function PrivacyPolicy() {
               avviene secondo le modalità e le condizioni previste da WhatsApp/Meta.
             </p>
             <p>
+              WhatsApp è un servizio esterno al sito. Prima dell'apertura di WhatsApp il sito mostra
+              un avviso che ricorda di non inviare tramite questo canale informazioni sulla salute o
+              altri dati particolari; l'utente può scegliere se annullare o proseguire. Quando
+              l'utente decide di aprire WhatsApp, il trattamento dei dati avviene secondo
+              l'informativa privacy di WhatsApp.
+            </p>
+            <p>
               Il Titolare riceverà i dati che l'utente decide volontariamente di comunicare
               attraverso tale canale, compreso il numero di telefono associato all'account, il nome
               del profilo e il contenuto dei messaggi.
@@ -243,7 +257,8 @@ function PrivacyPolicy() {
             <p>
               Il sito può contenere semplici collegamenti alle pagine o ai profili del Titolare
               presenti su servizi esterni, tra cui Instagram e Facebook, nonché collegamenti verso
-              eventuali servizi di prenotazione o contatto come MioDottore.
+              eventuali servizi di prenotazione o contatto come MioDottore, e collegamenti a Google
+              Maps per visualizzare l'indirizzo degli studi.
             </p>
             <p>Tali collegamenti non costituiscono contenuti incorporati nel sito.</p>
             <p>
@@ -338,7 +353,7 @@ function PrivacyPolicy() {
           </Section>
         </div>
 
-        <p className="mt-16 border-t border-ink/15 pt-6 text-sm text-ink/60">
+        <p className="mt-16 border-t border-ink/15 pt-6 text-sm text-ink/75">
           Ultimo aggiornamento: 14 dicembre 2026
         </p>
       </main>

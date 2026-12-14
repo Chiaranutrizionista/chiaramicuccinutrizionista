@@ -70,6 +70,15 @@ function CookiePolicy() {
               dell&rsquo;utente.
             </p>
             <p>
+              Il sito non contiene video, mappe, post social o altri contenuti incorporati, né
+              moduli di contatto, aree riservate o sistemi di autenticazione.
+            </p>
+            <p>
+              Il sito è ospitato tramite Cloudflare, che fornisce l&rsquo;infrastruttura tecnica per
+              la sua distribuzione e sicurezza. Nelle verifiche effettuate il sito non imposta
+              cookie durante la normale navigazione.
+            </p>
+            <p>
               I caratteri tipografici sono ospitati direttamente sul sito e non vengono caricati da
               servizi esterni.
             </p>
@@ -78,8 +87,9 @@ function CookiePolicy() {
           <Section title="Collegamenti a servizi esterni">
             <p>
               Il sito contiene semplici collegamenti verso servizi esterni, come WhatsApp,
-              Instagram, Facebook e MioDottore. Non si tratta di contenuti incorporati: prima del
-              clic dell&rsquo;utente, questi servizi non vengono caricati tramite il sito.
+              Instagram, Facebook, MioDottore e Google Maps (per gli indirizzi degli studi). Non si
+              tratta di contenuti incorporati: prima del clic dell&rsquo;utente, questi servizi non
+              vengono caricati tramite il sito.
             </p>
             <p>
               Quando l&rsquo;utente clicca su uno di questi collegamenti e viene trasferito al
@@ -114,7 +124,7 @@ function CookiePolicy() {
           </Section>
         </div>
 
-        <p className="mt-16 border-t border-ink/15 pt-6 text-sm text-ink/60">
+        <p className="mt-16 border-t border-ink/15 pt-6 text-sm text-ink/75">
           Ultimo aggiornamento: 25 ottobre 2026
         </p>
       </main>

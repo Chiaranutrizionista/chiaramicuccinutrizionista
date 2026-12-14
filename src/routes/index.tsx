@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { Facebook, Instagram, Landmark, Mail, MessageCircle, Phone, Star } from "lucide-react";
 
 const recensioni: [string, string][] = [
@@ -199,7 +200,7 @@ function Index() {
                 <blockquote className="font-display mt-2 text-sm leading-relaxed text-ink/80">
                   “{testo}”
                 </blockquote>
-                <figcaption className="font-display mt-2 text-xs text-ink/50">
+                <figcaption className="font-display mt-2 text-xs text-ink/75">
                   MioDottore
                 </figcaption>
               </figure>
@@ -213,7 +214,7 @@ function Index() {
         >
           <div className="grid grid-cols-12 items-stretch gap-x-0 gap-y-8 md:gap-8">
             <div className="col-span-12 flex min-w-0 flex-col lg:col-span-6">
-              <span className="font-display text-5xl text-sage/60 lg:text-6xl">01</span>
+              <span className="font-display text-5xl text-sage-deep lg:text-6xl">01</span>
               <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">
                 Un metodo, non una dieta
               </h2>
@@ -256,7 +257,7 @@ function Index() {
                     <h3 className="relative font-display text-lg transition-colors duration-300 group-hover:text-terra">
                       {title}
                     </h3>
-                    <p className="relative font-display mt-2 text-sm text-ink/60 transition-colors duration-300 group-hover:text-ink/80 md:text-sm">
+                    <p className="relative font-display mt-2 text-sm text-ink/75 transition-colors duration-300 group-hover:text-ink/80 md:text-sm">
                       {copy}
                     </p>
                   </div>
@@ -272,7 +273,7 @@ function Index() {
         >
           <div className="mb-10 flex items-end justify-between">
             <div>
-              <span className="font-display text-5xl text-sage/60 lg:text-6xl">02</span>
+              <span className="font-display text-5xl text-sage-deep lg:text-6xl">02</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">Come funziona?</h2>
             </div>
           </div>
@@ -331,7 +332,7 @@ function Index() {
               />
             </div>
             <div className="col-span-12 min-w-0 md:col-span-8">
-              <span className="font-display text-5xl text-sage/60 lg:text-6xl">03</span>
+              <span className="font-display text-5xl text-sage-deep lg:text-6xl">03</span>
               <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">
                 La mia formazione
               </h2>
@@ -358,7 +359,7 @@ function Index() {
           className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 py-16 md:px-10 md:py-24 lg:px-16 lg:py-28"
         >
           <div className="max-w-[80ch]">
-            <span className="font-display text-5xl text-sage/60 lg:text-6xl">04</span>
+            <span className="font-display text-5xl text-sage-deep lg:text-6xl">04</span>
             <h2 className="mt-2 text-balance font-display text-2xl md:text-3xl lg:text-4xl">
               Le mie specializzazioni
             </h2>
@@ -410,7 +411,7 @@ function Index() {
                       className={`mt-2 block h-[2px] origin-left bg-terra transition-transform duration-500 ease-out group-hover:scale-x-100 ${focus === title ? "scale-x-100" : "scale-x-0"}`}
                     />
                     <p
-                      className={`font-display mt-3 text-sm leading-relaxed transition-colors duration-300 group-hover:text-ink/80 whitespace-pre-line md:text-base ${focus === title ? "text-ink/80" : "text-ink/60"}`}
+                      className={`font-display mt-3 text-sm leading-relaxed transition-colors duration-300 group-hover:text-ink/80 whitespace-pre-line md:text-base ${focus === title ? "text-ink/80" : "text-ink/75"}`}
                     >
                       {copy}
                     </p>
@@ -441,7 +442,7 @@ function Index() {
                       className={`aspect-square w-full rounded-media border object-cover transition-all duration-500 ${focus === label ? "border-terra/60 shadow-lg" : "border-ink/10"}`}
                     />
                     <figcaption
-                      className={`mt-2 text-center text-[11px] leading-tight transition-colors duration-500 ${focus === label ? "text-terra" : "text-ink/55"}`}
+                      className={`mt-2 text-center text-[11px] leading-tight transition-colors duration-500 ${focus === label ? "text-terra" : "text-ink/75"}`}
                     >
                       {label}
                     </figcaption>
@@ -457,7 +458,7 @@ function Index() {
           className="reveal mx-auto w-full max-w-[1440px] scroll-mt-8 px-5 pb-16 md:px-10 md:pb-24 lg:px-16 lg:pb-28"
         >
           <div className="mb-10">
-            <span className="font-display text-5xl text-sage/60 lg:text-6xl">05</span>
+            <span className="font-display text-5xl text-sage-deep lg:text-6xl">05</span>
             <h2 className="mt-2 font-display text-2xl md:text-3xl lg:text-4xl">Gli strumenti</h2>
           </div>
           <div className="grid gap-8 md:grid-cols-3 md:gap-6">
@@ -483,7 +484,7 @@ function Index() {
                   {title}
                 </h3>
 
-                <p className="font-display mt-3 text-sm leading-relaxed text-ink/65 md:text-base">
+                <p className="font-display mt-3 text-sm leading-relaxed text-ink/75 md:text-base">
                   {copy}
                 </p>
                 <div className="mt-6 flex aspect-[18/19] w-full items-center justify-center overflow-hidden rounded-media border border-ink/15 bg-paper/60 transition-colors duration-500 group-hover:border-terra/50">
@@ -537,14 +538,9 @@ function Index() {
                   alle tue esigenze.
                 </p>
                 <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
-                  <a
-                    href="https://wa.me/393791158056"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-4 py-3 text-center text-sm text-paper transition-transform hover:-translate-y-0.5"
-                  >
+                  <WhatsAppLink className="btn-sheen chrome-ring inline-flex items-center justify-center rounded-full bg-terra px-4 py-3 text-center text-sm text-paper transition-transform hover:-translate-y-0.5">
                     Contattami su WhatsApp
-                  </a>
+                  </WhatsAppLink>
                   <a
                     href="https://ig.me/m/nutrirsiconsapevolmente"
                     target="_blank"
@@ -579,15 +575,12 @@ function Index() {
                   >
                     <Instagram className="h-[18px] w-[18px]" />
                   </a>
-                  <a
-                    href="https://wa.me/393791158056"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="WhatsApp"
+                  <WhatsAppLink
+                    ariaLabel="WhatsApp"
                     className="chrome-ring inline-flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-paper/80 transition-colors hover:border-paper hover:text-paper hover:bg-paper/5"
                   >
                     <MessageCircle className="h-[18px] w-[18px]" />
-                  </a>
+                  </WhatsAppLink>
                   <a
                     href="https://www.miodottore.it/profilo/chiara-micucci?utm_campaign=664419&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link"
                     target="_blank"
@@ -629,7 +622,7 @@ function Index() {
                       target="_blank"
                       rel="noreferrer"
                       title="Apri in Google Maps"
-                      className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline"
+                      className="text-paper/70 underline-offset-4 transition-colors hover:text-paper hover:underline"
                     >
                       Camerino (MC) - Studio Osteopata in Viale Giacomo Leopardi, 42
                     </a>
@@ -644,7 +637,7 @@ function Index() {
                       target="_blank"
                       rel="noreferrer"
                       title="Apri in Google Maps"
-                      className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline"
+                      className="text-paper/70 underline-offset-4 transition-colors hover:text-paper hover:underline"
                     >
                       Matelica (MC) - Farmacia Comunale in Corso Vittorio Emanuele, 77
                     </a>
@@ -659,7 +652,7 @@ function Index() {
                       target="_blank"
                       rel="noreferrer"
                       title="Apri in Google Maps"
-                      className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline"
+                      className="text-paper/70 underline-offset-4 transition-colors hover:text-paper hover:underline"
                     >
                       Tolentino (MC) - Farmacia '815 in Largo '815, 4
                     </a>
@@ -674,7 +667,7 @@ function Index() {
                       target="_blank"
                       rel="noreferrer"
                       title="Apri in Google Maps"
-                      className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline"
+                      className="text-paper/70 underline-offset-4 transition-colors hover:text-paper hover:underline"
                     >
                       Passo Ripe San Ginesio (MC) - Palestra Fitness Revolution in Via Picena, 44
                     </a>
@@ -689,7 +682,7 @@ function Index() {
                       target="_blank"
                       rel="noreferrer"
                       title="Apri in Google Maps"
-                      className="text-paper/55 underline-offset-4 transition-colors hover:text-paper hover:underline"
+                      className="text-paper/70 underline-offset-4 transition-colors hover:text-paper hover:underline"
                     >
                       San Severino Marche (MC) - Sanitaria Shop in Viale della Resistenza, 45
                     </a>
@@ -699,7 +692,7 @@ function Index() {
                       aria-hidden="true"
                       className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage"
                     />
-                    <span className="text-paper/55">Online</span>
+                    <span className="text-paper/70">Online</span>
                   </li>
                 </ul>
               </div>
