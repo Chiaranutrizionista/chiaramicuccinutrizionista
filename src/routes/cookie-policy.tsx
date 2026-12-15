@@ -57,32 +57,56 @@ function CookiePolicy() {
             </p>
           </Section>
 
+          <Section title="Cookie tecnici e strumenti di tracciamento">
+            <p>
+              I cookie e le tecnologie simili si distinguono in base alla loro funzione. Quelli{" "}
+              <strong>tecnici</strong> sono necessari al funzionamento o alla sicurezza di un sito e
+              non richiedono il consenso dell&rsquo;utente. Gli{" "}
+              <strong>strumenti di tracciamento non necessari</strong>, come quelli di analisi del
+              traffico, di profilazione o pubblicitari, richiedono invece il consenso preventivo.
+            </p>
+          </Section>
+
           <Section title="Cookie utilizzati da questo sito">
             <p>
               Nella configurazione attuale, il sito{" "}
               <strong>non utilizza cookie di profilazione, di marketing o di analytics</strong>, né
               strumenti di tracciamento, remarketing o pubblicità.
             </p>
+            <p>In particolare, sul sito non sono installati:</p>
+            <ul className="list-disc space-y-2 pl-5 marker:text-sage">
+              <li>Google Analytics;</li>
+              <li>Google Tag Manager;</li>
+              <li>Meta Pixel;</li>
+              <li>sistemi di remarketing;</li>
+              <li>strumenti pubblicitari;</li>
+              <li>widget social incorporati.</li>
+            </ul>
             <p>
-              Attualmente non risultano utilizzati cookie o tecnologie analoghe che richiedano il
-              consenso preventivo dell&rsquo;utente. Per questo motivo, non è presente un banner per
-              la gestione del consenso ai cookie.
+              Il sito non contiene video, mappe, post social o altri contenuti incorporati, né
+              moduli di contatto, aree riservate, sistemi di autenticazione o funzionalità di
+              prenotazione integrate.
+            </p>
+            <p>
+              Non risultano quindi utilizzati cookie o tecnologie analoghe che richiedano il
+              consenso preventivo dell&rsquo;utente. Per questo motivo non è presente un banner né
+              un pannello per la gestione del consenso ai cookie.
             </p>
             <p>
               Il sito può utilizzare esclusivamente tecnologie tecniche strettamente necessarie al
               suo corretto funzionamento e alla sua sicurezza, che non richiedono il consenso
-              dell&rsquo;utente.
-            </p>
-            <p>
-              Il sito non contiene video, mappe, post social o altri contenuti incorporati, né
-              moduli di contatto, aree riservate o sistemi di autenticazione.
+              dell&rsquo;utente. Per ripristinare la posizione di scorrimento quando si torna a una
+              pagina, il sito salva un&rsquo;informazione tecnica nella memoria temporanea del
+              browser (sessionStorage): non identifica l&rsquo;utente, non viene trasmessa a terzi e
+              viene eliminata alla chiusura della scheda.
             </p>
             <p>
               Il sito è ospitato tramite Cloudflare, che fornisce l&rsquo;infrastruttura tecnica per
-              la sua distribuzione e sicurezza. Nei controlli effettuati durante la normale
-              navigazione non sono stati rilevati cookie. Questo non esclude che Cloudflare possa
-              impostare cookie tecnici necessari al funzionamento o alla sicurezza, in circostanze
-              particolari e in funzione dei servizi attivi.
+              l&rsquo;hosting, la distribuzione e la protezione del traffico. Nei controlli
+              effettuati durante la normale navigazione non sono stati rilevati cookie. Questo non
+              esclude che Cloudflare possa impostare cookie o altre tecnologie tecniche necessari al
+              funzionamento o alla sicurezza, in circostanze particolari legate alla sicurezza o
+              alla gestione del traffico e in funzione dei servizi attivi.
             </p>
             <p>
               I caratteri tipografici sono ospitati direttamente sul sito e non vengono caricati da
@@ -95,7 +119,7 @@ function CookiePolicy() {
               Il sito contiene semplici collegamenti verso servizi esterni, come WhatsApp,
               Instagram, Facebook, MioDottore e Google Maps (per gli indirizzi degli studi). Non si
               tratta di contenuti incorporati: prima del clic dell&rsquo;utente, questi servizi non
-              vengono caricati tramite il sito.
+              vengono caricati tramite il sito e non ricevono dati dal sito.
             </p>
             <p>
               Quando l&rsquo;utente clicca su uno di questi collegamenti e viene trasferito al
@@ -120,11 +144,26 @@ function CookiePolicy() {
             </p>
           </Section>
 
-          <Section title="Contatti">
+          <Section title="Titolare e contatti">
+            <p>
+              Il Titolare del trattamento è la Dott.ssa Chiara Micucci. Per maggiori informazioni
+              sul trattamento dei dati personali si rinvia alla{" "}
+              <Link to="/privacy-policy" className="underline-link">
+                Privacy Policy
+              </Link>
+              .
+            </p>
             <p>Per qualsiasi domanda relativa a questa Cookie Policy è possibile contattare:</p>
             <p>
+              E-mail:{" "}
               <a href="mailto:nutrizionista.chiaramicucci@gmail.com" className="underline-link">
                 nutrizionista.chiaramicucci@gmail.com
+              </a>
+            </p>
+            <p>
+              PEC:{" "}
+              <a href="mailto:chiara.micucci@pec.it" className="underline-link">
+                chiara.micucci@pec.it
               </a>
             </p>
           </Section>

@@ -90,32 +90,38 @@ function PrivacyPolicy() {
             </p>
           </Section>
 
-          <Section title="2. Dati personali trattati attraverso il sito">
+          <Section title="2. Il sito e i dati personali trattati">
             <p>
-              Il sito non contiene moduli di contatto, aree riservate o sistemi di autenticazione e
-              non raccoglie direttamente dati personali tramite moduli o strumenti di tracciamento.
-              Restano i dati tecnici necessari al funzionamento e alla sicurezza dell'infrastruttura
-              Cloudflare e i dati che l'utente comunica volontariamente attraverso i canali di
-              contatto esterni.
+              Il sito presenta l'attività professionale della Dott.ssa Chiara Micucci, Biologa
+              Nutrizionista, i servizi offerti, gli studi in cui riceve e le modalità per chiedere
+              informazioni o contattare la professionista.
             </p>
-            <p>
-              Il sito può tuttavia comportare il trattamento di alcuni dati personali attraverso i
-              normali sistemi tecnici di funzionamento e, qualora l'utente scelga volontariamente di
-              utilizzare i recapiti presenti sul sito, dei dati comunicati dall'interessato.
-            </p>
-            <p>In particolare, possono essere trattati:</p>
+            <p>Il sito non dispone di:</p>
             <Bullets
               items={[
-                "dati tecnici relativi alla navigazione, quali indirizzo IP, user-agent, data e ora della richiesta e pagina richiesta, nei limiti necessari al funzionamento, alla sicurezza e alla gestione tecnica del sito;",
-                "dati forniti volontariamente dall'utente quando sceglie di contattare il Titolare tramite e-mail, telefono o WhatsApp;",
-                "eventuali dati contenuti nei messaggi inviati volontariamente dall'utente;",
-                "eventuali dati relativi alla salute o altre categorie particolari di dati personali che l'utente scelga autonomamente di comunicare nei propri messaggi.",
+                "moduli di contatto;",
+                "registrazione o aree riservate;",
+                "sistemi di autenticazione;",
+                "funzionalità di prenotazione integrate: l'eventuale prenotazione avviene attraverso i recapiti indicati o il servizio esterno MioDottore;",
+                "un database per la raccolta di dati degli utenti;",
+                "strumenti di tracciamento o di analisi del traffico.",
               ]}
             />
             <p>
-              Si raccomanda di non inserire nei messaggi attraverso i normali canali di contatto del
-              sito informazioni relative alla propria salute o altre informazioni particolarmente
-              sensibili che non siano necessarie per formulare la richiesta.
+              Il sito, quindi, non raccoglie direttamente dati personali tramite moduli o strumenti
+              di tracciamento. Possono essere trattati soltanto:
+            </p>
+            <Bullets
+              items={[
+                "i dati tecnici di navigazione necessari al funzionamento e alla sicurezza dell'infrastruttura che ospita il sito, descritti nella sezione 7;",
+                "i dati che l'utente comunica volontariamente quando sceglie di contattare il Titolare tramite e-mail, telefono, WhatsApp o gli altri canali esterni indicati sul sito, come nome, recapiti e contenuto dei messaggi;",
+                "eventuali dati relativi alla salute o altre categorie particolari di dati personali che l'utente comunichi spontaneamente nei propri messaggi.",
+              ]}
+            />
+            <p>
+              Si raccomanda di non inserire nei messaggi inviati attraverso i canali di contatto
+              indicati sul sito informazioni relative alla propria salute o altre informazioni
+              particolarmente sensibili che non siano necessarie per formulare la richiesta.
             </p>
             <p>
               Qualora l'utente comunichi volontariamente informazioni relative alla propria salute,
@@ -131,47 +137,67 @@ function PrivacyPolicy() {
               items={[
                 "consentire la corretta visualizzazione e il funzionamento del sito;",
                 "garantire la sicurezza del sito e prevenire accessi o utilizzi illeciti;",
-                "rispondere alle richieste ricevute tramite e-mail, telefono o WhatsApp;",
+                "rispondere alle richieste ricevute tramite e-mail, telefono, WhatsApp o gli altri canali di contatto scelti dall'utente;",
                 "fornire informazioni relative all'attività professionale e ai servizi offerti;",
-                "consentire, qualora richiesto dall'interessato, il contatto attraverso piattaforme o servizi esterni indicati sul sito, come WhatsApp, Instagram, Facebook o MioDottore;",
                 "adempiere agli obblighi previsti dalla legge e dalla normativa applicabile;",
                 "qualora l'utente diventi successivamente paziente/cliente, gestire il rapporto professionale e il trattamento dei dati necessari all'erogazione della prestazione professionale, secondo quanto previsto dalla specifica informativa fornita al paziente.",
               ]}
             />
             <p>
-              Il trattamento dei dati relativi alla salute eventualmente comunicati dall'interessato
-              attraverso i canali di contatto non è finalizzato alla raccolta indiscriminata di
-              informazioni sanitarie tramite il sito. Tali dati possono essere trattati
-              esclusivamente nei limiti necessari alla gestione della richiesta e, successivamente,
-              nell'ambito del rapporto professionale e secondo la relativa informativa.
+              Il sito non è finalizzato alla raccolta di informazioni sanitarie. I dati relativi
+              alla salute eventualmente comunicati dall'interessato attraverso i canali di contatto
+              possono essere trattati esclusivamente nei limiti necessari alla gestione della
+              richiesta e, successivamente, nell'ambito del rapporto professionale e secondo la
+              relativa informativa.
             </p>
           </Section>
 
           <Section title="4. Base giuridica del trattamento">
+            <p>Le basi giuridiche del trattamento variano a seconda della finalità.</p>
             <p>
               Il trattamento dei dati tecnici necessari al funzionamento e alla sicurezza del sito
-              trova la propria base giuridica nella necessità di consentire il corretto
-              funzionamento del servizio e nel legittimo interesse del Titolare alla sicurezza dei
-              propri sistemi.
+              trova la propria base giuridica nel legittimo interesse del Titolare a rendere il sito
+              consultabile e a proteggere i propri sistemi (art. 6, par. 1, lett. f, del GDPR).
             </p>
             <p>
-              Per i dati forniti volontariamente dall'utente attraverso e-mail, telefono o WhatsApp,
-              la base giuridica è costituita, a seconda dei casi, dall'esecuzione di misure
-              precontrattuali adottate su richiesta dell'interessato, dalla gestione della richiesta
-              ricevuta e dall'adempimento degli obblighi di legge.
+              Per i dati forniti volontariamente dall'utente attraverso e-mail, telefono, WhatsApp o
+              gli altri canali di contatto, la base giuridica è costituita, a seconda dei casi,
+              dall'esecuzione di misure precontrattuali adottate su richiesta dell'interessato,
+              necessarie per rispondere alla richiesta ricevuta (art. 6, par. 1, lett. b, del GDPR),
+              e dall'adempimento degli obblighi di legge (art. 6, par. 1, lett. c, del GDPR).
             </p>
             <p>
-              Qualora vengano comunicati dati relativi alla salute, il relativo trattamento avverrà
-              nel rispetto delle condizioni previste dall'art. 9 del GDPR e della normativa
-              applicabile, nell'ambito delle finalità connesse alla prestazione professionale.
+              I dati relativi alla salute appartengono alle categorie particolari di dati personali,
+              il cui trattamento è ammesso soltanto in presenza di una delle condizioni previste
+              dall'art. 9 del GDPR e dalla normativa nazionale applicabile. Qualora tali dati
+              vengano comunicati, il Titolare li tratta nel rispetto di tali condizioni, nei limiti
+              necessari a gestire la richiesta e, ove instaurato, il rapporto professionale.
             </p>
             <p>
-              L'eventuale instaurazione di un rapporto professionale con il Titolare comporterà
+              L'eventuale instaurazione di un rapporto professionale con il Titolare comporta
               l'applicazione della specifica informativa privacy fornita al paziente.
             </p>
           </Section>
 
-          <Section title="5. Modalità del trattamento">
+          <Section title="5. Natura del conferimento dei dati">
+            <p>
+              La consultazione del sito non richiede all'utente di comunicare alcun dato personale.
+              I soli dati tecnici di navigazione sono trasmessi automaticamente dal browser e sono
+              necessari per raggiungere e visualizzare il sito.
+            </p>
+            <p>
+              Contattare il Titolare è una scelta libera dell'utente. Se l'utente decide di farlo, i
+              dati di contatto e il contenuto della richiesta sono necessari per poter rispondere:
+              in loro assenza non è possibile dare riscontro.
+            </p>
+            <p>
+              Per chiedere informazioni non è necessario comunicare dati relativi alla salute. I
+              dati necessari alla prestazione professionale vengono raccolti nell'ambito del
+              rapporto professionale, secondo la specifica informativa fornita al paziente.
+            </p>
+          </Section>
+
+          <Section title="6. Modalità del trattamento">
             <p>
               Il trattamento potrà essere effettuato sia con strumenti elettronici sia, ove
               necessario, in forma cartacea.
@@ -182,34 +208,55 @@ function PrivacyPolicy() {
               possibile, la distruzione, la perdita, la modifica, la divulgazione non autorizzata o
               l'accesso accidentale o illecito ai dati personali.
             </p>
+            <p>
+              Attraverso il sito non vengono effettuati processi decisionali automatizzati né
+              attività di profilazione degli utenti.
+            </p>
           </Section>
 
-          <Section title="6. Comunicazione e destinatari dei dati">
+          <Section title="7. Cloudflare e dati tecnici di navigazione">
             <p>
-              I dati personali potranno essere trattati dal Titolare e, nei limiti strettamente
-              necessari, da soggetti che forniscono servizi tecnici o necessari alla gestione del
-              sito e delle comunicazioni.
+              Il sito è pubblicato tramite Cloudflare (Cloudflare, Inc.), fornitore
+              dell'infrastruttura tecnica utilizzata per l'hosting, la distribuzione e la protezione
+              del traffico del sito.
             </p>
             <p>
-              Il sito è pubblicato tramite Cloudflare (Cloudflare, Inc.), che fornisce il servizio
-              di hosting e l'infrastruttura tecnica necessaria alla sua distribuzione, sicurezza e
-              funzionamento. Nell'ambito di tale servizio possono essere trattati dati tecnici
-              relativi alle richieste inviate al sito, quali indirizzo IP, informazioni sul browser
-              e sul dispositivo (user-agent), data e ora della richiesta e pagina richiesta.
+              Durante la normale navigazione, nell'ambito di tale servizio possono essere trattati
+              dati tecnici quali:
+            </p>
+            <Bullets
+              items={[
+                "indirizzo IP;",
+                "informazioni sul browser e sul dispositivo (user-agent);",
+                "dati relativi alle richieste inviate al server, come data, ora e pagina richiesta;",
+                "informazioni tecniche necessarie alla sicurezza e al funzionamento del servizio.",
+              ]}
+            />
+            <p>
+              Tali dati sono trattati per consentire la consultazione del sito e per proteggerlo.
+              Sul sito non sono installati strumenti di analisi statistica dei visitatori.
             </p>
             <p>
-              Il trattamento di tali dati da parte di Cloudflare avviene secondo le condizioni e
-              l'informativa privacy del fornitore, consultabili sul sito di Cloudflare.
+              Il trattamento di tali dati da parte di Cloudflare avviene secondo le condizioni
+              contrattuali e l'informativa privacy del fornitore, consultabili sul sito di
+              Cloudflare, alle quali si rinvia anche per i tempi di conservazione dei dati tecnici e
+              per gli eventuali trasferimenti internazionali (sezione 13).
+            </p>
+          </Section>
+
+          <Section title="8. Comunicazione e destinatari dei dati">
+            <p>
+              I dati personali sono trattati dal Titolare e, nei limiti strettamente necessari, dai
+              soggetti che forniscono i servizi tecnici utilizzati per il sito e per le
+              comunicazioni: il fornitore dell'infrastruttura del sito (Cloudflare) e i fornitori
+              dei servizi di comunicazione attraverso i quali l'utente sceglie di scrivere al
+              Titolare, come la posta elettronica e WhatsApp.
             </p>
             <p>
               Qualora l'utente scelga volontariamente di utilizzare collegamenti presenti sul sito
               verso servizi esterni, quali WhatsApp, Instagram, Facebook, MioDottore o Google Maps,
               il trattamento dei dati successivamente effettuato da tali soggetti avverrà secondo le
               rispettive informative privacy e sotto la responsabilità dei relativi fornitori.
-            </p>
-            <p>
-              Il semplice inserimento di un collegamento verso tali servizi non comporta, prima del
-              clic dell'utente, l'invio automatico di dati a tali piattaforme.
             </p>
             <p>I dati non saranno diffusi al pubblico.</p>
             <p>
@@ -219,72 +266,66 @@ function PrivacyPolicy() {
             </p>
           </Section>
 
-          <Section title="7. WhatsApp">
+          <Section title="9. WhatsApp">
             <p>
-              Il sito contiene due collegamenti esterni verso wa.me. Il clic mostra un avviso:
-              WhatsApp viene aperto soltanto se l'utente sceglie di proseguire. Non è presente un
-              widget WhatsApp incorporato.
+              WhatsApp è un servizio esterno al sito e il suo utilizzo è volontario. Il sito
+              contiene due semplici collegamenti verso wa.me: non è presente un widget WhatsApp
+              incorporato e, prima del clic dell'utente, il sito non trasmette alcun dato a
+              WhatsApp.
             </p>
             <p>
-              I collegamenti non consentono al sito di leggere o raccogliere preventivamente le
-              conversazioni dell'utente. Quando l'utente sceglie di proseguire, viene aperto il
-              servizio WhatsApp e il successivo trattamento dei dati avviene secondo le modalità e
-              le condizioni previste da WhatsApp/Meta.
+              Al clic il sito mostra un avviso che invita a non inviare tramite questo canale
+              informazioni sulla salute o altri dati particolari. WhatsApp viene aperto soltanto se
+              l'utente sceglie di proseguire.
             </p>
             <p>
-              WhatsApp è un servizio esterno al sito. Prima dell'apertura di WhatsApp il sito mostra
-              un avviso che ricorda di non inviare tramite questo canale informazioni sulla salute o
-              altri dati particolari; l'utente può scegliere se annullare o proseguire. Quando
-              l'utente decide di aprire WhatsApp, il trattamento dei dati avviene secondo
-              l'informativa privacy di WhatsApp.
+              Quando l'utente scrive, il Titolare riceve il numero di telefono associato
+              all'account, il nome del profilo e il contenuto dei messaggi.
             </p>
             <p>
-              Il Titolare riceverà i dati che l'utente decide volontariamente di comunicare
-              attraverso tale canale, compreso il numero di telefono associato all'account, il nome
-              del profilo e il contenuto dei messaggi.
+              Nonostante l'avviso, i messaggi possono contenere anche dati relativi alla salute,
+              comunicati spontaneamente dall'utente o dal paziente. Si invita comunque a non
+              trasmettere informazioni sanitarie non necessarie.
             </p>
             <p>
-              Considerato che i messaggi inviati tramite WhatsApp potrebbero contenere dati relativi
-              alla salute o altre categorie particolari di dati personali, si invita l'utente a non
-              comunicare attraverso questo canale informazioni sanitarie o altri dati sensibili non
-              necessari per la richiesta di contatto.
+              Quando vengono ricevuti dati relativi alla salute, il loro trattamento avviene nel
+              rispetto delle condizioni previste dall'art. 9 del GDPR e della normativa applicabile.
+              In caso di instaurazione di un rapporto professionale si applica anche la specifica
+              informativa consegnata al paziente.
             </p>
             <p>
-              Qualora l'utente comunichi volontariamente dati relativi alla salute, tali dati
-              saranno trattati nel rispetto della normativa applicabile e, qualora venga instaurato
-              un rapporto professionale, secondo quanto previsto dalla specifica informativa privacy
-              fornita al paziente.
-            </p>
-            <p>
-              Per quanto riguarda il trattamento effettuato da WhatsApp/Meta, si rinvia alle
-              informative e alle condizioni applicabili al servizio.
+              Per il trattamento effettuato da WhatsApp/Meta si rinvia alle informative e alle
+              condizioni applicabili al servizio.
             </p>
           </Section>
 
-          <Section title="8. Collegamenti verso social network e altri servizi">
+          <Section title="10. Collegamenti verso altri servizi esterni">
             <p>
-              Il sito può contenere semplici collegamenti alle pagine o ai profili del Titolare
-              presenti su servizi esterni, tra cui Instagram e Facebook, nonché collegamenti verso
-              eventuali servizi di prenotazione o contatto come MioDottore, e collegamenti a Google
-              Maps per visualizzare l'indirizzo degli studi.
+              Il sito contiene semplici collegamenti alle pagine o ai profili del Titolare su
+              Instagram e Facebook, al profilo su MioDottore e a Google Maps, per visualizzare
+              l'indirizzo degli studi.
             </p>
-            <p>Tali collegamenti non costituiscono contenuti incorporati nel sito.</p>
             <p>
-              L'apertura del collegamento comporta l'accesso al servizio esterno scelto dall'utente,
-              il quale applicherà la propria informativa privacy e le proprie modalità di
-              trattamento dei dati.
+              Tali collegamenti non costituiscono contenuti incorporati nel sito: prima del clic
+              dell'utente non comportano l'invio automatico di dati a tali piattaforme.
+            </p>
+            <p>
+              Il servizio esterno viene aperto soltanto quando l'utente decide di cliccare sul
+              relativo collegamento. Da quel momento il trattamento dei dati dipende dal fornitore
+              scelto, che applica la propria informativa privacy e le proprie modalità di
+              trattamento.
             </p>
           </Section>
 
-          <Section title="9. Cookie e strumenti di tracciamento">
+          <Section title="11. Cookie e strumenti di tracciamento">
             <p>
               Il sito, nella configurazione attuale, non utilizza cookie di profilazione, cookie
-              pubblicitari, strumenti di analytics o sistemi di tracciamento per finalità di
-              marketing o profilazione.
+              pubblicitari, strumenti di analisi del traffico o sistemi di tracciamento per finalità
+              di marketing o profilazione.
             </p>
             <p>
-              Non vengono utilizzati Google Analytics, Google Tag Manager, Meta Pixel, sistemi
-              analoghi di monitoraggio o contenuti incorporati provenienti dai social network.
+              Non sono installati Google Analytics, Google Tag Manager, Meta Pixel, sistemi di
+              remarketing, strumenti pubblicitari o widget social incorporati.
             </p>
             <p>
               I caratteri tipografici utilizzati dal sito sono ospitati direttamente sul dominio del
@@ -294,8 +335,8 @@ function PrivacyPolicy() {
               Cloudflare può utilizzare cookie o altre tecnologie tecniche necessari al
               funzionamento e alla sicurezza del sito, in funzione dei servizi attivi. Nei controlli
               effettuati non sono stati rilevati cookie durante la normale navigazione; non è
-              escluso il loro utilizzo in circostanze particolari. Per maggiori dettagli si rinvia
-              alla{" "}
+              escluso il loro utilizzo in circostanze particolari, legate alla sicurezza o alla
+              gestione del traffico. Per maggiori dettagli si rinvia alla{" "}
               <Link to="/cookie-policy" className="underline-link">
                 Cookie Policy
               </Link>
@@ -303,24 +344,43 @@ function PrivacyPolicy() {
             </p>
           </Section>
 
-          <Section title="10. Periodo di conservazione">
+          <Section title="12. Periodo di conservazione">
             <p>
-              I dati personali saranno conservati per il periodo necessario a perseguire le finalità
-              per le quali sono stati raccolti.
+              I dati personali sono conservati per il periodo necessario a perseguire le finalità
+              per le quali sono stati raccolti, secondo i criteri seguenti.
+            </p>
+            <Bullets
+              items={[
+                "Dati tecnici di navigazione e log del server: sono trattati da Cloudflare e conservati secondo i tempi previsti dal fornitore per il servizio utilizzato. Il sito non dispone di un proprio database in cui tali dati vengano archiviati.",
+                "Richieste di informazioni ricevute tramite e-mail, WhatsApp o altri canali di contatto: sono conservate per il tempo necessario a gestire la richiesta e a fornire riscontro. Se alla richiesta non segue un rapporto professionale, non sono conservate oltre quanto necessario a tale scopo, salvo obblighi di legge o esigenze di tutela dei diritti del Titolare.",
+                "Dati relativi alla salute comunicati spontaneamente: sono conservati soltanto se e per quanto necessario a gestire la richiesta. Se alla richiesta segue un rapporto professionale, rientrano nel trattamento relativo a tale rapporto.",
+                "Dati trattati nell'ambito di un rapporto professionale con il paziente: sono conservati per il periodo previsto dagli obblighi di legge applicabili all'attività professionale e indicato nella specifica informativa fornita al paziente.",
+              ]}
+            />
+          </Section>
+
+          <Section title="13. Trasferimenti di dati fuori dallo Spazio Economico Europeo">
+            <p>
+              Alcuni dei fornitori coinvolti operano a livello internazionale: in particolare
+              Cloudflare (Cloudflare, Inc., con sede negli Stati Uniti) e WhatsApp, servizio del
+              gruppo Meta. È quindi possibile che i dati tecnici di navigazione e i dati scambiati
+              tramite WhatsApp siano trattati anche in Paesi esterni allo Spazio Economico Europeo.
             </p>
             <p>
-              I dati contenuti nelle richieste di contatto saranno conservati per il tempo
-              necessario a gestire la richiesta e, qualora dalla stessa derivi un rapporto
-              professionale, per il periodo previsto per la gestione e conservazione della
-              documentazione relativa alla prestazione professionale e agli obblighi di legge.
+              In tali casi il trasferimento è ammesso soltanto in presenza di uno degli strumenti
+              previsti dal Capo V del GDPR, come una decisione di adeguatezza della Commissione
+              europea o le clausole contrattuali tipo. I Paesi coinvolti e lo strumento
+              concretamente applicato dipendono dal servizio utilizzato e sono indicati dai
+              rispettivi fornitori nella propria documentazione contrattuale e nelle proprie
+              informative.
             </p>
             <p>
-              Per i trattamenti connessi al rapporto professionale si applicano inoltre i tempi di
-              conservazione indicati nella specifica informativa fornita al paziente.
+              L'interessato può chiedere al Titolare maggiori informazioni sui trasferimenti che lo
+              riguardano, ai recapiti indicati nella presente informativa.
             </p>
           </Section>
 
-          <Section title="11. Diritti dell'interessato">
+          <Section title="14. Diritti dell'interessato">
             <p>
               L'interessato può esercitare, nei casi previsti dalla normativa, i diritti
               riconosciuti dagli articoli 15 e seguenti del GDPR, tra cui:
@@ -338,12 +398,12 @@ function PrivacyPolicy() {
               ]}
             />
             <p>
-              Le richieste possono essere rivolte al Titolare ai recapiti indicati nella presente
-              informativa.
+              Le richieste possono essere rivolte al Titolare, tramite e-mail o PEC, ai recapiti
+              indicati nella presente informativa.
             </p>
           </Section>
 
-          <Section title="12. Autorità di controllo">
+          <Section title="15. Autorità di controllo">
             <p>
               L'interessato che ritenga che il trattamento dei propri dati personali avvenga in
               violazione della normativa applicabile può proporre reclamo al Garante per la
@@ -351,7 +411,7 @@ function PrivacyPolicy() {
             </p>
           </Section>
 
-          <Section title="13. Aggiornamenti della presente informativa">
+          <Section title="16. Aggiornamenti della presente informativa">
             <p>
               La presente Privacy Policy può essere modificata o aggiornata qualora cambino le
               caratteristiche del sito, i servizi utilizzati o la normativa applicabile.
