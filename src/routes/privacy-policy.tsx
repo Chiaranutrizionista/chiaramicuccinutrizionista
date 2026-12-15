@@ -381,7 +381,7 @@ function PrivacyPolicy() {
         </div>
 
         <p className="mt-16 border-t border-ink/15 pt-6 text-sm text-ink/75">
-          Ultimo aggiornamento: 14 dicembre 2026
+          Ultimo aggiornamento: 15 dicembre 2026
         </p>
       </main>
     </div>
