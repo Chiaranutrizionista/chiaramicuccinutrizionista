@@ -46,7 +46,7 @@ function CookiePolicy() {
 
         <div className="mt-12 space-y-10">
           <h2 className="border-t border-ink/15 pt-10 font-display text-2xl text-ink md:text-3xl">
-            Sintesi dell&rsquo;informativa cookie
+            Cookie Policy
           </h2>
 
           <Section title="Cosa sono i cookie">

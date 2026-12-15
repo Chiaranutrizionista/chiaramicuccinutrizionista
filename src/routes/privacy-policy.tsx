@@ -57,7 +57,7 @@ function PrivacyPolicy() {
 
         <div className="mt-12 space-y-10">
           <h2 className="border-t border-ink/15 pt-10 font-display text-2xl text-ink md:text-3xl">
-            Sintesi dell&rsquo;informativa privacy
+            Informativa sulla privacy
           </h2>
 
           <Section title="1. Titolare del trattamento">
@@ -210,7 +210,8 @@ function PrivacyPolicy() {
             </p>
             <p>
               Attraverso il sito non vengono effettuati processi decisionali automatizzati né
-              attività di profilazione degli utenti.
+              attività di profilazione degli utenti. Questa precisazione riguarda esclusivamente il
+              sito web, non la gestione dei pazienti o l'attività professionale.
             </p>
           </Section>
 
@@ -250,7 +251,10 @@ function PrivacyPolicy() {
               soggetti che forniscono i servizi tecnici utilizzati per il sito e per le
               comunicazioni: il fornitore dell'infrastruttura del sito (Cloudflare) e i fornitori
               dei servizi di comunicazione attraverso i quali l'utente sceglie di scrivere al
-              Titolare, come la posta elettronica e WhatsApp.
+              Titolare, come la posta elettronica e WhatsApp. Tra questi fornitori è compreso
+              Google, esclusivamente per il servizio di posta elettronica Gmail utilizzato per
+              ricevere e gestire le comunicazioni all'indirizzo di contatto. Questo riferimento non
+              riguarda strumenti Google di analisi o tracciamento del sito.
             </p>
             <p>
               Qualora l'utente scelga volontariamente di utilizzare collegamenti presenti sul sito
