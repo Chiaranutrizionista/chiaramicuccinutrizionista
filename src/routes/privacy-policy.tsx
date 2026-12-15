@@ -112,8 +112,11 @@ function PrivacyPolicy() {
 
           <Section title="2. Dati personali trattati attraverso il sito">
             <p>
-              La semplice consultazione del sito non richiede all'utente la registrazione né
-              l'inserimento di dati personali tramite moduli.
+              Il sito non contiene moduli di contatto, aree riservate o sistemi di autenticazione e
+              non raccoglie direttamente dati personali tramite moduli o strumenti di tracciamento.
+              Restano i dati tecnici necessari al funzionamento e alla sicurezza dell'infrastruttura
+              Cloudflare e i dati che l'utente comunica volontariamente attraverso i canali di
+              contatto esterni.
             </p>
             <p>
               Il sito può tuttavia comportare il trattamento di alcuni dati personali attraverso i
@@ -220,8 +223,8 @@ function PrivacyPolicy() {
             </p>
             <p>
               Qualora l'utente scelga volontariamente di utilizzare collegamenti presenti sul sito
-              verso servizi esterni, quali WhatsApp, Instagram, Facebook o MioDottore, il
-              trattamento dei dati successivamente effettuato da tali soggetti avverrà secondo le
+              verso servizi esterni, quali WhatsApp, Instagram, Facebook, MioDottore o Google Maps,
+              il trattamento dei dati successivamente effettuato da tali soggetti avverrà secondo le
               rispettive informative privacy e sotto la responsabilità dei relativi fornitori.
             </p>
             <p>
@@ -238,14 +241,15 @@ function PrivacyPolicy() {
 
           <Section title="7. WhatsApp">
             <p>
-              Il sito contiene un collegamento che consente all'utente di contattare il Titolare
-              tramite WhatsApp.
+              Il sito contiene due collegamenti esterni verso wa.me. Il clic mostra un avviso:
+              WhatsApp viene aperto soltanto se l'utente sceglie di proseguire. Non è presente un
+              widget WhatsApp incorporato.
             </p>
             <p>
-              Il collegamento non incorpora WhatsApp nel sito e non consente al sito di leggere o
-              raccogliere preventivamente le conversazioni dell'utente. Quando l'utente seleziona il
-              collegamento, viene aperto il servizio WhatsApp e il successivo trattamento dei dati
-              avviene secondo le modalità e le condizioni previste da WhatsApp/Meta.
+              I collegamenti non consentono al sito di leggere o raccogliere preventivamente le
+              conversazioni dell'utente. Quando l'utente sceglie di proseguire, viene aperto il
+              servizio WhatsApp e il successivo trattamento dei dati avviene secondo le modalità e
+              le condizioni previste da WhatsApp/Meta.
             </p>
             <p>
               WhatsApp è un servizio esterno al sito. Prima dell'apertura di WhatsApp il sito mostra
@@ -307,12 +311,11 @@ function PrivacyPolicy() {
               sito e non vengono caricati dai server di Google Fonts.
             </p>
             <p>
-              Eventuali cookie o strumenti tecnici che dovessero essere utilizzati in futuro per il
-              funzionamento del sito saranno trattati secondo la normativa applicabile e saranno
-              indicati nella relativa informativa.
-            </p>
-            <p>
-              Maggiori dettagli sono disponibili nella{" "}
+              Cloudflare può utilizzare cookie o altre tecnologie tecniche necessari al
+              funzionamento e alla sicurezza del sito, in funzione dei servizi attivi. Nei controlli
+              effettuati non sono stati rilevati cookie durante la normale navigazione; non è
+              escluso il loro utilizzo in circostanze particolari. Per maggiori dettagli si rinvia
+              alla{" "}
               <Link to="/cookie-policy" className="underline-link">
                 Cookie Policy
               </Link>

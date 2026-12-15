@@ -99,8 +99,10 @@ function CookiePolicy() {
             </p>
             <p>
               Il sito è ospitato tramite Cloudflare, che fornisce l&rsquo;infrastruttura tecnica per
-              la sua distribuzione e sicurezza. Nelle verifiche effettuate il sito non imposta
-              cookie durante la normale navigazione.
+              la sua distribuzione e sicurezza. Nei controlli effettuati durante la normale
+              navigazione non sono stati rilevati cookie. Questo non esclude che Cloudflare possa
+              impostare cookie tecnici necessari al funzionamento o alla sicurezza, in circostanze
+              particolari e in funzione dei servizi attivi.
             </p>
             <p>
               I caratteri tipografici sono ospitati direttamente sul sito e non vengono caricati da
